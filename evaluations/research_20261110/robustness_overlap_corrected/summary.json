@@ -1,0 +1,180 @@
+{
+  "cell": "so3_absolute/ball",
+  "official_tier3": 5,
+  "internal_margin": 6,
+  "bootstrap_seed": 20261110,
+  "bootstrap_repeats": 10000,
+  "method": "Deduplicate exact (base seed + round index, env index) records; resample whole round-seed clusters.",
+  "supersedes": "Earlier overlapping 320-row episode bootstrap; old CI is not valid independent-rollout evidence.",
+  "limits": [
+    "No training-seed variance included.",
+    "Only eight round-seed clusters; bootstrap interval remains exploratory.",
+    "Seed 17 is a separate prior replication, not pooled here.",
+    "The models were frozen before seeds 1..4; seed 0 informed earlier exploration.",
+    "Not an algorithm superiority test or full homework score."
+  ],
+  "models": {
+    "bc": {
+      "training_seed": 1,
+      "episodes": 320,
+      "seeds": [
+        {
+          "seed": 0,
+          "mean": 6.46875,
+          "drop_rate": 0.5,
+          "source": "il_bc_65536.json",
+          "sha256": "762548533b186422d0dd3b4c4e4a447d510fe2e8277610d50304af3e3310268a"
+        },
+        {
+          "seed": 1,
+          "mean": 6.609375,
+          "drop_rate": 0.484375,
+          "source": "il_s1_bc_robust1.json",
+          "sha256": "25260d13925dc35664914f743c852a788891ba00861c46e4eb30af780af10c57"
+        },
+        {
+          "seed": 2,
+          "mean": 7.3125,
+          "drop_rate": 0.375,
+          "source": "il_s1_bc_robust2.json",
+          "sha256": "f3afdcb09e2670ad2c04c66fe093d0c35d6320ff3f882e154e4bfb2702f7b2ca"
+        },
+        {
+          "seed": 3,
+          "mean": 7.78125,
+          "drop_rate": 0.359375,
+          "source": "il_s1_bc_robust3.json",
+          "sha256": "18bd57ec765d52d66582457e0c2f6a5e4958c1666b2b3c44b687eb15263e5150"
+        },
+        {
+          "seed": 4,
+          "mean": 7.703125,
+          "drop_rate": 0.359375,
+          "source": "il_s1_bc_robust4.json",
+          "sha256": "4f72d35810eca2d52f3b9b165087ce0124ac107ec41c1b88c6cd20051485ab6c"
+        }
+      ],
+      "unique_episodes": 128,
+      "exact_duplicate_records": 192,
+      "round_seed_clusters": 8,
+      "raw_overlapping_mean": 7.175,
+      "mean": 7.0859375,
+      "drop_rate": 0.4296875,
+      "round_seed_cluster_bootstrap_95ci": [
+        6.5,
+        7.7109375
+      ],
+      "all_seed_means_above_official_tier3": true,
+      "all_seed_means_and_ci_above_internal_6": true,
+      "full_acceptance": "PENDING independent training seed; not a guarantee on unseen seeds"
+    },
+    "clip": {
+      "training_seed": 1,
+      "episodes": 320,
+      "seeds": [
+        {
+          "seed": 0,
+          "mean": 8.5,
+          "drop_rate": 0.109375,
+          "source": "il_bc_clipped_65536.json",
+          "sha256": "cdbb4d1afcb5681e6dd39380b4e88459037b0a2f01fa60ccadde25cebabe7ce4"
+        },
+        {
+          "seed": 1,
+          "mean": 8.671875,
+          "drop_rate": 0.09375,
+          "source": "il_s1_clip_robust1.json",
+          "sha256": "8058e3a47d0562b122db00f595097e61598f25f0ac7df6a5076116a2152b7f03"
+        },
+        {
+          "seed": 2,
+          "mean": 8.765625,
+          "drop_rate": 0.09375,
+          "source": "il_s1_clip_robust2.json",
+          "sha256": "02dd4d774001c6b66fcd5d8a1fd92a104c959bdfc4782a931079ee966e96189b"
+        },
+        {
+          "seed": 3,
+          "mean": 8.53125,
+          "drop_rate": 0.125,
+          "source": "il_s1_clip_robust3.json",
+          "sha256": "ba0f68ea1465ef5d923789e76bee8a1baad13c225a7fb4c8a4cff60d7f7eb219"
+        },
+        {
+          "seed": 4,
+          "mean": 8.6875,
+          "drop_rate": 0.109375,
+          "source": "il_s1_clip_robust4.json",
+          "sha256": "78c322975f8ecd956b1067aafc4c515e47876458ba89f2ec93deeb86ad7a1e06"
+        }
+      ],
+      "unique_episodes": 128,
+      "exact_duplicate_records": 192,
+      "round_seed_clusters": 8,
+      "raw_overlapping_mean": 8.63125,
+      "mean": 8.59375,
+      "drop_rate": 0.109375,
+      "round_seed_cluster_bootstrap_95ci": [
+        8.1015625,
+        9.078125
+      ],
+      "all_seed_means_above_official_tier3": true,
+      "all_seed_means_and_ci_above_internal_6": true,
+      "full_acceptance": "PENDING independent training seed; not a guarantee on unseen seeds"
+    },
+    "dagger": {
+      "training_seed": 1,
+      "episodes": 320,
+      "seeds": [
+        {
+          "seed": 0,
+          "mean": 8.46875,
+          "drop_rate": 0.265625,
+          "source": "il_dagger_65536.json",
+          "sha256": "d2ededb4087b6ef7ecc310be7cad1bb676bbcfb71d2c47692325079ed60ac3a4"
+        },
+        {
+          "seed": 1,
+          "mean": 8.734375,
+          "drop_rate": 0.203125,
+          "source": "il_s1_dagger_robust1.json",
+          "sha256": "55e166ed887c0d408055a4ac3e01ae31faaf326ed89e8c7d09f279421aa6fd1f"
+        },
+        {
+          "seed": 2,
+          "mean": 8.859375,
+          "drop_rate": 0.203125,
+          "source": "il_s1_dagger_robust2.json",
+          "sha256": "1783f3caff5f3bc979eff726787f50ab43f13adbacbc85769548c836f146a7f9"
+        },
+        {
+          "seed": 3,
+          "mean": 9.109375,
+          "drop_rate": 0.265625,
+          "source": "il_s1_dagger_robust3.json",
+          "sha256": "38874786edaff303cb06aa59c88d730432fab51a04deeb2d4f84f6e40b334b7c"
+        },
+        {
+          "seed": 4,
+          "mean": 9.078125,
+          "drop_rate": 0.265625,
+          "source": "il_s1_dagger_robust4.json",
+          "sha256": "137a0380b02c7a750b56b4deea963fcce3cf492a0b16ba7e01d8e499f078b6f0"
+        }
+      ],
+      "unique_episodes": 128,
+      "exact_duplicate_records": 192,
+      "round_seed_clusters": 8,
+      "raw_overlapping_mean": 8.85,
+      "mean": 8.7734375,
+      "drop_rate": 0.265625,
+      "round_seed_cluster_bootstrap_95ci": [
+        8.46875,
+        9.0859375
+      ],
+      "all_seed_means_above_official_tier3": true,
+      "all_seed_means_and_ci_above_internal_6": true,
+      "full_acceptance": "PENDING independent training seed; not a guarantee on unseen seeds"
+    }
+  }
+}

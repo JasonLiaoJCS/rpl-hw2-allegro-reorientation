@@ -1,0 +1,344 @@
+{
+  "rationale": "Supplement existing 98304-sample checkpoint with exact 65536/262144 scratch PPO endpoints. Explicitly not total-cost parity with pretrained-teacher IL.",
+  "limits": "Two scratch PPO seeds share config; rollout changed from 4096x24 to 2048x32 to hit exact budgets. GPU physics and reward match ball_v2 recipe. Four PPO updates are a sample-efficiency reference, not a tuned converged baseline.",
+  "items": [
+    {
+      "name": "ilv2_ppo_s1_262k",
+      "args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=1",
+        "algo.num_envs=2048",
+        "algo.num_steps_per_env=32",
+        "algo.max_iterations=4",
+        "algo.save_interval=1",
+        "algo.resume=false",
+        "training.device=cuda",
+        "training.log_dir=runs/research/ilv2_ppo_s1_262k"
+      ],
+      "expected_final_new_interactions": 262144
+    },
+    {
+      "name": "ilv2_ppo_s1_65536_seed0",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_65536_seed0.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_65536_seed100",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "100",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_65536_seed100.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_65536_seed200",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "200",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_65536_seed200.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_65536_seed300",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "300",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_65536_seed300.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_65536_seed400",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "400",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_65536_seed400.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_262144_seed0",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_262144_seed0.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_262144_seed100",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "100",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_262144_seed100.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_262144_seed200",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "200",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_262144_seed200.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_262144_seed300",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "300",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_262144_seed300.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s1_262144_seed400",
+      "after": "ilv2_ppo_s1_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s1_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "400",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s1_262144_seed400.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_262k",
+      "args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=2",
+        "algo.num_envs=2048",
+        "algo.num_steps_per_env=32",
+        "algo.max_iterations=4",
+        "algo.save_interval=1",
+        "algo.resume=false",
+        "training.device=cuda",
+        "training.log_dir=runs/research/ilv2_ppo_s2_262k"
+      ],
+      "expected_final_new_interactions": 262144
+    },
+    {
+      "name": "ilv2_ppo_s2_65536_seed0",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_65536_seed0.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_65536_seed100",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "100",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_65536_seed100.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_65536_seed200",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "200",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_65536_seed200.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_65536_seed300",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "300",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_65536_seed300.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_65536_seed400",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_0.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "400",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_65536_seed400.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_262144_seed0",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_262144_seed0.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_262144_seed100",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "100",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_262144_seed100.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_262144_seed200",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "200",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_262144_seed200.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_262144_seed300",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "300",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_262144_seed300.json"
+      ]
+    },
+    {
+      "name": "ilv2_ppo_s2_262144_seed400",
+      "after": "ilv2_ppo_s2_262k",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/ilv2_ppo_s2_262k/model_3.pt",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--seed",
+        "400",
+        "--out",
+        "evaluations/research_20261110/ilv2_ppo_s2_262144_seed400.json"
+      ]
+    }
+  ]
+}

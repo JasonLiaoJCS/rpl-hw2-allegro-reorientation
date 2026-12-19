@@ -1,0 +1,674 @@
+{
+  "evaluation": "official CPU evaluator, yaw_absolute/cube, 64 episodes per evaluation seed",
+  "evaluation_seeds": [
+    0,
+    100,
+    200,
+    300,
+    400
+  ],
+  "samples_per_run": "about 29.5M (300 iterations)",
+  "rules": "fixed before training seeds 2-5: goals ranked only if every seed of one variant beats every seed of another (five-evaluation-seed means); A drops less only if it has the lowest drop rate on every training seed",
+  "variants": {
+    "A": {
+      "config": "configs/research/s1_base.yaml",
+      "runs": [
+        {
+          "training_seed": 1,
+          "checkpoint": "runs/research/s1_cube_A_r/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.953125,
+              "drop_rate": 0.3125,
+              "file": "s1_cube_A.json",
+              "sha256": "be95e620385ba8a0120db43cd4fec59cea0469d08f71842fd52f09bf16b7ae94"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.671875,
+              "drop_rate": 0.375,
+              "file": "s1_cube_A_seed100.json",
+              "sha256": "93a66ca71127e1ab892ba6e3de4d88d9672b6c97ec62973bef1b271e78097c91"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.609375,
+              "drop_rate": 0.4375,
+              "file": "s1_cube_A_seed200.json",
+              "sha256": "c6da6a7a2b01203f64bf22297565653ff16e3ee9734c8f5be7ca903559c1f28f"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.859375,
+              "drop_rate": 0.34375,
+              "file": "s1_cube_A_seed300.json",
+              "sha256": "3a267a6b12cf323c0aad96358fa5f32d79181e71006050ed240fe530e8f69360"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 4.34375,
+              "drop_rate": 0.390625,
+              "file": "s1_cube_A_seed400.json",
+              "sha256": "8189c90af07a15bea0f0ab321d7b02611c905674e24cbecef3aa84e9c0db1972"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.8875,
+          "drop_rate_mean_5_eval_seeds": 0.3719
+        },
+        {
+          "training_seed": 2,
+          "checkpoint": "runs/research/s1_cube_A_s2/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.796875,
+              "drop_rate": 0.375,
+              "file": "s1_cube_A_s2.json",
+              "sha256": "abffd38da743fb90d8d697688d2f62017fa41df5370902ad0956968bbe615dfe"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.28125,
+              "drop_rate": 0.453125,
+              "file": "s1_cube_A_s2_seed100.json",
+              "sha256": "00231ff904cfcdaadf1fdde654ccb4f87a5910789f3fee9c39b838346c523fe9"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.6875,
+              "drop_rate": 0.421875,
+              "file": "s1_cube_A_s2_seed200.json",
+              "sha256": "c4583dc9a2c682ef2b02d1e30275e5938fa649cb06580fc2d401b6b96c36a738"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 2.890625,
+              "drop_rate": 0.375,
+              "file": "s1_cube_A_s2_seed300.json",
+              "sha256": "2edff583afe32aa9c023932de6ed21e2d5d5381d401ad58659f31bcd77b85c3c"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.078125,
+              "drop_rate": 0.484375,
+              "file": "s1_cube_A_s2_seed400.json",
+              "sha256": "83e357d7e5291b4caf3356a45872b10ca14a9a9c5abb86e446cc8bc5a48b6cc0"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.3469,
+          "drop_rate_mean_5_eval_seeds": 0.4219
+        },
+        {
+          "training_seed": 3,
+          "checkpoint": "runs/research/s1_cube_A_s3/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.671875,
+              "drop_rate": 0.171875,
+              "file": "s1_cube_A_s3.json",
+              "sha256": "a0082eba8d07ef2466d6ff877709f95dc25edce3e7aa87d969aece6142e412df"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 2.515625,
+              "drop_rate": 0.28125,
+              "file": "s1_cube_A_s3_seed100.json",
+              "sha256": "eafa89adecef7457e84bdfcffc2aa8a8667863be2addf5476508b19625e14661"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.078125,
+              "drop_rate": 0.3125,
+              "file": "s1_cube_A_s3_seed200.json",
+              "sha256": "6029447e1b57761b3ed78fcde5ecc4ae6d72e185ce32557441e7b5873acbadfc"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.078125,
+              "drop_rate": 0.421875,
+              "file": "s1_cube_A_s3_seed300.json",
+              "sha256": "691b2a8de7b8a8e757805aa214e261b551b7bb80ca0837770892c574564aafe5"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.328125,
+              "drop_rate": 0.40625,
+              "file": "s1_cube_A_s3_seed400.json",
+              "sha256": "373e230cfd079419fcd5730ceb14f9e1fcc3b2435ebb9db8a34f38dd0768ae50"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.1344,
+          "drop_rate_mean_5_eval_seeds": 0.3187
+        },
+        {
+          "training_seed": 4,
+          "checkpoint": "runs/research/s1_cube_A_s4/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 4.84375,
+              "drop_rate": 0.53125,
+              "file": "s1_cube_A_s4.json",
+              "sha256": "51060cd11c9a32fea73b19a3a7c20a1243aecdfb4e2ae063fc96cbdfd70dcc28"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 4.71875,
+              "drop_rate": 0.5625,
+              "file": "s1_cube_A_s4_seed100.json",
+              "sha256": "00046e87e88785350f28f414ce1ec7f623e85b1300d7750e2c8cbe151bd13a88"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 5.09375,
+              "drop_rate": 0.5,
+              "file": "s1_cube_A_s4_seed200.json",
+              "sha256": "b33d1079d91de1cbcfad9ee0e31b9b6c877179c9b7502e3eef2debab4d9a86fe"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.890625,
+              "drop_rate": 0.421875,
+              "file": "s1_cube_A_s4_seed300.json",
+              "sha256": "c01d4a5d4e2d5c199677c5b0ee025199c188d50faac0acb1e46df98e87fae79c"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 4.359375,
+              "drop_rate": 0.484375,
+              "file": "s1_cube_A_s4_seed400.json",
+              "sha256": "750a6361549db6ae087d6ff910328d2988f7542c47e71d1731791dd9b96afce4"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 4.5812,
+          "drop_rate_mean_5_eval_seeds": 0.5
+        },
+        {
+          "training_seed": 5,
+          "checkpoint": "runs/research/s1_cube_A_s5/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 4.609375,
+              "drop_rate": 0.453125,
+              "file": "s1_cube_A_s5.json",
+              "sha256": "9f4c4cd2514848b01fc0dc89210a73c53cf74f16185d2c73e2d4b6302cdcf88a"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.6875,
+              "drop_rate": 0.53125,
+              "file": "s1_cube_A_s5_seed100.json",
+              "sha256": "c7ca1979fd917d72f807904715ed8c774521f9d8410ba6aac92bb77bd4ff00ab"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 4.59375,
+              "drop_rate": 0.53125,
+              "file": "s1_cube_A_s5_seed200.json",
+              "sha256": "2732a576c42e5c492a6bf7c45d26f80a8de2b0b9c54064bfd9ea9667ddb97e1c"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 4.296875,
+              "drop_rate": 0.40625,
+              "file": "s1_cube_A_s5_seed300.json",
+              "sha256": "ebf94cadbd8d71d2691b622302e9c593e73f62a44b8b030d74c47677951e918a"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.328125,
+              "drop_rate": 0.546875,
+              "file": "s1_cube_A_s5_seed400.json",
+              "sha256": "55d756ee48a48b78aa39ff626a65f6a29a378269e28b51cc97ef375dfe58b3d6"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 4.1031,
+          "drop_rate_mean_5_eval_seeds": 0.4938
+        }
+      ]
+    },
+    "B": {
+      "config": "configs/research/s1_progress.yaml",
+      "runs": [
+        {
+          "training_seed": 1,
+          "checkpoint": "runs/research/s1_cube_B/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.1875,
+              "drop_rate": 0.625,
+              "file": "s1_cube_B.json",
+              "sha256": "3b420ba1c7d66fcd67858e82ff93689b414da097ffef7501233200a06826a3e9"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.15625,
+              "drop_rate": 0.609375,
+              "file": "s1_cube_B_seed100.json",
+              "sha256": "51ffbcd2f51aa4d736dd0579878a88af7c579a7431e568c6035f4dbf1d51647c"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.171875,
+              "drop_rate": 0.578125,
+              "file": "s1_cube_B_seed200.json",
+              "sha256": "d3029b9254c5153284395d7c2f860a33fea5ad84085b2f8345133e4263a50de7"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 1.75,
+              "drop_rate": 0.640625,
+              "file": "s1_cube_B_seed300.json",
+              "sha256": "c06a7fdabdaa7ac76e13ffdaf55a0c04334e0b1ae9d68340d5c6fa332f23b325"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.359375,
+              "drop_rate": 0.671875,
+              "file": "s1_cube_B_seed400.json",
+              "sha256": "93476b3abebe15142b62e6f763fdeb4ab06b6d8c845bf724fc8a4fe14f5b702c"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 2.925,
+          "drop_rate_mean_5_eval_seeds": 0.625
+        },
+        {
+          "training_seed": 2,
+          "checkpoint": "runs/research/s1_cube_B_s2/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 4.4375,
+              "drop_rate": 0.625,
+              "file": "s1_cube_B_s2.json",
+              "sha256": "5b72e07c1616b2f2426a6fc242384dc3d251d75e4d58e98011e2ce43e2f9a60f"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 4.0,
+              "drop_rate": 0.609375,
+              "file": "s1_cube_B_s2_seed100.json",
+              "sha256": "4284b85e665ffda8b80d8541b4f1b7c3990a518959c073696f5186fbf2b40295"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.59375,
+              "drop_rate": 0.53125,
+              "file": "s1_cube_B_s2_seed200.json",
+              "sha256": "6cf25ee1177939c84f29ffb5b78ec3c72a893c6c5495ec12c0f88918676a6af7"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.703125,
+              "drop_rate": 0.578125,
+              "file": "s1_cube_B_s2_seed300.json",
+              "sha256": "b2ff5f6e44bf6a8e04ae3100c16706d634faa84e7ad0257fd1a49535ed4bf6f7"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.71875,
+              "drop_rate": 0.578125,
+              "file": "s1_cube_B_s2_seed400.json",
+              "sha256": "6491b6ebde9b54e021aa18ea3f3cca9133c65acd6a7bb74c8a7ed7ca80868150"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.8906,
+          "drop_rate_mean_5_eval_seeds": 0.5844
+        },
+        {
+          "training_seed": 3,
+          "checkpoint": "runs/research/s1_cube_B_s3/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.84375,
+              "drop_rate": 0.546875,
+              "file": "s1_cube_B_s3.json",
+              "sha256": "763e0f1e281c65523b5e38489ffca8a55d910238c5ba4b85abaccb45f4768431"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.890625,
+              "drop_rate": 0.53125,
+              "file": "s1_cube_B_s3_seed100.json",
+              "sha256": "cf5e49494eab8d1dc49d578012eb12026a996406cfdd6d6529f32392f83dd541"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 4.21875,
+              "drop_rate": 0.328125,
+              "file": "s1_cube_B_s3_seed200.json",
+              "sha256": "17d924d6d5b01f4d6556d18fcc31f62a82fcbbf3877fd79afe0bfc47192b403b"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.03125,
+              "drop_rate": 0.484375,
+              "file": "s1_cube_B_s3_seed300.json",
+              "sha256": "0b397c422f30fae73caeb534bfd61d6b50ca2fb5be997354a4ac7dec5bfc1318"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.140625,
+              "drop_rate": 0.453125,
+              "file": "s1_cube_B_s3_seed400.json",
+              "sha256": "dbe9761fe279d599f306ac8d3c87810a51bd9365c6304c941ff258bb49cefd0c"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.625,
+          "drop_rate_mean_5_eval_seeds": 0.4688
+        },
+        {
+          "training_seed": 4,
+          "checkpoint": "runs/research/s1_cube_B_s4/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 4.1875,
+              "drop_rate": 0.75,
+              "file": "s1_cube_B_s4.json",
+              "sha256": "6d0cde44a84ccc85af76b589ae64244c60066c8db0c12ee7fc264c69ed8ce43b"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.796875,
+              "drop_rate": 0.65625,
+              "file": "s1_cube_B_s4_seed100.json",
+              "sha256": "d8f4cc0c0e76b73ea569868c302c683b35f1d4c2b2d0dcdcd0b492977d49ba7e"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 5.09375,
+              "drop_rate": 0.5625,
+              "file": "s1_cube_B_s4_seed200.json",
+              "sha256": "cfebaed81764be1285f7b3aa7916ca5267c2edc959ca560ddff88d72e79c1fd6"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.609375,
+              "drop_rate": 0.5625,
+              "file": "s1_cube_B_s4_seed300.json",
+              "sha256": "77adf3f3f8dccd9504a6bb146eef0a64a741c5668f7ee61db3b3febfcf11599e"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 4.390625,
+              "drop_rate": 0.6875,
+              "file": "s1_cube_B_s4_seed400.json",
+              "sha256": "42dee747fe2e3cfce665b49acd4e8f8485a78b0b30c507502501c48936165b4e"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 4.2156,
+          "drop_rate_mean_5_eval_seeds": 0.6438
+        },
+        {
+          "training_seed": 5,
+          "checkpoint": "runs/research/s1_cube_B_s5/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.671875,
+              "drop_rate": 0.65625,
+              "file": "s1_cube_B_s5.json",
+              "sha256": "078bba243c07273ac311738d45d0d4ecc8dca519376e57fe13cf07ed61bb8577"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.328125,
+              "drop_rate": 0.59375,
+              "file": "s1_cube_B_s5_seed100.json",
+              "sha256": "0659456d8145fa33549183beb9fab39b0f34d4c311bda70d6a806f1b686f06bc"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.703125,
+              "drop_rate": 0.59375,
+              "file": "s1_cube_B_s5_seed200.json",
+              "sha256": "d0f0d911d61d43e147281309b5cb2c17e156c2b9090a176686ada6465da08b4c"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.0625,
+              "drop_rate": 0.625,
+              "file": "s1_cube_B_s5_seed300.json",
+              "sha256": "f3447f8c506291edf891f07c1f6942578dd441c2ca3da393285015b808ba7a3a"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 4.1875,
+              "drop_rate": 0.578125,
+              "file": "s1_cube_B_s5_seed400.json",
+              "sha256": "73b56d1ed4cc26a948422a6525e1fa9a8bea0b09e7dfee67baf0f8a15e3b0a1c"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.5906,
+          "drop_rate_mean_5_eval_seeds": 0.6094
+        }
+      ]
+    },
+    "C": {
+      "config": "configs/research/s1_progress_asym.yaml",
+      "runs": [
+        {
+          "training_seed": 1,
+          "checkpoint": "runs/research/s1_cube_C/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.421875,
+              "drop_rate": 0.703125,
+              "file": "s1_cube_C.json",
+              "sha256": "e04781bfc8dcc06652da3c7f12804b403c0281324c054d66f3bb15be6a6fb3c4"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.15625,
+              "drop_rate": 0.796875,
+              "file": "s1_cube_C_seed100.json",
+              "sha256": "7a2b0e0327f4321a55f1fc670344f47ec92b19b3f41bd08ce42a1f3f4521f05a"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.171875,
+              "drop_rate": 0.6875,
+              "file": "s1_cube_C_seed200.json",
+              "sha256": "e70332d6a8547581d060825fb51d0dcb522f75a48f50b71688312397fe12e195"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 2.4375,
+              "drop_rate": 0.640625,
+              "file": "s1_cube_C_seed300.json",
+              "sha256": "923ada11635a31621ea8590d14a1f1bfe13095db3f6cbb64310372f3cd2cd9b8"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.15625,
+              "drop_rate": 0.71875,
+              "file": "s1_cube_C_seed400.json",
+              "sha256": "b6f7e1980e9969c5b8f4aaa71d14e64cf993ec2496be9eecd154acc766b0cf3a"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.0688,
+          "drop_rate_mean_5_eval_seeds": 0.7094
+        },
+        {
+          "training_seed": 2,
+          "checkpoint": "runs/research/s1_cube_C_s2/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.78125,
+              "drop_rate": 0.734375,
+              "file": "s1_cube_C_s2.json",
+              "sha256": "dae338e15fb0d1aa8fde755ef99477b21502f389495d122c0f7d9dafbd29c8f6"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.828125,
+              "drop_rate": 0.640625,
+              "file": "s1_cube_C_s2_seed100.json",
+              "sha256": "cc45cb65365b9cc256ce705e47e705d7623617d45e9d2f71b7a98da86fc31419"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.765625,
+              "drop_rate": 0.59375,
+              "file": "s1_cube_C_s2_seed200.json",
+              "sha256": "15bc62e8d342a7c3a57d3bb9343110b43072f6074dec4e0c638d0a31fbc13929"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.484375,
+              "drop_rate": 0.671875,
+              "file": "s1_cube_C_s2_seed300.json",
+              "sha256": "b94e1891a559eedc8a49b162918eb49e2db91ea651b88aab48381d83f8d97d96"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.953125,
+              "drop_rate": 0.53125,
+              "file": "s1_cube_C_s2_seed400.json",
+              "sha256": "96ac6cf3638e81a46362cfd169150e8177f6fa9612e20ae61bec117bb41a1205"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.7625,
+          "drop_rate_mean_5_eval_seeds": 0.6344
+        },
+        {
+          "training_seed": 3,
+          "checkpoint": "runs/research/s1_cube_C_s3r/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 3.46875,
+              "drop_rate": 0.734375,
+              "file": "s1_cube_C_s3.json",
+              "sha256": "a55bc5fdb1ba680fae5adae6663626ecd745e428a9406d959b42c6042eafe8e6"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 2.578125,
+              "drop_rate": 0.765625,
+              "file": "s1_cube_C_s3_seed100.json",
+              "sha256": "68f9a72896913f3aad737ffcf937444e75fd7961ba8370564250ea5e928aff67"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.140625,
+              "drop_rate": 0.71875,
+              "file": "s1_cube_C_s3_seed200.json",
+              "sha256": "dc67b0e3b7341dd7205c577f6ffc1d29eff6a3d56f789a7ce589e0c8e5765d5c"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 4.09375,
+              "drop_rate": 0.65625,
+              "file": "s1_cube_C_s3_seed300.json",
+              "sha256": "220737c6dbad4926e726402c1393a702ca733e470f4fb5d387f07564425c9d29"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.03125,
+              "drop_rate": 0.65625,
+              "file": "s1_cube_C_s3_seed400.json",
+              "sha256": "616a88d5289f26d1562243ad64d4b6535096f409f4fe3c33f6708ec81ee81b4f"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 3.2625,
+          "drop_rate_mean_5_eval_seeds": 0.7063
+        },
+        {
+          "training_seed": 4,
+          "checkpoint": "runs/research/s1_cube_C_s4/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 4.890625,
+              "drop_rate": 0.734375,
+              "file": "s1_cube_C_s4.json",
+              "sha256": "adb98e75a8887cb4bb9c03e96ad2731a2593cffd6dd6903e54649b01376b4259"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 3.875,
+              "drop_rate": 0.71875,
+              "file": "s1_cube_C_s4_seed100.json",
+              "sha256": "3846c094765a11f09254defe2a50caf3307173bdff62afe4175d409358299317"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 5.09375,
+              "drop_rate": 0.6875,
+              "file": "s1_cube_C_s4_seed200.json",
+              "sha256": "2d7bb5a4268a3bc767b97113cb64cdf60b37e72b84f871271f42292b34178e14"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 4.09375,
+              "drop_rate": 0.703125,
+              "file": "s1_cube_C_s4_seed300.json",
+              "sha256": "7a3e39ddff46241338fba0ffa161ef7ad103a14b87445273e8247991993e1bbc"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 4.625,
+              "drop_rate": 0.65625,
+              "file": "s1_cube_C_s4_seed400.json",
+              "sha256": "d57b67e6432fa07b4784d041c754a39416baf687ffade4a57207da38705ea1e9"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 4.5156,
+          "drop_rate_mean_5_eval_seeds": 0.7
+        },
+        {
+          "training_seed": 5,
+          "checkpoint": "runs/research/s1_cube_C_s5/model_299.pt",
+          "evaluations": [
+            {
+              "eval_seed": 0,
+              "goals_per_episode": 5.046875,
+              "drop_rate": 0.625,
+              "file": "s1_cube_C_s5.json",
+              "sha256": "f1f332c7f4ae766544628097e8717eff305e30f51437ade68ea2937eeabb0589"
+            },
+            {
+              "eval_seed": 100,
+              "goals_per_episode": 4.359375,
+              "drop_rate": 0.5625,
+              "file": "s1_cube_C_s5_seed100.json",
+              "sha256": "8063aca74ba627f2e21c5306c952d58f29198728aedb73c3e3783d73dd74c535"
+            },
+            {
+              "eval_seed": 200,
+              "goals_per_episode": 3.671875,
+              "drop_rate": 0.625,
+              "file": "s1_cube_C_s5_seed200.json",
+              "sha256": "0c54a0437f83981355f5e5e5f467df032308a7e63ecc4d9c5eaaba7d75de0f1e"
+            },
+            {
+              "eval_seed": 300,
+              "goals_per_episode": 3.671875,
+              "drop_rate": 0.609375,
+              "file": "s1_cube_C_s5_seed300.json",
+              "sha256": "6b08c4962c3251e40c8383c16e7981788ae855f56a4cc273bb1676e491326966"
+            },
+            {
+              "eval_seed": 400,
+              "goals_per_episode": 3.984375,
+              "drop_rate": 0.703125,
+              "file": "s1_cube_C_s5_seed400.json",
+              "sha256": "c566d585d2b787f38c8bef5e9b508c16226400bb5ea81ae86899bd2a32cfb1dd"
+            }
+          ],
+          "goals_mean_5_eval_seeds": 4.1469,
+          "drop_rate_mean_5_eval_seeds": 0.625
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# submission.yaml: the five graded cells and the frozen candidate for each.
+# Every checkpoint and overlay listed here is committed on main (models/ is force-added).
+student_id: B11501015
+team: B11501015
+cells:
+  so3_absolute/ball:
+    checkpoint: models/p1_ball_v3.pt
+    config: configs/selected/p1_ball_v3.yaml
+  so3_absolute/cube:
+    checkpoint: models/p1_cube_v2.pt
+    config: configs/selected/p1_cube_v2.yaml
+  so3_absolute/cylinder:
+    checkpoint: models/p1_cylinder_v3.pt
+    config: configs/selected/p1_cylinder_v3.yaml
+  multi/yaw_absolute:
+    checkpoint: models/p2_v3.pt
+    config: configs/selected/p2_v3.yaml
+  adapt/yaw_absolute/ball:
+    checkpoint: models/p3_rma_v2.pt
+    config: configs/selected/p3_rma_v2.yaml

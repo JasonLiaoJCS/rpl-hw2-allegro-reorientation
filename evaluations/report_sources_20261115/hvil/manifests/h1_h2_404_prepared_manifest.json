@@ -1,0 +1,810 @@
+{
+  "task": "so3_absolute/ball",
+  "control_dt_s": 0.05,
+  "replay_dt_s": 0.005,
+  "replay_controls": 3,
+  "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "official_cache_sha256": "abdb6cc7b1746b1780ebe57e923e2ad192cac0eb045809052f8892bf9f9ebc2a",
+  "motion_pairs": 25695,
+  "replay_candidates": 5586,
+  "replay": {
+    "candidates": 5586,
+    "passed": 4524,
+    "reasons": {
+      "passed": 4524,
+      "fell_below_drop_height": 583,
+      "no_final_hand_contact": 78,
+      "ball_displacement_gt_2cm": 401
+    },
+    "replayed_failed": 1062,
+    "failed_without_initial_contact": 3,
+    "failed_with_initial_penetration_gt_3mm": 1054,
+    "failed_with_joint_error_gt_0p1rad": 573
+  },
+  "verified_states": 4524,
+  "cache_rows": 40000,
+  "demo_fraction": 0.25,
+  "sampling_seed": 1,
+  "takes": [
+    {
+      "name": "07_A1_1.npz",
+      "sha256": "1ec5b781bdef6f23501b73794871dc2a120a5bd3b7e193e62a160c706f3c86ad",
+      "pairs": 836,
+      "replay": {
+        "candidates": 175,
+        "passed": 137,
+        "reasons": {
+          "passed": 137,
+          "fell_below_drop_height": 28,
+          "no_final_hand_contact": 4,
+          "ball_displacement_gt_2cm": 6
+        },
+        "replayed_failed": 38,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 38,
+        "failed_with_joint_error_gt_0p1rad": 8
+      }
+    },
+    {
+      "name": "07_A1_2.npz",
+      "sha256": "92a7a81ecfc2eb439b6bf28bafdd407f2047771516655c824b63dfea70b13e60",
+      "pairs": 710,
+      "replay": {
+        "candidates": 148,
+        "passed": 123,
+        "reasons": {
+          "passed": 123,
+          "fell_below_drop_height": 16,
+          "ball_displacement_gt_2cm": 9
+        },
+        "replayed_failed": 25,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 25,
+        "failed_with_joint_error_gt_0p1rad": 12
+      }
+    },
+    {
+      "name": "07_A1_3.npz",
+      "sha256": "26d454a6f3548ce27aa4a770fe2e70640763028b49ada495640f7e6bf9d84ac5",
+      "pairs": 647,
+      "replay": {
+        "candidates": 147,
+        "passed": 133,
+        "reasons": {
+          "passed": 133,
+          "fell_below_drop_height": 8,
+          "no_final_hand_contact": 2,
+          "ball_displacement_gt_2cm": 4
+        },
+        "replayed_failed": 14,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 14,
+        "failed_with_joint_error_gt_0p1rad": 10
+      }
+    },
+    {
+      "name": "08_A2_1.npz",
+      "sha256": "c159f4bb2c13caed0e9529ddd3d8536d50600f0ff071cc128a42a8bf438b90cd",
+      "pairs": 660,
+      "replay": {
+        "candidates": 145,
+        "passed": 116,
+        "reasons": {
+          "passed": 116,
+          "fell_below_drop_height": 27,
+          "no_final_hand_contact": 1,
+          "ball_displacement_gt_2cm": 1
+        },
+        "replayed_failed": 29,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 29,
+        "failed_with_joint_error_gt_0p1rad": 3
+      }
+    },
+    {
+      "name": "08_A2_2.npz",
+      "sha256": "50adb14e58e50d46d5be2280a3f0438075307069cab173c11357c5fd0b58be61",
+      "pairs": 719,
+      "replay": {
+        "candidates": 148,
+        "passed": 117,
+        "reasons": {
+          "fell_below_drop_height": 29,
+          "passed": 117,
+          "no_final_hand_contact": 2
+        },
+        "replayed_failed": 31,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 31,
+        "failed_with_joint_error_gt_0p1rad": 5
+      }
+    },
+    {
+      "name": "08_A2_3.npz",
+      "sha256": "5b72c0b3ae637198de4fa66c7ddb60d556be9f1fa585d3fc299123b034fde6ca",
+      "pairs": 838,
+      "replay": {
+        "candidates": 172,
+        "passed": 160,
+        "reasons": {
+          "passed": 160,
+          "fell_below_drop_height": 8,
+          "ball_displacement_gt_2cm": 3,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 12,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 12,
+        "failed_with_joint_error_gt_0p1rad": 3
+      }
+    },
+    {
+      "name": "09_A3_1.npz",
+      "sha256": "2b9b90dc6bfadf8a9ddf17f01a3b0a30f7753f12b3fc3a33bda135c4e1499a03",
+      "pairs": 773,
+      "replay": {
+        "candidates": 158,
+        "passed": 154,
+        "reasons": {
+          "passed": 154,
+          "fell_below_drop_height": 2,
+          "ball_displacement_gt_2cm": 2
+        },
+        "replayed_failed": 4,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 4,
+        "failed_with_joint_error_gt_0p1rad": 4
+      }
+    },
+    {
+      "name": "09_A3_3.npz",
+      "sha256": "904757ea77dea32b7f40d858f7feeabf49c5a27f715b5be729378da9c0d6798c",
+      "pairs": 794,
+      "replay": {
+        "candidates": 161,
+        "passed": 154,
+        "reasons": {
+          "passed": 154,
+          "no_final_hand_contact": 4,
+          "ball_displacement_gt_2cm": 3
+        },
+        "replayed_failed": 7,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 7,
+        "failed_with_joint_error_gt_0p1rad": 4
+      }
+    },
+    {
+      "name": "10_A4_1.npz",
+      "sha256": "bbf7b1108a17c2b0289d095daadb33ea01439533e235e02d03414944ff0c2d60",
+      "pairs": 852,
+      "replay": {
+        "candidates": 177,
+        "passed": 170,
+        "reasons": {
+          "passed": 170,
+          "ball_displacement_gt_2cm": 6,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 7,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 7,
+        "failed_with_joint_error_gt_0p1rad": 5
+      }
+    },
+    {
+      "name": "10_A4_2.npz",
+      "sha256": "18561412e2b6a6b927711b6a447ddc92b11995d1f7709828b4cad15f2a12b092",
+      "pairs": 747,
+      "replay": {
+        "candidates": 151,
+        "passed": 148,
+        "reasons": {
+          "passed": 148,
+          "no_final_hand_contact": 3
+        },
+        "replayed_failed": 3,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 3,
+        "failed_with_joint_error_gt_0p1rad": 3
+      }
+    },
+    {
+      "name": "10_A4_3.npz",
+      "sha256": "9ed7e1863863fa90e3694a0835e6087e3cb0aa9021bdbd0145f41e03c19f9f58",
+      "pairs": 771,
+      "replay": {
+        "candidates": 155,
+        "passed": 145,
+        "reasons": {
+          "passed": 145,
+          "ball_displacement_gt_2cm": 7,
+          "no_final_hand_contact": 3
+        },
+        "replayed_failed": 10,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 10,
+        "failed_with_joint_error_gt_0p1rad": 10
+      }
+    },
+    {
+      "name": "11_A5_1.npz",
+      "sha256": "4b4038780a8377ae452b70cbb704890f5fae778f79bb60e990e216bf9e0c22cc",
+      "pairs": 701,
+      "replay": {
+        "candidates": 152,
+        "passed": 127,
+        "reasons": {
+          "passed": 127,
+          "ball_displacement_gt_2cm": 18,
+          "fell_below_drop_height": 6,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 25,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 25,
+        "failed_with_joint_error_gt_0p1rad": 19
+      }
+    },
+    {
+      "name": "11_A5_2.npz",
+      "sha256": "aa14924ae7d73494beca5d5941cbbdf9d7b31b24b2229ebfce7355d0686caf90",
+      "pairs": 726,
+      "replay": {
+        "candidates": 152,
+        "passed": 139,
+        "reasons": {
+          "passed": 139,
+          "ball_displacement_gt_2cm": 10,
+          "no_final_hand_contact": 3
+        },
+        "replayed_failed": 13,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 13,
+        "failed_with_joint_error_gt_0p1rad": 13
+      }
+    },
+    {
+      "name": "12_B1_1.npz",
+      "sha256": "7884f001bd451114e80f74c4926ccc5204941803b6a1cb1991138584685e2fcb",
+      "pairs": 689,
+      "replay": {
+        "candidates": 151,
+        "passed": 138,
+        "reasons": {
+          "passed": 138,
+          "fell_below_drop_height": 10,
+          "ball_displacement_gt_2cm": 3
+        },
+        "replayed_failed": 13,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 13,
+        "failed_with_joint_error_gt_0p1rad": 7
+      }
+    },
+    {
+      "name": "12_B1_2.npz",
+      "sha256": "ce804aa3eb5c57a657957a60b407360b410d4acc109a212a2c8492bde642cf95",
+      "pairs": 932,
+      "replay": {
+        "candidates": 194,
+        "passed": 168,
+        "reasons": {
+          "passed": 168,
+          "no_final_hand_contact": 2,
+          "ball_displacement_gt_2cm": 11,
+          "fell_below_drop_height": 13
+        },
+        "replayed_failed": 26,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 26,
+        "failed_with_joint_error_gt_0p1rad": 20
+      }
+    },
+    {
+      "name": "12_B1_3.npz",
+      "sha256": "7ac9bd8d9479f59faf9a9f6ca85ef532a07dbbadf9f213c82ef6819ead08b7c6",
+      "pairs": 1067,
+      "replay": {
+        "candidates": 216,
+        "passed": 207,
+        "reasons": {
+          "passed": 207,
+          "ball_displacement_gt_2cm": 5,
+          "fell_below_drop_height": 3,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 9,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 9,
+        "failed_with_joint_error_gt_0p1rad": 9
+      }
+    },
+    {
+      "name": "13_B2_1.npz",
+      "sha256": "41ddf9781331b8b93ac19e5e284de0715940801add82d304fb0db4f08ff728b6",
+      "pairs": 840,
+      "replay": {
+        "candidates": 180,
+        "passed": 163,
+        "reasons": {
+          "passed": 163,
+          "no_final_hand_contact": 4,
+          "ball_displacement_gt_2cm": 7,
+          "fell_below_drop_height": 6
+        },
+        "replayed_failed": 17,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 17,
+        "failed_with_joint_error_gt_0p1rad": 11
+      }
+    },
+    {
+      "name": "13_B2_2.npz",
+      "sha256": "91a412ba599bb685233315fc1cdb9852147a721d7d0b3c03194a779d94ce0393",
+      "pairs": 1036,
+      "replay": {
+        "candidates": 216,
+        "passed": 196,
+        "reasons": {
+          "passed": 196,
+          "ball_displacement_gt_2cm": 2,
+          "fell_below_drop_height": 17,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 20,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 20,
+        "failed_with_joint_error_gt_0p1rad": 4
+      }
+    },
+    {
+      "name": "13_B2_3.npz",
+      "sha256": "65a2713879e85eb38c6b97419939933fd18f7a8f5d71a4a49e0532d067e52a62",
+      "pairs": 599,
+      "replay": {
+        "candidates": 140,
+        "passed": 25,
+        "reasons": {
+          "passed": 25,
+          "fell_below_drop_height": 109,
+          "ball_displacement_gt_2cm": 4,
+          "no_final_hand_contact": 2
+        },
+        "replayed_failed": 115,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 115,
+        "failed_with_joint_error_gt_0p1rad": 15
+      }
+    },
+    {
+      "name": "13_B2_4.npz",
+      "sha256": "be30526107abe14773a12ecf4db0b7d2f27fdfc9a8e351c12a6c0e8a230fb648",
+      "pairs": 1064,
+      "replay": {
+        "candidates": 216,
+        "passed": 194,
+        "reasons": {
+          "ball_displacement_gt_2cm": 13,
+          "passed": 194,
+          "fell_below_drop_height": 6,
+          "no_final_hand_contact": 3
+        },
+        "replayed_failed": 22,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 22,
+        "failed_with_joint_error_gt_0p1rad": 16
+      }
+    },
+    {
+      "name": "14_D1_1.npz",
+      "sha256": "2ce59eecfcc523f902d587e582e937186e5c371419653cf451c86b84b811f6be",
+      "pairs": 257,
+      "replay": {
+        "candidates": 65,
+        "passed": 57,
+        "reasons": {
+          "passed": 57,
+          "fell_below_drop_height": 8
+        },
+        "replayed_failed": 8,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 8,
+        "failed_with_joint_error_gt_0p1rad": 3
+      }
+    },
+    {
+      "name": "14_D1_2.npz",
+      "sha256": "974c42e95c4c36e43c9b2d7704553a1f2c81d7ded7455975e8a8f5d2b1259993",
+      "pairs": 458,
+      "replay": {
+        "candidates": 121,
+        "passed": 111,
+        "reasons": {
+          "passed": 111,
+          "fell_below_drop_height": 9,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 10,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 10,
+        "failed_with_joint_error_gt_0p1rad": 1
+      }
+    },
+    {
+      "name": "15_D2_1.npz",
+      "sha256": "cdfa59cfef37f941971947cf18fe33b9e7b26eca129c22f8b27784622ef9a43c",
+      "pairs": 528,
+      "replay": {
+        "candidates": 107,
+        "passed": 91,
+        "reasons": {
+          "passed": 91,
+          "fell_below_drop_height": 7,
+          "no_final_hand_contact": 1,
+          "ball_displacement_gt_2cm": 8
+        },
+        "replayed_failed": 16,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 16,
+        "failed_with_joint_error_gt_0p1rad": 9
+      }
+    },
+    {
+      "name": "15_D2_2.npz",
+      "sha256": "7029dad42eda3907e59e8a41ac4b00199678ef00a0606719fde46591901be5cb",
+      "pairs": 599,
+      "replay": {
+        "candidates": 123,
+        "passed": 100,
+        "reasons": {
+          "fell_below_drop_height": 18,
+          "passed": 100,
+          "ball_displacement_gt_2cm": 5
+        },
+        "replayed_failed": 23,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 23,
+        "failed_with_joint_error_gt_0p1rad": 6
+      }
+    },
+    {
+      "name": "16_D3_1.npz",
+      "sha256": "1350dfec206b0ca58d773a1458103a2ed4dce7455b704697d1e72c3b111eacca",
+      "pairs": 385,
+      "replay": {
+        "candidates": 91,
+        "passed": 63,
+        "reasons": {
+          "passed": 63,
+          "ball_displacement_gt_2cm": 20,
+          "fell_below_drop_height": 6,
+          "no_final_hand_contact": 2
+        },
+        "replayed_failed": 28,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 28,
+        "failed_with_joint_error_gt_0p1rad": 24
+      }
+    },
+    {
+      "name": "16_D3_2.npz",
+      "sha256": "0e61af8b94146e66a88c7f8715c532e8fd8f9630d02f154a4fe1d1cbeb7f8c9f",
+      "pairs": 678,
+      "replay": {
+        "candidates": 142,
+        "passed": 104,
+        "reasons": {
+          "passed": 104,
+          "fell_below_drop_height": 14,
+          "ball_displacement_gt_2cm": 22,
+          "no_final_hand_contact": 2
+        },
+        "replayed_failed": 38,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 38,
+        "failed_with_joint_error_gt_0p1rad": 30
+      }
+    },
+    {
+      "name": "17_D4_1.npz",
+      "sha256": "a3d93f68b93f20442d8cbf939cdd89cf7aa4e3093c481b7590a2a2f9f66dec0e",
+      "pairs": 370,
+      "replay": {
+        "candidates": 95,
+        "passed": 71,
+        "reasons": {
+          "ball_displacement_gt_2cm": 6,
+          "passed": 71,
+          "fell_below_drop_height": 14,
+          "no_final_hand_contact": 4
+        },
+        "replayed_failed": 24,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 24,
+        "failed_with_joint_error_gt_0p1rad": 11
+      }
+    },
+    {
+      "name": "17_D4_2.npz",
+      "sha256": "fe3fff666de2e753373d0cde7d0db842a3b4ae9a94204a3dc88d2ee83e3aa3d0",
+      "pairs": 351,
+      "replay": {
+        "candidates": 89,
+        "passed": 68,
+        "reasons": {
+          "passed": 68,
+          "fell_below_drop_height": 20,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 21,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 21,
+        "failed_with_joint_error_gt_0p1rad": 8
+      }
+    },
+    {
+      "name": "18_E1_1.npz",
+      "sha256": "0c1cb8a41f175b00bbad765498ee5d36f9eaf77d01801c9f14af5793cf5a8d1d",
+      "pairs": 469,
+      "replay": {
+        "candidates": 106,
+        "passed": 86,
+        "reasons": {
+          "no_final_hand_contact": 5,
+          "passed": 86,
+          "ball_displacement_gt_2cm": 7,
+          "fell_below_drop_height": 8
+        },
+        "replayed_failed": 20,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 20,
+        "failed_with_joint_error_gt_0p1rad": 9
+      }
+    },
+    {
+      "name": "18_E1_2.npz",
+      "sha256": "71cae283f750f7b9d9b5308c248a1445c74c8e657202ecdcc52d2090c7e476b6",
+      "pairs": 526,
+      "replay": {
+        "candidates": 120,
+        "passed": 105,
+        "reasons": {
+          "passed": 105,
+          "no_final_hand_contact": 6,
+          "ball_displacement_gt_2cm": 1,
+          "fell_below_drop_height": 8
+        },
+        "replayed_failed": 15,
+        "failed_without_initial_contact": 1,
+        "failed_with_initial_penetration_gt_3mm": 13,
+        "failed_with_joint_error_gt_0p1rad": 9
+      }
+    },
+    {
+      "name": "18_E1_3.npz",
+      "sha256": "05ed6fe3db08b92bada69b839e43daf63bc41f36def23ba86be27c14a4a4d1e9",
+      "pairs": 706,
+      "replay": {
+        "candidates": 154,
+        "passed": 129,
+        "reasons": {
+          "passed": 129,
+          "ball_displacement_gt_2cm": 3,
+          "fell_below_drop_height": 19,
+          "no_final_hand_contact": 3
+        },
+        "replayed_failed": 25,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 25,
+        "failed_with_joint_error_gt_0p1rad": 6
+      }
+    },
+    {
+      "name": "19_E2_1.npz",
+      "sha256": "a745e228a4d64cd05e91af58f262208763816a4254c2bd56b65762ac8bcb4993",
+      "pairs": 426,
+      "replay": {
+        "candidates": 101,
+        "passed": 63,
+        "reasons": {
+          "passed": 63,
+          "fell_below_drop_height": 11,
+          "ball_displacement_gt_2cm": 27
+        },
+        "replayed_failed": 38,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 38,
+        "failed_with_joint_error_gt_0p1rad": 30
+      }
+    },
+    {
+      "name": "19_E2_2.npz",
+      "sha256": "0f2d7456ae83a01b8959f4f1a9c11220b1a5d8bc11b031cd7757b120e6a2457c",
+      "pairs": 661,
+      "replay": {
+        "candidates": 152,
+        "passed": 92,
+        "reasons": {
+          "ball_displacement_gt_2cm": 38,
+          "fell_below_drop_height": 19,
+          "passed": 92,
+          "no_final_hand_contact": 3
+        },
+        "replayed_failed": 60,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 59,
+        "failed_with_joint_error_gt_0p1rad": 48
+      }
+    },
+    {
+      "name": "19_E2_3.npz",
+      "sha256": "10b45c33bb978dc2bef06ab5c046f92ac2b40f12382cab6556a7cac45e6b0bac",
+      "pairs": 646,
+      "replay": {
+        "candidates": 145,
+        "passed": 77,
+        "reasons": {
+          "passed": 77,
+          "ball_displacement_gt_2cm": 35,
+          "fell_below_drop_height": 31,
+          "no_final_hand_contact": 2
+        },
+        "replayed_failed": 68,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 68,
+        "failed_with_joint_error_gt_0p1rad": 53
+      }
+    },
+    {
+      "name": "20_E3_1.npz",
+      "sha256": "89d2d0b5844e16db9596dbf84d2c663e35d1b0b9160849093d38f5a718f15539",
+      "pairs": 406,
+      "replay": {
+        "candidates": 104,
+        "passed": 53,
+        "reasons": {
+          "passed": 53,
+          "ball_displacement_gt_2cm": 20,
+          "fell_below_drop_height": 27,
+          "no_final_hand_contact": 4
+        },
+        "replayed_failed": 51,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 51,
+        "failed_with_joint_error_gt_0p1rad": 29
+      }
+    },
+    {
+      "name": "20_E3_2.npz",
+      "sha256": "44f5a91766fbddcef54b59be20dd516eb41e9c0044132ce65de3e547082e2ca6",
+      "pairs": 518,
+      "replay": {
+        "candidates": 129,
+        "passed": 80,
+        "reasons": {
+          "passed": 80,
+          "no_final_hand_contact": 5,
+          "ball_displacement_gt_2cm": 19,
+          "fell_below_drop_height": 25
+        },
+        "replayed_failed": 49,
+        "failed_without_initial_contact": 2,
+        "failed_with_initial_penetration_gt_3mm": 45,
+        "failed_with_joint_error_gt_0p1rad": 27
+      }
+    },
+    {
+      "name": "20_E3_3.npz",
+      "sha256": "f3cbb418492b2fdec29ae67f75e256fddfdae054fe4fb59149ada22cb6359d03",
+      "pairs": 529,
+      "replay": {
+        "candidates": 129,
+        "passed": 78,
+        "reasons": {
+          "passed": 78,
+          "fell_below_drop_height": 30,
+          "ball_displacement_gt_2cm": 20,
+          "no_final_hand_contact": 1
+        },
+        "replayed_failed": 51,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 51,
+        "failed_with_joint_error_gt_0p1rad": 30
+      }
+    },
+    {
+      "name": "21_E4_1.npz",
+      "sha256": "393e112b1a49a362db9711738a58beba5b654434895566f72e2a483c507b9816",
+      "pairs": 592,
+      "replay": {
+        "candidates": 130,
+        "passed": 96,
+        "reasons": {
+          "passed": 96,
+          "fell_below_drop_height": 8,
+          "ball_displacement_gt_2cm": 26
+        },
+        "replayed_failed": 34,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 33,
+        "failed_with_joint_error_gt_0p1rad": 27
+      }
+    },
+    {
+      "name": "21_E4_2.npz",
+      "sha256": "a17af9b39172cb7c2a4fb638ee678b0f47c2d1546f47beb728667a768f8927b0",
+      "pairs": 401,
+      "replay": {
+        "candidates": 88,
+        "passed": 53,
+        "reasons": {
+          "passed": 53,
+          "ball_displacement_gt_2cm": 23,
+          "fell_below_drop_height": 12
+        },
+        "replayed_failed": 35,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 35,
+        "failed_with_joint_error_gt_0p1rad": 24
+      }
+    },
+    {
+      "name": "22_F1_1.npz",
+      "sha256": "e33127a6da8ae8c20c076f4211f17cb6acf3cbd28b65159e55c8aac8d0d08d5c",
+      "pairs": 55,
+      "replay": {
+        "candidates": 12,
+        "passed": 8,
+        "reasons": {
+          "ball_displacement_gt_2cm": 4,
+          "passed": 8
+        },
+        "replayed_failed": 4,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 4,
+        "failed_with_joint_error_gt_0p1rad": 4
+      }
+    },
+    {
+      "name": "22_F1_2.npz",
+      "sha256": "816fbab60e644194d4e184ae4b34b7cfa82f3381715412519a7d9295bbd13fbc",
+      "pairs": 58,
+      "replay": {
+        "candidates": 12,
+        "passed": 11,
+        "reasons": {
+          "passed": 11,
+          "ball_displacement_gt_2cm": 1
+        },
+        "replayed_failed": 1,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 1,
+        "failed_with_joint_error_gt_0p1rad": 1
+      }
+    },
+    {
+      "name": "22_F1_3.npz",
+      "sha256": "9e843219b01a9b1d781570a828753c12017ff584d093fcc08883d3276e86ea06",
+      "pairs": 75,
+      "replay": {
+        "candidates": 17,
+        "passed": 14,
+        "reasons": {
+          "passed": 14,
+          "ball_displacement_gt_2cm": 2,
+          "fell_below_drop_height": 1
+        },
+        "replayed_failed": 3,
+        "failed_without_initial_contact": 0,
+        "failed_with_initial_penetration_gt_3mm": 3,
+        "failed_with_joint_error_gt_0p1rad": 3
+      }
+    }
+  ],
+  "artifacts": {
+    "verified_states.npy": "ab637c76d46c58f06fd3be86b87d6ee688b978411a1700af44360aaf2e0921cd",
+    "motion_pairs.pt": "33835b6936fdc016e152bb6448842a0a2a6ad8560b9c336544c48be3c507727f",
+    "reset_cache.npy": "0e4f83a9fc58b1f9fac64fd1d793ea9a1be9fe463e2bb5ce06cf55e99b9f61de"
+  }
+}

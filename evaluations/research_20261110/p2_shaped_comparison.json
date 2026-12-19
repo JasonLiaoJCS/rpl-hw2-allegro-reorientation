@@ -1,0 +1,144 @@
+{
+  "policies": {
+    "p2_v3": {
+      "per_object": {
+        "ball": {
+          "mean": 24.01875,
+          "drop_rate": 0.234375,
+          "base_seed_means": [
+            26.484375,
+            22.59375,
+            23.75,
+            24.390625,
+            22.875
+          ]
+        },
+        "cube": {
+          "mean": 11.08125,
+          "drop_rate": 0.246875,
+          "base_seed_means": [
+            11.59375,
+            10.6875,
+            12.09375,
+            9.8125,
+            11.21875
+          ]
+        },
+        "cylinder": {
+          "mean": 13.628125,
+          "drop_rate": 0.315625,
+          "base_seed_means": [
+            14.875,
+            11.90625,
+            13.515625,
+            14.15625,
+            13.6875
+          ]
+        }
+      },
+      "pooled_worst_object_mean": 11.08125,
+      "mean_of_per_seed_official_worst": 11.08125,
+      "minimum_base_seed_worst": 9.8125,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p2g_r1_seed0.json",
+          "sha256": "23f07904c1ef687adfdb40433d1e8ad5746adf21f1485e1af89328dc06319afb"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p2g_r1_seed100.json",
+          "sha256": "74b29bc9dac8a7acfd24e40e6219fa855f15dda816a504372cf5199e94449611"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p2g_r1_seed200.json",
+          "sha256": "4bacb8a268475bcc2ac5fdaf410d912c36a4cd57093f9fa29d70d1abdc707d5e"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p2g_r1_seed300.json",
+          "sha256": "2fd6b2c4dddda7d42b5985cb4ceee14a09522843006e95a3a431e63c43bc94dc"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p2g_r1_seed400.json",
+          "sha256": "32e23a0e763de18f8b3cbdb34d3c316009b004a628b72c260602b8367ac4ed90"
+        }
+      ]
+    },
+    "shaped": {
+      "per_object": {
+        "ball": {
+          "mean": 2.8875,
+          "drop_rate": 1.0,
+          "base_seed_means": [
+            2.71875,
+            3.25,
+            2.859375,
+            2.734375,
+            2.875
+          ]
+        },
+        "cube": {
+          "mean": 0.909375,
+          "drop_rate": 0.996875,
+          "base_seed_means": [
+            0.84375,
+            0.984375,
+            1.015625,
+            0.734375,
+            0.96875
+          ]
+        },
+        "cylinder": {
+          "mean": 1.153125,
+          "drop_rate": 0.99375,
+          "base_seed_means": [
+            1.265625,
+            1.21875,
+            0.828125,
+            1.234375,
+            1.21875
+          ]
+        }
+      },
+      "pooled_worst_object_mean": 0.909375,
+      "mean_of_per_seed_official_worst": 0.871875,
+      "minimum_base_seed_worst": 0.734375,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p2g_shaped_clean_seed0.json",
+          "sha256": "cca421f1e49e75934fb01ebec1ec6010eccbdb8c9272b042f29463406b2907c5"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p2g_shaped_clean_seed100.json",
+          "sha256": "2871c5c488e87d8f24b25559ef3ca27b25a9a148f7e3ec81043e8633c66ee408"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p2g_shaped_clean_seed200.json",
+          "sha256": "6070595abef2edd019188e4ec1a41595daf51ba2d9081b0df4b8fe7fa2cb7d92"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p2g_shaped_clean_seed300.json",
+          "sha256": "0d7f9ee31d8e915ee35f7ab163e2c4386a90a265dc800242d321f93a53c11a4c"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p2g_shaped_clean_seed400.json",
+          "sha256": "5f44473207b35c2d1565de996f4cd1bf072d48c33c2cee0953da27a1d2067dbf"
+        }
+      ]
+    }
+  },
+  "sample_counts": {
+    "p2_v3": 147505152,
+    "shaped": 147456000
+  },
+  "upgrade_eligible": false,
+  "limits": "All three object results retained. Pooled minimum is taken after pooling within each object; the per-seed-minimum mean is a separate diagnostic. Actual costs differ by one PPO batch (49152 samples), not exactly matched. No grade rule or actor observation changed by the evaluation-overlay repair."
+}

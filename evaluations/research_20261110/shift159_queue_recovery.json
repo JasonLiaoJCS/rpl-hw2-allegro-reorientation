@@ -1,0 +1,81 @@
+{
+  "time": "2026-11-10T10:17:01.252503",
+  "note": "Old failed/blocked records preserved. Both new training jobs are data-independent and have no success dependency on unrelated cylinder/P2. GPU lane capacity1 places them after current cylinder, and ascending queue order selects P2 before cube. Evaluation depends on its own successful producer.",
+  "items": [
+    {
+      "name": "p2g_base_2048_diag",
+      "args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "--config",
+        "configs/p2_base_2048_diagnostic.yaml",
+        "training.log_dir=runs/research/p2g_base_2048_diag"
+      ],
+      "state": "pending",
+      "added": 1794276581.2758284,
+      "after": []
+    },
+    {
+      "name": "p2g_base_2048_diag_eval",
+      "args": [
+        "eval",
+        "multi/yaw_absolute",
+        "runs/research/p2g_base_2048_diag/model_2999.pt",
+        "--config",
+        "configs/p2_base_2048_diagnostic.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/p2g_base_2048_diag_seed0.json"
+      ],
+      "state": "pending",
+      "added": 1794276581.528715,
+      "after": [
+        "p2g_base_2048_diag"
+      ]
+    },
+    {
+      "name": "p1g_cube_C_s2c",
+      "args": [
+        "train-gpu",
+        "so3_absolute/cube",
+        "--config",
+        "configs/research/s1_progress_asym.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "algo.seed=2",
+        "training.log_dir=runs/research/p1g_cube_C_s2c"
+      ],
+      "state": "pending",
+      "added": 1794276581.7990668,
+      "after": []
+    },
+    {
+      "name": "p1g_cube_C_s2c_eval",
+      "args": [
+        "eval",
+        "so3_absolute/cube",
+        "runs/research/p1g_cube_C_s2c/model_1499.pt",
+        "--config",
+        "configs/research/s1_progress_asym.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "0",
+        "--out",
+        "../records/research_plan/results/p1g_cube_C_s2c.json"
+      ],
+      "state": "pending",
+      "added": 1794276582.062095,
+      "after": [
+        "p1g_cube_C_s2c"
+      ]
+    }
+  ]
+}

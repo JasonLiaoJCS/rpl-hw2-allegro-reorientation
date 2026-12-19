@@ -1,0 +1,96 @@
+{
+  "policies": {
+    "v1": {
+      "base_seed_means": [
+        5.65625,
+        5.15625,
+        6.296875,
+        5.75,
+        5.828125
+      ],
+      "mean": 5.7375,
+      "minimum_seed": 5.15625,
+      "drop_rate": 0.221875,
+      "training_samples": 147456000,
+      "checkpoint": "models/p1_cube_v1.pt",
+      "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed0.json",
+          "sha256": "b94bd9b35490ca3fbfee2abc2d5ea910777a48c882ad29ef74d0ea895cf4d81e"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed100.json",
+          "sha256": "0c374f11f0ce291219191e6f049e35561feb2b9d361cfb46ae6e7b64732d480d"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed200.json",
+          "sha256": "4d921b2036fb6758e434403c5c6d52930873325b3889d623244d6019d09733e7"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed300.json",
+          "sha256": "38b5b6ba25834765977001e16c65e0344b3f394ed4cc881c9fc0e32956336eea"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed400.json",
+          "sha256": "551dc293fe574632dd0e2353478b2d91e6bd9a09e427da59cf08120437a2bf04"
+        }
+      ]
+    },
+    "v2": {
+      "base_seed_means": [
+        6.171875,
+        5.609375,
+        7.078125,
+        6.875,
+        6.3125
+      ],
+      "mean": 6.409375,
+      "minimum_seed": 5.609375,
+      "drop_rate": 0.21875,
+      "training_samples": 147456000,
+      "checkpoint": "runs/research/p1g_cube_all_long/model_1499.pt",
+      "checkpoint_sha256": "2e5b9c9d755b17610afd6ad737ee8fb720f6cbf8231caa8ad588162631964e49",
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed0.json",
+          "sha256": "4f98d5dade335068612eb90bca7df49e0e918dd9a17444d9c8c1cac5b563eb63"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed100.json",
+          "sha256": "5686463fffa3990edab443f79bceb094f29358003f002cc70b05e73d27203c59"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed200.json",
+          "sha256": "54ec0433185f7657c01817e3f825246c8c053fc827341b09b7cb48c892c30771"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed300.json",
+          "sha256": "3501b41059d1de4a4e1b9f760e1018804ddf8d0625a3b35f5b2ba8880053fa49"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed400.json",
+          "sha256": "01a3a05ef5b6c62361c6414a28d431de1594c383644554cfb2059f776e5bebed"
+        }
+      ]
+    }
+  },
+  "paired_base_seed_mean_difference": 0.671875,
+  "exploratory_five_base_seed_95ci": [
+    0.478125,
+    0.921875
+  ],
+  "all_five_seed_means_improved": true,
+  "eligible_mean_and_minimum": true,
+  "limits": "One training run for each compound recipe; evaluation bases are development/selection data. Same interaction counts, not matched gradient compute. Network, observations and reward terms differ; no single-factor attribution or independent-training-seed confirmation."
+}

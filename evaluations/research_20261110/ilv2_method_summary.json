@@ -1,0 +1,119 @@
+{
+  "paired_methods": {
+    "bc": {
+      "training_seed_means": [
+        12.790625,
+        12.921875
+      ],
+      "two_training_seed_mean": 12.85625,
+      "pooled_drop_rate": 0.2078125,
+      "min_of_ten_base_seed_means": 12.125,
+      "stage_interactions_per_policy": 65536,
+      "teacher_inclusive_per_policy": 147521536,
+      "producer_wall_seconds": [
+        52.95793581008911,
+        49.8833122253418
+      ]
+    },
+    "bcclip": {
+      "training_seed_means": [
+        11.396875,
+        11.803125
+      ],
+      "two_training_seed_mean": 11.6,
+      "pooled_drop_rate": 0.18125,
+      "min_of_ten_base_seed_means": 10.328125,
+      "stage_interactions_per_policy": 65536,
+      "teacher_inclusive_per_policy": 147521536,
+      "producer_wall_seconds": [
+        53.211427211761475,
+        55.05977272987366
+      ]
+    },
+    "dag": {
+      "training_seed_means": [
+        13.871875,
+        13.83125
+      ],
+      "two_training_seed_mean": 13.8515625,
+      "pooled_drop_rate": 0.1140625,
+      "min_of_ten_base_seed_means": 13.203125,
+      "stage_interactions_per_policy": 65536,
+      "teacher_inclusive_per_policy": 147521536,
+      "producer_wall_seconds": [
+        116.50202965736389,
+        118.49695444107056
+      ]
+    },
+    "dagclip": {
+      "training_seed_means": [
+        12.30625,
+        12.4125
+      ],
+      "two_training_seed_mean": 12.359375,
+      "pooled_drop_rate": 0.1546875,
+      "min_of_ten_base_seed_means": 11.84375,
+      "stage_interactions_per_policy": 65536,
+      "teacher_inclusive_per_policy": 147521536,
+      "producer_wall_seconds": [
+        107.10158181190491,
+        115.67974424362183
+      ]
+    }
+  },
+  "leader_at_65536": "dag",
+  "matched_scratch_PPO": {
+    "65536": {
+      "training_seed_means": [
+        0.01875,
+        0.009375
+      ],
+      "two_training_seed_mean": 0.014062499999999999,
+      "pooled_drop_rate": 0.990625,
+      "actual_interactions_per_policy": 65536,
+      "total_ancestry_interactions_per_policy": 65536,
+      "rollout_update_iterations": 1
+    },
+    "262144": {
+      "training_seed_means": [
+        0.015625,
+        0.028125
+      ],
+      "two_training_seed_mean": 0.021875,
+      "pooled_drop_rate": 0.7734375,
+      "actual_interactions_per_policy": 262144,
+      "total_ancestry_interactions_per_policy": 262144,
+      "rollout_update_iterations": 4
+    }
+  },
+  "teacher_reference_mean": 14.578125,
+  "paired_leader_fraction_of_expert": 0.9501607717041801,
+  "frozen_representative": {
+    "model": "models/il_ball_v2_dagger_raw_s1.pt",
+    "sha256": "668e0f06407dc66fff63bf9980f2ef475767ed60659418e56ac14017b8387dab",
+    "config": "configs/selected/il_ball_v2_dagger_raw.yaml",
+    "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+    "source": "runs/research/ilv2_s1_dag/round_007/best.pt",
+    "training_seed": 1,
+    "reason": "Lower seed of the leading paired method, not a further lucky-seed search; source full five-seed metrics retained."
+  },
+  "large_budget_single_seed": {
+    "base_seeds_available": 5,
+    "mean_goals": 13.853125,
+    "drop_rate": 0.075,
+    "minimum_base_seed_mean": 13.375,
+    "base_seed_means": {
+      "0": 13.609375,
+      "100": 14.609375,
+      "200": 14.15625,
+      "300": 13.515625,
+      "400": 13.375
+    },
+    "round_cluster_95ci": [
+      13.406171875,
+      14.278125
+    ],
+    "state": "complete"
+  },
+  "limits": "Two student training seeds share one expert; insufficient for a broad algorithm ranking. Five evaluation bases are development/selection data. 262144 uses four times collection and only one student seed. Frozen IL artifact is for advanced-topic reproduction and does not replace the five-cell PPO/RMA submission."
+}

@@ -1,0 +1,50 @@
+{
+  "status": "evaluated candidate; entire assignment remains incomplete",
+  "student_id": "B11501015",
+  "cell": "so3_absolute/ball",
+  "checkpoint": "models/p1_ball_v1.pt",
+  "checkpoint_sha256": "9fae8b36136388a6d6b18f2c784d0c80d418eecd8eda06c57c9c92817e299674",
+  "config": "configs/selected/p1_ball_v1.yaml",
+  "config_sha256": "5329367ce5d720d4f2bfdff314a5e6ab3ff9a7681bc66eb88950cf56cfb835e1",
+  "evaluation": "evaluations/p1_ball_v1.json",
+  "evaluation_sha256": "102cbb63436f1aa4e2fd805fd5f3fa421ea563f92577084bb6c136524f0cf8ec",
+  "original_evaluation_checkpoint": "runs/p1_ball_v1/model_374.pt",
+  "original_evaluation_config": "../jobs/p1_ball_v1/config_0_p1_ball.yaml",
+  "original_job": "p1_ball_v1",
+  "training_snapshot": "ff1ddd0edcc004f3",
+  "training_git_head": "808746120430ee8a56d5a78b7563f6d32aa999a4",
+  "training_samples": 36864000,
+  "training_sample_evidence": "CUDA expert collection read checkpoint logger: teacher_training_samples=36864000",
+  "training_wall_seconds": 1843.1863598823547,
+  "training_exit_code": 0,
+  "evaluation_summary": {
+    "num_episodes": 64,
+    "goals_per_episode": 9.875,
+    "goals_per_episode_std": 2.8034576865007255,
+    "success_rate": 0.953125,
+    "drop_rate": 0.078125,
+    "mean_episode_seconds": 18.737499999999997,
+    "mean_error_rad": 1.5785086619357256,
+    "goals_per_minute": 31.621080720480318,
+    "max_steps": 400,
+    "success_tolerance_rad": 0.4
+  },
+  "score": {
+    "metric": "goals_per_episode",
+    "value": 9.875,
+    "tier": 3,
+    "points": 3.0,
+    "max_points": 3.0,
+    "thresholds": [
+      1.5,
+      3.0,
+      5.0
+    ]
+  },
+  "notes": [
+    "Original evaluation JSON is preserved byte-for-byte; its original paths remain historical evidence.",
+    "Selected checkpoint/config copies were verified by SHA256, not renamed in the historical record.",
+    "64 deterministic public evaluation episodes; no claim about hidden scenarios or other cells.",
+    "Final checkpoint was evaluated without a sweep over intermediate checkpoints."
+  ]
+}

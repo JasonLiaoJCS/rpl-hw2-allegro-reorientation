@@ -1,0 +1,23 @@
+{
+  "last_logged_completed_samples": 12779520,
+  "last_saved_checkpoint": "runs/research/p2g_base_4096_long/model_100.pt",
+  "checkpoint_logged_samples": 9928704,
+  "bad_environment": 2026,
+  "active_object": "cube",
+  "evidence": [
+    "obj_linvel uses abs(lin_vel_w).sum(dim=1); with finite coefficient -0.3, NaN implies a NaN velocity input.",
+    "ObjectView gathers active body directly; it does not multiply inactive objects by zero.",
+    "env_id modulo three indexes ball,cube,cylinder, so2026->cube.",
+    "No terminal physics dump was emitted before RewardManager raised; missing pre-failure trace prevents causal identification."
+  ],
+  "status": "Localized to nonfinite active-cube velocity readout; integration/contact/reset initiating mechanism unresolved.2048 change is a pending experiment, not a verified fix.",
+  "reference": "https://mujoco.readthedocs.io/en/latest/computation/#gechoosingtimestepintegrator",
+  "reference_scope": "Official docs support timestep/integrator as stability factors, not the cause of this observed failure.",
+  "new_job": "p2g_base_2048_diag",
+  "new_planned_samples": 147456000,
+  "new_batch": 2048,
+  "new_iterations": 3000,
+  "new_seed": 1,
+  "new_log": "runs/research/p2g_base_2048_diag",
+  "policy": "finite reward unchanged; preserve corruption and abort. No evaluator or UniLab change."
+}

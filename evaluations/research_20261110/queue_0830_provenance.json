@@ -1,0 +1,99 @@
+{
+  "source": "Local queue at archival; current status may change.",
+  "items": [
+    {
+      "name": "p3g_teacher_research",
+      "args": [
+        "train-gpu",
+        "adapt/yaw_absolute/ball",
+        "--config",
+        "configs/p3_teacher.yaml",
+        "env.sim_dt=0.0025",
+        "algo.num_envs=4096",
+        "training.log_dir=runs/research/p3g_teacher_research"
+      ],
+      "state": "started",
+      "added": 1794261875.3690276,
+      "after": [
+        "p3g_probe_fixed",
+        "p2g_history_long"
+      ],
+      "started": 1794269756.3373506
+    },
+    {
+      "name": "p1g_cyl_all_long",
+      "args": [
+        "train-gpu",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_cyl_all_long"
+      ],
+      "state": "pending",
+      "added": 1794264478.8588548,
+      "after": [
+        "p2g_base_4096_long"
+      ]
+    },
+    {
+      "name": "p1g_cube_C_s2b",
+      "args": [
+        "train-gpu",
+        "so3_absolute/cube",
+        "--config",
+        "configs/research/s1_progress_asym.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "algo.seed=2",
+        "training.log_dir=runs/research/p1g_cube_C_s2b"
+      ],
+      "state": "pending",
+      "added": 1794269773.6884725,
+      "after": [
+        "p1g_cyl_all_long"
+      ]
+    },
+    {
+      "name": "p2g_base_4096_long",
+      "args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "--config",
+        "configs/selected/p2_v1.yaml",
+        "algo.num_envs=4096",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p2g_base_4096_long"
+      ],
+      "state": "pending",
+      "added": 1794270114.0295153,
+      "after": [
+        "p3g_teacher_research"
+      ]
+    },
+    {
+      "name": "p2g_base_4096_long_eval",
+      "args": [
+        "eval",
+        "multi/yaw_absolute",
+        "runs/research/p2g_base_4096_long/model_1499.pt",
+        "--config",
+        "configs/selected/p2_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/p2g_base_4096_long_seed0.json"
+      ],
+      "state": "pending",
+      "added": 1794270114.3131487,
+      "after": [
+        "p2g_base_4096_long"
+      ]
+    }
+  ]
+}

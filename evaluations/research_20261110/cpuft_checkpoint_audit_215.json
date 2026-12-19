@@ -1,0 +1,443 @@
+{
+  "verified": [
+    {
+      "training_job": "p1c_cube_long_cpuft",
+      "parent": "runs/research/p1g_cube_all_long/model_1499.pt",
+      "parent_sha256": "2e5b9c9d755b17610afd6ad737ee8fb720f6cbf8231caa8ad588162631964e49",
+      "parent_saved_iteration": 1499,
+      "parent_training_samples": 147456000,
+      "resume_iterations": 1200,
+      "expected_final_iteration": 2698,
+      "expected_new_samples": 7372800,
+      "eval_items": [
+        {
+          "path": "jobs/_queue/0614_p1c_cube_long_cpuft_seed0.json",
+          "name": "p1c_cube_long_cpuft_seed0",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/cube",
+            "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+            "--config",
+            "configs/research/t1_all.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "0",
+            "--out",
+            "../records/research_plan/results/p1c_cube_long_cpuft_seed0.json"
+          ],
+          "after": [
+            "p1c_cube_long_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0615_p1c_cube_long_cpuft_seed100.json",
+          "name": "p1c_cube_long_cpuft_seed100",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/cube",
+            "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+            "--config",
+            "configs/research/t1_all.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "100",
+            "--out",
+            "../records/research_plan/results/p1c_cube_long_cpuft_seed100.json"
+          ],
+          "after": [
+            "p1c_cube_long_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0616_p1c_cube_long_cpuft_seed200.json",
+          "name": "p1c_cube_long_cpuft_seed200",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/cube",
+            "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+            "--config",
+            "configs/research/t1_all.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "200",
+            "--out",
+            "../records/research_plan/results/p1c_cube_long_cpuft_seed200.json"
+          ],
+          "after": [
+            "p1c_cube_long_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0617_p1c_cube_long_cpuft_seed300.json",
+          "name": "p1c_cube_long_cpuft_seed300",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/cube",
+            "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+            "--config",
+            "configs/research/t1_all.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "300",
+            "--out",
+            "../records/research_plan/results/p1c_cube_long_cpuft_seed300.json"
+          ],
+          "after": [
+            "p1c_cube_long_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0618_p1c_cube_long_cpuft_seed400.json",
+          "name": "p1c_cube_long_cpuft_seed400",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/cube",
+            "runs/research/p1c_cube_long_cpuft/model_2698.pt",
+            "--config",
+            "configs/research/t1_all.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "400",
+            "--out",
+            "../records/research_plan/results/p1c_cube_long_cpuft_seed400.json"
+          ],
+          "after": [
+            "p1c_cube_long_cpuft"
+          ]
+        }
+      ]
+    },
+    {
+      "training_job": "p1c_ball_v2_cpuft",
+      "parent": "models/p1_ball_v2.pt",
+      "parent_sha256": "11e20910213f53245afa41623bae22d07164c92fc882f9f92e3b23859ff0b533",
+      "parent_saved_iteration": 1499,
+      "parent_training_samples": 147456000,
+      "resume_iterations": 1200,
+      "expected_final_iteration": 2698,
+      "expected_new_samples": 7372800,
+      "eval_items": [
+        {
+          "path": "jobs/_queue/0620_p1c_ball_v2_cpuft_seed0.json",
+          "name": "p1c_ball_v2_cpuft_seed0",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/ball",
+            "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+            "--config",
+            "configs/selected/p1_ball_v2.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "0",
+            "--out",
+            "../records/research_plan/results/p1c_ball_v2_cpuft_seed0.json"
+          ],
+          "after": [
+            "p1c_ball_v2_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0621_p1c_ball_v2_cpuft_seed100.json",
+          "name": "p1c_ball_v2_cpuft_seed100",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/ball",
+            "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+            "--config",
+            "configs/selected/p1_ball_v2.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "100",
+            "--out",
+            "../records/research_plan/results/p1c_ball_v2_cpuft_seed100.json"
+          ],
+          "after": [
+            "p1c_ball_v2_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0622_p1c_ball_v2_cpuft_seed200.json",
+          "name": "p1c_ball_v2_cpuft_seed200",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/ball",
+            "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+            "--config",
+            "configs/selected/p1_ball_v2.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "200",
+            "--out",
+            "../records/research_plan/results/p1c_ball_v2_cpuft_seed200.json"
+          ],
+          "after": [
+            "p1c_ball_v2_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0623_p1c_ball_v2_cpuft_seed300.json",
+          "name": "p1c_ball_v2_cpuft_seed300",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/ball",
+            "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+            "--config",
+            "configs/selected/p1_ball_v2.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "300",
+            "--out",
+            "../records/research_plan/results/p1c_ball_v2_cpuft_seed300.json"
+          ],
+          "after": [
+            "p1c_ball_v2_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0624_p1c_ball_v2_cpuft_seed400.json",
+          "name": "p1c_ball_v2_cpuft_seed400",
+          "state": "pending",
+          "checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "expected_checkpoint": "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "so3_absolute/ball",
+            "runs/research/p1c_ball_v2_cpuft/model_2698.pt",
+            "--config",
+            "configs/selected/p1_ball_v2.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "400",
+            "--out",
+            "../records/research_plan/results/p1c_ball_v2_cpuft_seed400.json"
+          ],
+          "after": [
+            "p1c_ball_v2_cpuft"
+          ]
+        }
+      ]
+    },
+    {
+      "training_job": "p2c_v3_cpuft",
+      "parent": "models/p2_v3.pt",
+      "parent_sha256": "865a63b6a08a6c25a3467a1da0f58b04429112b8c7ab4ee2db64e327b2ff7481",
+      "parent_saved_iteration": 2999,
+      "parent_training_samples": 147505152,
+      "resume_iterations": 1200,
+      "expected_final_iteration": 4198,
+      "expected_new_samples": 7372800,
+      "eval_items": [
+        {
+          "path": "jobs/_queue/0626_p2c_v3_cpuft_seed0.json",
+          "name": "p2c_v3_cpuft_seed0",
+          "state": "pending",
+          "checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "expected_checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "multi/yaw_absolute",
+            "runs/research/p2c_v3_cpuft/model_4198.pt",
+            "--config",
+            "configs/selected/p2_v3.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "0",
+            "--out",
+            "../records/research_plan/results/p2c_v3_cpuft_seed0.json"
+          ],
+          "after": [
+            "p2c_v3_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0627_p2c_v3_cpuft_seed100.json",
+          "name": "p2c_v3_cpuft_seed100",
+          "state": "pending",
+          "checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "expected_checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "multi/yaw_absolute",
+            "runs/research/p2c_v3_cpuft/model_4198.pt",
+            "--config",
+            "configs/selected/p2_v3.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "100",
+            "--out",
+            "../records/research_plan/results/p2c_v3_cpuft_seed100.json"
+          ],
+          "after": [
+            "p2c_v3_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0628_p2c_v3_cpuft_seed200.json",
+          "name": "p2c_v3_cpuft_seed200",
+          "state": "pending",
+          "checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "expected_checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "multi/yaw_absolute",
+            "runs/research/p2c_v3_cpuft/model_4198.pt",
+            "--config",
+            "configs/selected/p2_v3.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "200",
+            "--out",
+            "../records/research_plan/results/p2c_v3_cpuft_seed200.json"
+          ],
+          "after": [
+            "p2c_v3_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0629_p2c_v3_cpuft_seed300.json",
+          "name": "p2c_v3_cpuft_seed300",
+          "state": "pending",
+          "checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "expected_checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "multi/yaw_absolute",
+            "runs/research/p2c_v3_cpuft/model_4198.pt",
+            "--config",
+            "configs/selected/p2_v3.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "300",
+            "--out",
+            "../records/research_plan/results/p2c_v3_cpuft_seed300.json"
+          ],
+          "after": [
+            "p2c_v3_cpuft"
+          ]
+        },
+        {
+          "path": "jobs/_queue/0630_p2c_v3_cpuft_seed400.json",
+          "name": "p2c_v3_cpuft_seed400",
+          "state": "pending",
+          "checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "expected_checkpoint": "runs/research/p2c_v3_cpuft/model_4198.pt",
+          "matches": true,
+          "args": [
+            "eval",
+            "multi/yaw_absolute",
+            "runs/research/p2c_v3_cpuft/model_4198.pt",
+            "--config",
+            "configs/selected/p2_v3.yaml",
+            "--episodes",
+            "64",
+            "--num-envs",
+            "16",
+            "--seed",
+            "400",
+            "--out",
+            "../records/research_plan/results/p2c_v3_cpuft_seed400.json"
+          ],
+          "after": [
+            "p2c_v3_cpuft"
+          ]
+        }
+      ]
+    }
+  ],
+  "all_fifteen_checkpoint_paths_match": true,
+  "resume_semantics": "rsl_rl loads the saved iteration as start_it, loops range(start_it,start_it+1200), assigns current_learning_iteration=it and saves that current index. Thus final=parent_iter+1199; the saved index is repeated at continuation.",
+  "runner_source": "/opt/hw2/UniLab/.venv/lib/python3.12/site-packages/rsl_rl/runners/on_policy_runner.py",
+  "runner_source_sha256": "39358a0a60219fdb360df7acddf80f6a382837aa58e2ec0ccf875df4afee4825",
+  "runner_evidence_lines": [
+    "start_it = self.current_learning_iteration",
+    "total_it = start_it + num_learning_iterations",
+    "for it in range(start_it, total_it):",
+    "self.current_learning_iteration = it",
+    "self.save(os.path.join(self.logger.log_dir, f\"model_{self.current_learning_iteration}.pt\"))  # type: ignore",
+    "self.current_learning_iteration = loaded_dict[\"iter\"]"
+  ],
+  "limits": "Verifies scheduled target paths and counters, not future training completion or policy quality. No training job, permissions or environment changed."
+}

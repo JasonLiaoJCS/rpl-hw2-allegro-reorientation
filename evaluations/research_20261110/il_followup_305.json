@@ -1,0 +1,2226 @@
+{
+  "completed_grids": {
+    "raw_8x_s1": {
+      "checkpoint": "runs/research/ilc_multi_raw8x_s1/round_007/best.pt",
+      "checkpoint_sha256": "338c742a31c11741cb6b152d337b7a4d37e4cf5d66e17fab9e2b79fb06f2ab30",
+      "cost": {
+        "total_interactions": 451313664,
+        "teacher_interactions": 449740800,
+        "new_interactions": 1572864,
+        "new_interactions_per_object": 524288
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilc_multi_raw8x_s1_seed0.json",
+          "sha256": "9c7f0a3307f40555d5fdd6e5d245514267797294b8523fe78c4b98723f438c93"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilc_multi_raw8x_s1_seed100.json",
+          "sha256": "b6b9c36cea524065e76eb44525ee2c8ae37a3b33593aae611c380da5c534d26f"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilc_multi_raw8x_s1_seed200.json",
+          "sha256": "6bbfb62b788baf7f99f662a41d403fba2a9e80bab8e76110b464d78b8a3d885c"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilc_multi_raw8x_s1_seed300.json",
+          "sha256": "c77b6b880e8a630be0e4426da0e8f8d0cdde17291053c09cdabaf7b123177f66"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilc_multi_raw8x_s1_seed400.json",
+          "sha256": "d1d9fb2b2cca31fd9fda2d8f6fad7faad63b37edd4b6a74311c89f39a22eca5e"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 7.8125,
+              "cube": 5.65625,
+              "cylinder": 5.59375
+            },
+            "worst": 5.59375
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 6.640625,
+              "cube": 5.65625,
+              "cylinder": 5.8125
+            },
+            "worst": 5.65625
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 8.03125,
+              "cube": 5.4375,
+              "cylinder": 5.75
+            },
+            "worst": 5.4375
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 7.359375,
+              "cube": 5.53125,
+              "cylinder": 6.765625
+            },
+            "worst": 5.53125
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 5.984375,
+              "cube": 6.453125,
+              "cylinder": 6.328125
+            },
+            "worst": 5.984375
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 7.165625,
+            "drop_rate": 0.578125,
+            "cluster_bootstrap_95ci": [
+              6.54375,
+              7.75625
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.746875,
+            "drop_rate": 0.3,
+            "cluster_bootstrap_95ci": [
+              5.3625,
+              6.121953124999999
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 6.05,
+            "drop_rate": 0.35625,
+            "cluster_bootstrap_95ci": [
+              5.696875,
+              6.4125
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 5.746875,
+        "worst_pooled_mean_cluster_95ci": [
+          5.3625,
+          6.040625
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 5.640625,
+        "min_base_worst": 5.4375,
+        "mean_drop_across_objects": 0.4114583333333333
+      }
+    },
+    "raw_8x_s2": {
+      "checkpoint": "runs/research/ilc_multi_raw8x_s2/round_007/best.pt",
+      "checkpoint_sha256": "2bcbcb0e399a2da1941f90f6302324f1b264e8b0df5a24971a6f191448df1887",
+      "cost": {
+        "total_interactions": 451313664,
+        "teacher_interactions": 449740800,
+        "new_interactions": 1572864,
+        "new_interactions_per_object": 524288
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilc_multi_raw8x_s2_seed0.json",
+          "sha256": "1226b2f412cad18f0bb7810301492db038edb178db65eacfc1e04b45421da51d"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilc_multi_raw8x_s2_seed100.json",
+          "sha256": "caac022f0941d358f98bd81c81ec3eb7426e346bb9c32a806fb81c4a905f919c"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilc_multi_raw8x_s2_seed200.json",
+          "sha256": "f1700315df2bd999155b48b56e6c561aa36c970ee92c87f30e20202bf5cc7cb1"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilc_multi_raw8x_s2_seed300.json",
+          "sha256": "35951c5ee7d6b7bdd8e6408b75ac0627daddb56a6c65a64400b809986efd3110"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilc_multi_raw8x_s2_seed400.json",
+          "sha256": "0b7c5fe9be3586b091d228320f0233f3329b0f0e0359396833890c40521c3528"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 7.578125,
+              "cube": 6.015625,
+              "cylinder": 5.65625
+            },
+            "worst": 5.65625
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 7.15625,
+              "cube": 6.375,
+              "cylinder": 5.046875
+            },
+            "worst": 5.046875
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 6.515625,
+              "cube": 6.0,
+              "cylinder": 5.96875
+            },
+            "worst": 5.96875
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 6.4375,
+              "cube": 6.4375,
+              "cylinder": 6.015625
+            },
+            "worst": 6.015625
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 6.78125,
+              "cube": 5.484375,
+              "cylinder": 5.9375
+            },
+            "worst": 5.484375
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 6.89375,
+            "drop_rate": 0.615625,
+            "cluster_bootstrap_95ci": [
+              6.146875,
+              7.66875
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 6.0625,
+            "drop_rate": 0.24375,
+            "cluster_bootstrap_95ci": [
+              5.821875,
+              6.303125
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.725,
+            "drop_rate": 0.39375,
+            "cluster_bootstrap_95ci": [
+              5.365625,
+              6.08125
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 5.725,
+        "worst_pooled_mean_cluster_95ci": [
+          5.365625,
+          6.028125
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 5.634375,
+        "min_base_worst": 5.046875,
+        "mean_drop_across_objects": 0.41770833333333335
+      }
+    },
+    "raw_8x_s3": {
+      "checkpoint": "runs/research/ilc_multi_raw8x_s3/round_007/best.pt",
+      "checkpoint_sha256": "3adadfd7a79bd2ceb370e027e9c249a9b2dd4041a591a6a24fc581a13dd0f5ae",
+      "cost": {
+        "total_interactions": 451313664,
+        "teacher_interactions": 449740800,
+        "new_interactions": 1572864,
+        "new_interactions_per_object": 524288
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilc_multi_raw8x_s3_seed0.json",
+          "sha256": "6c64dab4f74366ea02f59886c57e6b784a8e10f6d81dcffdf5ffc01f27131192"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilc_multi_raw8x_s3_seed100.json",
+          "sha256": "73bd21158b491b68d466204530e3125bdb47b557f1602ec2d4ae3cedcfd542a5"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilc_multi_raw8x_s3_seed200.json",
+          "sha256": "bf361a907834f9840d4554799ace62e497630fccab5b4b3a4063e4cfb1703a53"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilc_multi_raw8x_s3_seed300.json",
+          "sha256": "68025f7e3fe42acccdc11c5428a611d5770d261f136da685c52c7e928d6efcbe"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilc_multi_raw8x_s3_seed400.json",
+          "sha256": "882a725f9942281828959fcce865dd427f94946b59bc77625cde90eae62cec99"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 7.328125,
+              "cube": 6.28125,
+              "cylinder": 6.390625
+            },
+            "worst": 6.28125
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 7.421875,
+              "cube": 5.5625,
+              "cylinder": 4.875
+            },
+            "worst": 4.875
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 5.75,
+              "cube": 5.6875,
+              "cylinder": 5.65625
+            },
+            "worst": 5.65625
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 6.90625,
+              "cube": 6.296875,
+              "cylinder": 6.265625
+            },
+            "worst": 6.265625
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 7.78125,
+              "cube": 5.796875,
+              "cylinder": 5.21875
+            },
+            "worst": 5.21875
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 7.0375,
+            "drop_rate": 0.6,
+            "cluster_bootstrap_95ci": [
+              6.36875,
+              7.762578124999999
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.925,
+            "drop_rate": 0.29375,
+            "cluster_bootstrap_95ci": [
+              5.571796875,
+              6.284375
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.68125,
+            "drop_rate": 0.409375,
+            "cluster_bootstrap_95ci": [
+              5.271875,
+              6.090703124999999
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 5.68125,
+        "worst_pooled_mean_cluster_95ci": [
+          5.271875,
+          5.9875
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 5.659375,
+        "min_base_worst": 4.875,
+        "mean_drop_across_objects": 0.434375
+      }
+    },
+    "raw_16x_s1": {
+      "checkpoint": "runs/research/ilc_multi_raw16x_s1/round_007/best.pt",
+      "checkpoint_sha256": "c61c4fe416fec6ee82b7264faadeb5872128f39e0cf18de9bf0c42295a95247e",
+      "cost": {
+        "total_interactions": 452886528,
+        "teacher_interactions": 449740800,
+        "new_interactions": 3145728,
+        "new_interactions_per_object": 1048576
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilc_multi_raw16x_s1_seed0.json",
+          "sha256": "23a6307994f0fbaa88b96bcb2b85ca3711f14dc6440113fdc96fe77b62031eae"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilc_multi_raw16x_s1_seed100.json",
+          "sha256": "64da4e515686d3aabf7b0a889d120d6b870d97c7940f86ed8000775494bfdd3b"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilc_multi_raw16x_s1_seed200.json",
+          "sha256": "e5a4f3723470ba70365bdf5b6d0971e4171264aaa0ce4bf49e7ad06ed45f42e3"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilc_multi_raw16x_s1_seed300.json",
+          "sha256": "c28df40ea7218f1c4f9a1f37c89e307925968ae902cdc545bbaa04c0cb4c874b"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilc_multi_raw16x_s1_seed400.json",
+          "sha256": "71abac88f0c05ef67f67dff0c736e61ed6571cb607960f8158b46dfab8dfa125"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 7.5,
+              "cube": 5.984375,
+              "cylinder": 5.875
+            },
+            "worst": 5.875
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 7.71875,
+              "cube": 5.84375,
+              "cylinder": 5.171875
+            },
+            "worst": 5.171875
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 8.109375,
+              "cube": 6.046875,
+              "cylinder": 5.0625
+            },
+            "worst": 5.0625
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 7.90625,
+              "cube": 6.4375,
+              "cylinder": 5.84375
+            },
+            "worst": 5.84375
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 8.375,
+              "cube": 5.34375,
+              "cylinder": 6.140625
+            },
+            "worst": 5.34375
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 7.921875,
+            "drop_rate": 0.53125,
+            "cluster_bootstrap_95ci": [
+              7.4875,
+              8.359375
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.93125,
+            "drop_rate": 0.31875,
+            "cluster_bootstrap_95ci": [
+              5.609375,
+              6.253125
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.61875,
+            "drop_rate": 0.403125,
+            "cluster_bootstrap_95ci": [
+              5.240625,
+              6.025
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 5.61875,
+        "worst_pooled_mean_cluster_95ci": [
+          5.240546875,
+          5.88125
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 5.459375,
+        "min_base_worst": 5.0625,
+        "mean_drop_across_objects": 0.41770833333333335
+      }
+    },
+    "wide_8x_s1": {
+      "checkpoint": "runs/research/ilc_multi_wide8x_s1/round_007/best.pt",
+      "checkpoint_sha256": "d53fdaf878b486d078afecff33ad8fd72e6d5c07d231c2e110b3a393dd329c36",
+      "cost": {
+        "total_interactions": 451313664,
+        "teacher_interactions": 449740800,
+        "new_interactions": 1572864,
+        "new_interactions_per_object": 524288
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilc_multi_wide8x_s1_seed0.json",
+          "sha256": "a09e5bb8cea2a8aa4ae1f611db7f84527ffa9346c41bdc79d63065c09b398fa7"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilc_multi_wide8x_s1_seed100.json",
+          "sha256": "c7d44c11a9c6ef0adece3fad2746dc7d97fa50040f5372d7acd7ff9997684393"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilc_multi_wide8x_s1_seed200.json",
+          "sha256": "f9b234841ff1c6a29e5e8b43e45c0d7c689833336b4b0fedfe47256a93320a54"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilc_multi_wide8x_s1_seed300.json",
+          "sha256": "01eac23958d9a3087394b6bfe25f06b743441c69a59d4c39b6a926b2239c6510"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilc_multi_wide8x_s1_seed400.json",
+          "sha256": "cfd2ad184f972b57db0f66a33eb8690df140f64a4b61e5b3ca3488f30626319e"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 7.0625,
+              "cube": 6.421875,
+              "cylinder": 5.890625
+            },
+            "worst": 5.890625
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 8.296875,
+              "cube": 6.484375,
+              "cylinder": 5.109375
+            },
+            "worst": 5.109375
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 6.09375,
+              "cube": 6.4375,
+              "cylinder": 5.84375
+            },
+            "worst": 5.84375
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 5.5625,
+              "cube": 6.703125,
+              "cylinder": 6.5
+            },
+            "worst": 5.5625
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 7.3125,
+              "cube": 5.78125,
+              "cylinder": 5.84375
+            },
+            "worst": 5.78125
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 6.865625,
+            "drop_rate": 0.59375,
+            "cluster_bootstrap_95ci": [
+              6.18125,
+              7.625
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 6.365625,
+            "drop_rate": 0.240625,
+            "cluster_bootstrap_95ci": [
+              6.05,
+              6.709375
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.8375,
+            "drop_rate": 0.375,
+            "cluster_bootstrap_95ci": [
+              5.465625,
+              6.23125
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 5.8375,
+        "worst_pooled_mean_cluster_95ci": [
+          5.465625,
+          6.1875
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 5.6375,
+        "min_base_worst": 5.109375,
+        "mean_drop_across_objects": 0.403125
+      }
+    },
+    "wide_8x_s2": {
+      "checkpoint": "runs/research/ilc_multi_wide8x_s2/round_007/best.pt",
+      "checkpoint_sha256": "1ce6c70112bd94d440b3104fa8333563be48c6ac625a3c6e7fb6b5b7249e0e9b",
+      "cost": {
+        "total_interactions": 451313664,
+        "teacher_interactions": 449740800,
+        "new_interactions": 1572864,
+        "new_interactions_per_object": 524288
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilc_multi_wide8x_s2_seed0.json",
+          "sha256": "f4addb4da1e91fdde82dd47bead0f4db1c47e41972123ac164e2396390e89988"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilc_multi_wide8x_s2_seed100.json",
+          "sha256": "69cb7e03038e8e8ca0eb27aa1842deca7057ba841c604ddfef3916c315c1c9aa"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilc_multi_wide8x_s2_seed200.json",
+          "sha256": "2c743e45617346cec4a2a3cf9b72406e894b6cc080088a0cb4779d6b670ce368"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilc_multi_wide8x_s2_seed300.json",
+          "sha256": "09de5bd6c5667bc06f393aab676041c5da7fff698ebf196a4eb76731073b79da"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilc_multi_wide8x_s2_seed400.json",
+          "sha256": "5f758beee1897070d724db830643adfe768fbefbaf20ad4e2965451beade388d"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 6.125,
+              "cube": 6.078125,
+              "cylinder": 6.375
+            },
+            "worst": 6.078125
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 5.640625,
+              "cube": 5.625,
+              "cylinder": 5.265625
+            },
+            "worst": 5.265625
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 5.96875,
+              "cube": 5.84375,
+              "cylinder": 5.328125
+            },
+            "worst": 5.328125
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 5.359375,
+              "cube": 6.28125,
+              "cylinder": 6.484375
+            },
+            "worst": 5.359375
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 5.78125,
+              "cube": 6.125,
+              "cylinder": 5.4375
+            },
+            "worst": 5.4375
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.775,
+            "drop_rate": 0.659375,
+            "cluster_bootstrap_95ci": [
+              5.134296875,
+              6.34375
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.990625,
+            "drop_rate": 0.271875,
+            "cluster_bootstrap_95ci": [
+              5.665546875,
+              6.328125
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.778125,
+            "drop_rate": 0.41875,
+            "cluster_bootstrap_95ci": [
+              5.28125,
+              6.2625
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 5.775,
+        "worst_pooled_mean_cluster_95ci": [
+          5.10625,
+          5.9625
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 5.49375,
+        "min_base_worst": 5.265625,
+        "mean_drop_across_objects": 0.45
+      }
+    },
+    "ppo_1k_s1": {
+      "checkpoint": "runs/research/p2g_so3_v3recipe/model_1000.pt",
+      "checkpoint_sha256": "4200269250692393bdbb315da717898da1844570e03c21e1dd774250819c424f",
+      "cost": {
+        "total_interactions": 49201152
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "p2g_so3_v3recipe_m1000_seed0.json",
+          "sha256": "e13aaa4b5d8ca12479567e570702cd742e2859482d69dd34932a7604be86ea07"
+        },
+        {
+          "base_seed": 100,
+          "file": "p2g_so3_v3recipe_m1000_seed100.json",
+          "sha256": "fb5fa147c44a6787c74f2453270a046ffb4dcdd4a2b66324f707b37a522b380b"
+        },
+        {
+          "base_seed": 200,
+          "file": "p2g_so3_v3recipe_m1000_seed200.json",
+          "sha256": "d4bcba2c662f580a0c370145e3d4266b06e4ccf24d7c53192bd0eacc243fabb7"
+        },
+        {
+          "base_seed": 300,
+          "file": "p2g_so3_v3recipe_m1000_seed300.json",
+          "sha256": "0c71bab407df12e556e3494d02910b38196a866eae254c3eb21e3b4753cc82d1"
+        },
+        {
+          "base_seed": 400,
+          "file": "p2g_so3_v3recipe_m1000_seed400.json",
+          "sha256": "730d19b661e2600f8c20b862c4e44feb92326a42a3abaeb2894e7aba0c283702"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 6.84375,
+              "cube": 4.1875,
+              "cylinder": 4.671875
+            },
+            "worst": 4.1875
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 6.890625,
+              "cube": 4.703125,
+              "cylinder": 4.890625
+            },
+            "worst": 4.703125
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 7.25,
+              "cube": 4.890625,
+              "cylinder": 5.140625
+            },
+            "worst": 4.890625
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 7.1875,
+              "cube": 4.359375,
+              "cylinder": 5.671875
+            },
+            "worst": 4.359375
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 6.25,
+              "cube": 4.265625,
+              "cylinder": 5.125
+            },
+            "worst": 4.265625
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 6.884375,
+            "drop_rate": 0.40625,
+            "cluster_bootstrap_95ci": [
+              6.453125,
+              7.328125
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 4.48125,
+            "drop_rate": 0.128125,
+            "cluster_bootstrap_95ci": [
+              4.209375,
+              4.71875
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.1,
+            "drop_rate": 0.196875,
+            "cluster_bootstrap_95ci": [
+              4.8625,
+              5.334375
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 4.48125,
+        "worst_pooled_mean_cluster_95ci": [
+          4.209375,
+          4.71875
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 4.48125,
+        "min_base_worst": 4.1875,
+        "mean_drop_across_objects": 0.24375000000000002
+      }
+    },
+    "ppo_1k_s2": {
+      "checkpoint": "runs/research/p2g_so3_v3recipe_s2/model_1000.pt",
+      "checkpoint_sha256": "ae234084baaee479a240c784c75951f71e29ae0aa5a5a0ee51882c310f6a7121",
+      "cost": {
+        "total_interactions": 49201152
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "p2g_so3_v3recipe_s2_m1000_seed0.json",
+          "sha256": "8877c508af04d02b43052eb242fc618670f9d853a7228b666b1266f3ed971fd8"
+        },
+        {
+          "base_seed": 100,
+          "file": "p2g_so3_v3recipe_s2_m1000_seed100.json",
+          "sha256": "72c6c17059bc21ea0b16f533704fda2229931f7955e3ec9ae714ed4e9179fe6b"
+        },
+        {
+          "base_seed": 200,
+          "file": "p2g_so3_v3recipe_s2_m1000_seed200.json",
+          "sha256": "2fd70bb2a983cd14216ec83f5a4c8a8afab12868a0337f27b5fa78c8a9a4a2f4"
+        },
+        {
+          "base_seed": 300,
+          "file": "p2g_so3_v3recipe_s2_m1000_seed300.json",
+          "sha256": "05577f5c6de028a163b31119f8cfe0a896f165677e124da2715aeb0788400eed"
+        },
+        {
+          "base_seed": 400,
+          "file": "p2g_so3_v3recipe_s2_m1000_seed400.json",
+          "sha256": "babfc0e40a40505ea88fe06253fde3bafbc879e0b7e93c1727f230df0a67b640"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 7.375,
+              "cube": 4.296875,
+              "cylinder": 4.9375
+            },
+            "worst": 4.296875
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 7.625,
+              "cube": 4.21875,
+              "cylinder": 4.96875
+            },
+            "worst": 4.21875
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 7.15625,
+              "cube": 4.203125,
+              "cylinder": 4.921875
+            },
+            "worst": 4.203125
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 7.703125,
+              "cube": 4.515625,
+              "cylinder": 4.953125
+            },
+            "worst": 4.515625
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 6.828125,
+              "cube": 4.234375,
+              "cylinder": 4.8125
+            },
+            "worst": 4.234375
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 7.3375,
+            "drop_rate": 0.3,
+            "cluster_bootstrap_95ci": [
+              6.878125,
+              7.765703124999999
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 4.29375,
+            "drop_rate": 0.171875,
+            "cluster_bootstrap_95ci": [
+              4.0625,
+              4.51875
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 4.91875,
+            "drop_rate": 0.23125,
+            "cluster_bootstrap_95ci": [
+              4.653125,
+              5.1875
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 4.29375,
+        "worst_pooled_mean_cluster_95ci": [
+          4.0625,
+          4.51875
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 4.29375,
+        "min_base_worst": 4.203125,
+        "mean_drop_across_objects": 0.234375
+      }
+    },
+    "demo_1k_s1": {
+      "checkpoint": "runs/research/ilg_multi_demobc_s1/model_999.pt",
+      "checkpoint_sha256": "b1e2ed5df1934148c12d4c958a2d095cb6ce9de30dde2ae11b5871a418f4db9a",
+      "cost": {
+        "total_interactions": 49152000
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilg_multi_demobc_s1_final_seed0.json",
+          "sha256": "e54f96a3f60f6b4ebcb1ba798a6508269fe925fb4c664e20331c9a504dab48a9"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilg_multi_demobc_s1_final_seed100.json",
+          "sha256": "ced76c843593c2f43c2a3847d6c951e549ddeb83e7e09e2972a0f4bbdc458d3e"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilg_multi_demobc_s1_final_seed200.json",
+          "sha256": "c41541084b1a6ecac699a4ee989f2fb71099e6529871ea935967da7fb0e701b7"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilg_multi_demobc_s1_final_seed300.json",
+          "sha256": "e098e59ca6c7a8c03d27e0d8c930e3df0c85e841bc491d31657d7eea8baaa46a"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilg_multi_demobc_s1_final_seed400.json",
+          "sha256": "7643521ef6df653a419e852fdb8ea14e45465579933b42ae1d7c07c013e59daa"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 9.84375,
+              "cube": 4.40625,
+              "cylinder": 5.84375
+            },
+            "worst": 4.40625
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 10.140625,
+              "cube": 4.03125,
+              "cylinder": 5.625
+            },
+            "worst": 4.03125
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 11.140625,
+              "cube": 4.296875,
+              "cylinder": 5.53125
+            },
+            "worst": 4.296875
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 11.046875,
+              "cube": 4.046875,
+              "cylinder": 5.75
+            },
+            "worst": 4.046875
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 10.1875,
+              "cube": 3.875,
+              "cylinder": 6.03125
+            },
+            "worst": 3.875
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 10.471875,
+            "drop_rate": 0.303125,
+            "cluster_bootstrap_95ci": [
+              9.890625,
+              11.10625
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 4.13125,
+            "drop_rate": 0.2625,
+            "cluster_bootstrap_95ci": [
+              3.903125,
+              4.378125
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.75625,
+            "drop_rate": 0.28125,
+            "cluster_bootstrap_95ci": [
+              5.45625,
+              6.05625
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 4.13125,
+        "worst_pooled_mean_cluster_95ci": [
+          3.903125,
+          4.378125
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 4.13125,
+        "min_base_worst": 3.875,
+        "mean_drop_across_objects": 0.28229166666666666
+      }
+    },
+    "demo_1k_s2": {
+      "checkpoint": "runs/research/ilg_multi_demobc_s2/model_999.pt",
+      "checkpoint_sha256": "3e70ff2acb9e930025e47ab9ffb76b3a435053ba2bd6a943a9d8f42d441fcb03",
+      "cost": {
+        "total_interactions": 49152000
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "ilg_multi_demobc_s2_final_seed0.json",
+          "sha256": "dd7e4a0b486e0372f2ac30d7f278d636df83839471016c33514743847a64b0a8"
+        },
+        {
+          "base_seed": 100,
+          "file": "ilg_multi_demobc_s2_final_seed100.json",
+          "sha256": "b76ee396b1fdb63426bba6d12f09d960ec5e4bd13ffcd9a175e868cf430c744b"
+        },
+        {
+          "base_seed": 200,
+          "file": "ilg_multi_demobc_s2_final_seed200.json",
+          "sha256": "c79cd714b504e092351ac82bcebcdeb37df80a2dbc6d30d4dcbb36aece769684"
+        },
+        {
+          "base_seed": 300,
+          "file": "ilg_multi_demobc_s2_final_seed300.json",
+          "sha256": "f900f26e64df090de520672e201381611857ed022261e66c553b2f33e16c9ea7"
+        },
+        {
+          "base_seed": 400,
+          "file": "ilg_multi_demobc_s2_final_seed400.json",
+          "sha256": "32eff5d7ef784bb17960e8361fe1b56f8046060d91f2fa8edf7b6dd9ae9f2752"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 10.390625,
+              "cube": 4.9375,
+              "cylinder": 6.171875
+            },
+            "worst": 4.9375
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 10.21875,
+              "cube": 4.421875,
+              "cylinder": 5.828125
+            },
+            "worst": 4.421875
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 8.625,
+              "cube": 4.65625,
+              "cylinder": 6.46875
+            },
+            "worst": 4.65625
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 9.953125,
+              "cube": 5.390625,
+              "cylinder": 6.21875
+            },
+            "worst": 5.390625
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 8.859375,
+              "cube": 4.4375,
+              "cylinder": 6.140625
+            },
+            "worst": 4.4375
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 9.609375,
+            "drop_rate": 0.38125,
+            "cluster_bootstrap_95ci": [
+              9.0125,
+              10.275
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 4.76875,
+            "drop_rate": 0.26875,
+            "cluster_bootstrap_95ci": [
+              4.521875,
+              5.03125
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 6.165625,
+            "drop_rate": 0.278125,
+            "cluster_bootstrap_95ci": [
+              5.765625,
+              6.553125
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 4.76875,
+        "worst_pooled_mean_cluster_95ci": [
+          4.521875,
+          5.03125
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 4.76875,
+        "min_base_worst": 4.421875,
+        "mean_drop_across_objects": 0.30937499999999996
+      }
+    },
+    "offline_base_s1": {
+      "checkpoint": "runs/research/il_multi_capacity300/base_s1/best.pt",
+      "checkpoint_sha256": "58216f3e517d8d46beb0b688febcec8dd7c3dbab2fbcd26affc962e8d78e3a0e",
+      "cost": {
+        "total_interactions": 450527232
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "il_multi_cap300_base_s1_seed0.json",
+          "sha256": "73ea82f77a4d614c5ce6b5c6049b0bc322f5c72c6018b0be76afced657c9a939"
+        },
+        {
+          "base_seed": 100,
+          "file": "il_multi_cap300_base_s1_seed100.json",
+          "sha256": "dce77e26dcca1d399f8b3f04d680610c9e0fa8727043250acced5813b8629e29"
+        },
+        {
+          "base_seed": 200,
+          "file": "il_multi_cap300_base_s1_seed200.json",
+          "sha256": "fdb8e6ce0d2391e6cd2435c9f47d7c550d3a3f8b64c9a380ed6726b114faaac4"
+        },
+        {
+          "base_seed": 300,
+          "file": "il_multi_cap300_base_s1_seed300.json",
+          "sha256": "0c134752b4be7d602148c41b18a54478e096c8ecd242729896a6c978f1a158df"
+        },
+        {
+          "base_seed": 400,
+          "file": "il_multi_cap300_base_s1_seed400.json",
+          "sha256": "aeb8f51b34697ff79241deb9831df996711c5fe349180e8149e82de650c29037"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 2.390625,
+              "cube": 5.078125,
+              "cylinder": 4.875
+            },
+            "worst": 2.390625
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 1.828125,
+              "cube": 4.828125,
+              "cylinder": 4.328125
+            },
+            "worst": 1.828125
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 2.0,
+              "cube": 5.53125,
+              "cylinder": 4.234375
+            },
+            "worst": 2.0
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 1.15625,
+              "cube": 5.390625,
+              "cylinder": 5.453125
+            },
+            "worst": 1.15625
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 1.453125,
+              "cube": 4.921875,
+              "cylinder": 5.21875
+            },
+            "worst": 1.453125
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 1.765625,
+            "drop_rate": 0.946875,
+            "cluster_bootstrap_95ci": [
+              1.471875,
+              2.071875
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.15,
+            "drop_rate": 0.353125,
+            "cluster_bootstrap_95ci": [
+              4.878125,
+              5.478125
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 4.821875,
+            "drop_rate": 0.53125,
+            "cluster_bootstrap_95ci": [
+              4.337421875,
+              5.3
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 1.765625,
+        "worst_pooled_mean_cluster_95ci": [
+          1.471875,
+          2.071875
+        ],
+        "all_base_seed_worst_above_internal_2_4": false,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 1.765625,
+        "min_base_worst": 1.15625,
+        "mean_drop_across_objects": 0.6104166666666667
+      }
+    },
+    "offline_base_s2": {
+      "checkpoint": "runs/research/il_multi_capacity300/base_s2/best.pt",
+      "checkpoint_sha256": "38cf61149a8e19d175ba75908858f9f54c42b343cff40f2a19a30a19c1679d28",
+      "cost": {
+        "total_interactions": 450527232
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "il_multi_cap300_base_s2_seed0.json",
+          "sha256": "9d1cb252180a1ef81f28926b32f6d9b5eb020dda4302dd28432bf35c9dc962d2"
+        },
+        {
+          "base_seed": 100,
+          "file": "il_multi_cap300_base_s2_seed100.json",
+          "sha256": "5eeefddea8bd283a650cc845acad736eac0c8db6afeed577220f2b941b84d4ea"
+        },
+        {
+          "base_seed": 200,
+          "file": "il_multi_cap300_base_s2_seed200.json",
+          "sha256": "c1ae59c4749258208ff159b89c7f5bca85eba0f040506fe758cc9d2493a65640"
+        },
+        {
+          "base_seed": 300,
+          "file": "il_multi_cap300_base_s2_seed300.json",
+          "sha256": "395e00e4b572c53323988b2dd93f2d9c1562b5c4e71d4a291fe95a59624ca4ff"
+        },
+        {
+          "base_seed": 400,
+          "file": "il_multi_cap300_base_s2_seed400.json",
+          "sha256": "b3c3a37f0776aae62478de9e7249f4c4d96b7d79be6730eecd37b6f0302f999b"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 2.140625,
+              "cube": 5.3125,
+              "cylinder": 5.4375
+            },
+            "worst": 2.140625
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 2.28125,
+              "cube": 5.03125,
+              "cylinder": 4.671875
+            },
+            "worst": 2.28125
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 2.515625,
+              "cube": 5.296875,
+              "cylinder": 4.40625
+            },
+            "worst": 2.515625
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 1.796875,
+              "cube": 4.9375,
+              "cylinder": 5.109375
+            },
+            "worst": 1.796875
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 1.96875,
+              "cube": 5.15625,
+              "cylinder": 5.703125
+            },
+            "worst": 1.96875
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 2.140625,
+            "drop_rate": 0.925,
+            "cluster_bootstrap_95ci": [
+              1.7625,
+              2.540625
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.146875,
+            "drop_rate": 0.3375,
+            "cluster_bootstrap_95ci": [
+              4.8625,
+              5.428125
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.065625,
+            "drop_rate": 0.46875,
+            "cluster_bootstrap_95ci": [
+              4.753125,
+              5.39375
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 2.140625,
+        "worst_pooled_mean_cluster_95ci": [
+          1.7625,
+          2.540625
+        ],
+        "all_base_seed_worst_above_internal_2_4": false,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 2.140625,
+        "min_base_worst": 1.796875,
+        "mean_drop_across_objects": 0.5770833333333334
+      }
+    },
+    "offline_wide_s1": {
+      "checkpoint": "runs/research/il_multi_capacity300/wide_s1/best.pt",
+      "checkpoint_sha256": "79409ad9611a6d897586e7beccd10b4aec18b3b048c151a092bd0ed00349ff64",
+      "cost": {
+        "total_interactions": 450527232
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "il_multi_cap300_wide_s1_seed0.json",
+          "sha256": "82978f9b3d2249ffff3f575e1f291ca52a1cd3368680ffc01858ff8a2d27c56e"
+        },
+        {
+          "base_seed": 100,
+          "file": "il_multi_cap300_wide_s1_seed100.json",
+          "sha256": "8284cf88bc04beb482f9378840c6f3bc85e2105f633f52224683440de848b10c"
+        },
+        {
+          "base_seed": 200,
+          "file": "il_multi_cap300_wide_s1_seed200.json",
+          "sha256": "108896334238620a0722fecffd516e516cb007be1ca43c114b84b0cf8e10a5a0"
+        },
+        {
+          "base_seed": 300,
+          "file": "il_multi_cap300_wide_s1_seed300.json",
+          "sha256": "3106bbfe1a90ad3029cb89c159ffc117d14683548e2ae89e06b8d90fad4ffa63"
+        },
+        {
+          "base_seed": 400,
+          "file": "il_multi_cap300_wide_s1_seed400.json",
+          "sha256": "4ab6a187007bef6e8f93438506c942f008fd9807e5fe49722c8a3d803e9c8e16"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 4.0625,
+              "cube": 5.140625,
+              "cylinder": 5.6875
+            },
+            "worst": 4.0625
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 3.953125,
+              "cube": 5.609375,
+              "cylinder": 5.21875
+            },
+            "worst": 3.953125
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 3.5,
+              "cube": 5.90625,
+              "cylinder": 5.859375
+            },
+            "worst": 3.5
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 3.15625,
+              "cube": 6.25,
+              "cylinder": 5.859375
+            },
+            "worst": 3.15625
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 4.671875,
+              "cube": 5.359375,
+              "cylinder": 6.203125
+            },
+            "worst": 4.671875
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 3.86875,
+            "drop_rate": 0.809375,
+            "cluster_bootstrap_95ci": [
+              3.406171875,
+              4.296953124999999
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.653125,
+            "drop_rate": 0.275,
+            "cluster_bootstrap_95ci": [
+              5.296875,
+              5.996875
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.765625,
+            "drop_rate": 0.390625,
+            "cluster_bootstrap_95ci": [
+              5.365625,
+              6.159375
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 3.86875,
+        "worst_pooled_mean_cluster_95ci": [
+          3.406171875,
+          4.296953124999999
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 3.86875,
+        "min_base_worst": 3.15625,
+        "mean_drop_across_objects": 0.4916666666666667
+      }
+    },
+    "offline_wide_s2": {
+      "checkpoint": "runs/research/il_multi_capacity300/wide_s2/best.pt",
+      "checkpoint_sha256": "5ee7cd62e83fb15f1d1bd090b98f0454c8fd5381b1f91a1433f21898e30a55e4",
+      "cost": {
+        "total_interactions": 450527232
+      },
+      "sources": [
+        {
+          "base_seed": 0,
+          "file": "il_multi_cap300_wide_s2_seed0.json",
+          "sha256": "c1296e1ab23f8be441ef56e79715d21bacc6446cbc5c26e16afdeb36853b5c43"
+        },
+        {
+          "base_seed": 100,
+          "file": "il_multi_cap300_wide_s2_seed100.json",
+          "sha256": "6b01e95d22e6ae54e37863fd9f66762417da227438d6cfff619ce400bd85a0a4"
+        },
+        {
+          "base_seed": 200,
+          "file": "il_multi_cap300_wide_s2_seed200.json",
+          "sha256": "b82321861085612040c4c7ec17cb1cb6b1fc89613c3fb8649abb074b774f4b08"
+        },
+        {
+          "base_seed": 300,
+          "file": "il_multi_cap300_wide_s2_seed300.json",
+          "sha256": "db69a5c652d7397e6ceddfc50c326edc5c8197e5e40e19c3dad64a9294f79734"
+        },
+        {
+          "base_seed": 400,
+          "file": "il_multi_cap300_wide_s2_seed400.json",
+          "sha256": "729c31ae6354ef4e8bd706bee16de4d77be5f4caeb4dd1a96f73dd98827b82c3"
+        }
+      ],
+      "metrics": {
+        "cell": "multi/so3_absolute",
+        "seeds": [
+          {
+            "base_seed": 0,
+            "objects": {
+              "ball": 4.5,
+              "cube": 5.1875,
+              "cylinder": 5.671875
+            },
+            "worst": 4.5
+          },
+          {
+            "base_seed": 100,
+            "objects": {
+              "ball": 4.0625,
+              "cube": 4.625,
+              "cylinder": 4.375
+            },
+            "worst": 4.0625
+          },
+          {
+            "base_seed": 200,
+            "objects": {
+              "ball": 3.234375,
+              "cube": 5.171875,
+              "cylinder": 5.125
+            },
+            "worst": 3.234375
+          },
+          {
+            "base_seed": 300,
+            "objects": {
+              "ball": 4.078125,
+              "cube": 5.625,
+              "cylinder": 5.5
+            },
+            "worst": 4.078125
+          },
+          {
+            "base_seed": 400,
+            "objects": {
+              "ball": 4.5,
+              "cube": 5.671875,
+              "cylinder": 5.484375
+            },
+            "worst": 4.5
+          }
+        ],
+        "objects": {
+          "ball": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 4.075,
+            "drop_rate": 0.7875,
+            "cluster_bootstrap_95ci": [
+              3.55,
+              4.69375
+            ]
+          },
+          "cube": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.25625,
+            "drop_rate": 0.334375,
+            "cluster_bootstrap_95ci": [
+              4.96875,
+              5.546875
+            ]
+          },
+          "cylinder": {
+            "unique_episodes": 320,
+            "exact_duplicates": 0,
+            "mean_goals": 5.23125,
+            "drop_rate": 0.465625,
+            "cluster_bootstrap_95ci": [
+              4.853125,
+              5.61875
+            ]
+          }
+        },
+        "round_seed_clusters": 20,
+        "round_seeds": [
+          0,
+          1,
+          2,
+          3,
+          100,
+          101,
+          102,
+          103,
+          200,
+          201,
+          202,
+          203,
+          300,
+          301,
+          302,
+          303,
+          400,
+          401,
+          402,
+          403
+        ],
+        "worst_pooled_mean": 4.075,
+        "worst_pooled_mean_cluster_95ci": [
+          3.55,
+          4.69375
+        ],
+        "all_base_seed_worst_above_internal_2_4": true,
+        "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+        "limits": [
+          "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+          "Comparing this interval selects models; it is not an independent superiority test.",
+          "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+        ],
+        "bootstrap_repeats": 10000,
+        "bootstrap_seed": 20261110,
+        "mean_base_worst": 4.075,
+        "min_base_worst": 3.234375,
+        "mean_drop_across_objects": 0.5291666666666667
+      }
+    }
+  },
+  "frozen": {
+    "s1": {
+      "path": "models/il_multi_so3_raw8x_s1.pt",
+      "sha256": "338c742a31c11741cb6b152d337b7a4d37e4cf5d66e17fab9e2b79fb06f2ab30",
+      "source": {
+        "file": "il_raw8x_frozen305_s1.json",
+        "sha256": "43acbc0d19d4029a6c24ea5a019c7c1d5bb40fcaee0d2a25fc8d6d14fb5e5bd5"
+      },
+      "episode_metrics_exact": 192
+    },
+    "s2": {
+      "path": "models/il_multi_so3_raw8x_s2.pt",
+      "sha256": "2bcbcb0e399a2da1941f90f6302324f1b264e8b0df5a24971a6f191448df1887",
+      "source": {
+        "file": "il_raw8x_frozen305_s2.json",
+        "sha256": "0908cbf9c622ce75bde709a628953e38c10dc4d86f6678330392322588b3a919"
+      },
+      "episode_metrics_exact": 192
+    }
+  }
+}

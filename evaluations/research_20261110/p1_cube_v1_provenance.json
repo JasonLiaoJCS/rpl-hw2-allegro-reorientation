@@ -1,0 +1,94 @@
+{
+  "producer_job": {
+    "name": "p1g_cube_C_dt0025",
+    "args": [
+      "train-gpu",
+      "so3_absolute/cube",
+      "--config",
+      "configs/research/s1_progress_asym.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_cube_C_dt0025"
+    ],
+    "run_args": [
+      "train-gpu",
+      "so3_absolute/cube",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_C_dt0025/config_0_s1_progress_asym.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_cube_C_dt0025"
+    ],
+    "configs": [
+      {
+        "source": "configs/research/s1_progress_asym.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_C_dt0025/config_0_s1_progress_asym.yaml",
+        "sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938"
+      }
+    ],
+    "snapshot": "73dffdf8cd7a589b",
+    "git_head": "edf064eb956ea1e80b3496b4369500a31e8c8650",
+    "created": 1794247825.7152216,
+    "state": "finished",
+    "supervisor_pid": 7562,
+    "supervisor_started": "948193",
+    "child_pid": 7563,
+    "child_started": "948227",
+    "started": 1794247826.0824041,
+    "exit_code": 0,
+    "ended": 1794253631.1032178
+  },
+  "official_seed0_job": {
+    "name": "p1g_cube_C_dt0025_eval",
+    "args": [
+      "eval",
+      "so3_absolute/cube",
+      "runs/research/p1g_cube_C_dt0025/model_1499.pt",
+      "--config",
+      "configs/research/s1_progress_asym.yaml",
+      "--episodes",
+      "64",
+      "--num-envs",
+      "16",
+      "--out",
+      "../records/research_plan/results/p1g_cube_C_dt0025.json"
+    ],
+    "run_args": [
+      "eval",
+      "so3_absolute/cube",
+      "runs/research/p1g_cube_C_dt0025/model_1499.pt",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_C_dt0025_eval/config_0_s1_progress_asym.yaml",
+      "--episodes",
+      "64",
+      "--num-envs",
+      "16",
+      "--out",
+      "../records/research_plan/results/p1g_cube_C_dt0025.json"
+    ],
+    "configs": [
+      {
+        "source": "configs/research/s1_progress_asym.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_C_dt0025_eval/config_0_s1_progress_asym.yaml",
+        "sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938"
+      }
+    ],
+    "snapshot": "e6c5d2f60bb1e8d8",
+    "git_head": "8978c472409b41d6070b53adc8ded9c6b7521f01",
+    "created": 1794253658.6163366,
+    "state": "finished",
+    "supervisor_pid": 18977,
+    "supervisor_started": "1531482",
+    "child_pid": 18978,
+    "child_started": "1531512",
+    "started": 1794253658.9258716,
+    "exit_code": 0,
+    "ended": 1794253706.4743838
+  },
+  "checkpoint": "models/p1_cube_v1.pt",
+  "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+  "selected_config": "configs/selected/p1_cube_v1.yaml",
+  "selected_config_sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938",
+  "source_result_sha256": "b94bd9b35490ca3fbfee2abc2d5ea910777a48c882ad29ef74d0ea895cf4d81e",
+  "note": "Completed model1499; selected config byte-identical to pinned official evaluation copy. Official eval fixes physics settings; GPU sim_dt override is training-only."
+}

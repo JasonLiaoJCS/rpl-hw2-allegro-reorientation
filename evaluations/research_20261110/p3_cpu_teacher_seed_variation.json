@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "teacher_training_seed": 1,
+      "student_adaptation_seed": 1,
+      "total_samples": 24723456,
+      "audit_sha256": "2026a34ce858ccb0ac1d651e8c701526aa26b87ce575c414474bd6efd7c4f042",
+      "mean_goals": 10.44375,
+      "drop_rate": 0.475,
+      "cluster_ci": [
+        9.584375,
+        11.2375
+      ],
+      "base_seed_means": [
+        10.46875,
+        11.515625,
+        10.203125,
+        10.640625,
+        9.390625
+      ]
+    },
+    {
+      "teacher_training_seed": 2,
+      "student_adaptation_seed": 1,
+      "total_samples": 24723456,
+      "audit_sha256": "053caca70f03d822251474ec6a623e192458ece12b6284235c65409e1d15b7cf",
+      "mean_goals": 8.45625,
+      "drop_rate": 0.55625,
+      "cluster_ci": [
+        7.753125,
+        9.140625
+      ],
+      "base_seed_means": [
+        8.6875,
+        8.59375,
+        8.515625,
+        8.9375,
+        7.546875
+      ]
+    },
+    {
+      "teacher_training_seed": 3,
+      "student_adaptation_seed": 1,
+      "total_samples": 24723456,
+      "audit_sha256": "064fb9b6b52767504fb38a6b2a2c88826b24855d143d95489d94b7200d9270c8",
+      "mean_goals": 11.78125,
+      "drop_rate": 0.43125,
+      "cluster_ci": [
+        11.081171875,
+        12.434375
+      ],
+      "base_seed_means": [
+        12.703125,
+        12.546875,
+        10.828125,
+        11.3125,
+        11.515625
+      ]
+    }
+  ],
+  "teacher_seed_means_sample_sd": 1.6730554633165429,
+  "teacher_seed_means_range": [
+    8.45625,
+    11.78125
+  ],
+  "limits": [
+    "Student/adaptation RNGseed fixed1; teacher-only seed variation, not independent sampling of all pipeline RNGsources.",
+    "Three teachers are a small sample. Each checkpoint evaluated on320unique episodes, sharing chosen evaluation seed conditions across policies.",
+    "Cluster intervals describe evaluation uncertainty conditional on each checkpoint; not a training-seed population CI."
+  ]
+}

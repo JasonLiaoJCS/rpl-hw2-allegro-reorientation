@@ -1,0 +1,61 @@
+{
+  "model": "models/p2_v1.pt",
+  "model_sha256": "565ca63940c0caa93da4e4e8f3ca088ef66c394eed4b09fd6ea8ffcba36a9482",
+  "config": "configs/selected/p2_v1.yaml",
+  "config_sha256": "d5459eb7b450fa8c6652162f601177c3098d82a40a1528bb68e3deab6ac8edaf",
+  "source_checkpoint": "runs/research/p2g_base_long/model_1499.pt",
+  "source_run_config_sha256": "3edb22eaa85ad14d32159f3b03a3c533ddce78cba50307562b33f74463693d01",
+  "source_job": {
+    "name": "p2g_base_long",
+    "args": [
+      "train-gpu",
+      "multi/yaw_absolute",
+      "training.no_play=true",
+      "env.sim_dt=0.0025",
+      "algo.num_envs=1024",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p2g_base_long"
+    ],
+    "run_args": [
+      "train-gpu",
+      "multi/yaw_absolute",
+      "training.no_play=true",
+      "env.sim_dt=0.0025",
+      "algo.num_envs=1024",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p2g_base_long"
+    ],
+    "configs": [],
+    "snapshot": "57b6933c084775e6",
+    "git_head": "da2ef26d43efceb8599d4049c37d32aabc950ff2",
+    "created": 1794262247.0936348,
+    "state": "finished",
+    "supervisor_pid": 27719,
+    "supervisor_started": "2390330",
+    "child_pid": 27720,
+    "child_started": "2390349",
+    "started": 1794262247.299084,
+    "exit_code": 0,
+    "ended": 1794265945.256424
+  },
+  "logger_state": {
+    "tot_time": 3615.744321346283,
+    "tot_timesteps": 36864000
+  },
+  "selection": {
+    "criterion": "Higher exploratory joint round-seed CI lower bound",
+    "baseline": [
+      4.871875,
+      5.753125
+    ],
+    "history": [
+      3.003125,
+      3.7
+    ]
+  },
+  "limits": [
+    "Selection uses these seeds; not independent confirmation or training-seed replication.",
+    "History and baseline share collected samples, but network sizes, learning rates and observations differ. This is a recipe comparison, not a history-only ablation.",
+    "Next 4096-env run keeps seed 1 and quadruples samples, so is not a matched-budget second seed."
+  ]
+}

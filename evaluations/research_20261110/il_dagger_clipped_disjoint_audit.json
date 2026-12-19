@@ -1,0 +1,80 @@
+{
+  "cell": "so3_absolute/ball",
+  "evaluations": [
+    {
+      "base_seed": 0,
+      "source": "evaluations/research_20261110/il_dagger_clipped_65536.json",
+      "sha256": "e38f2929cec8ea95691e23164957a2326002fad528cd76421453665e23c25396",
+      "mean_goals": 9.1875,
+      "drop_rate": 0.125
+    },
+    {
+      "base_seed": 100,
+      "source": "evaluations/research_20261110/il_dagger_clipped_65536_seed100.json",
+      "sha256": "d6140154c37e92979ea8d84f3b49782e089b58ebc6790fbbe32128a91fef9912",
+      "mean_goals": 8.640625,
+      "drop_rate": 0.15625
+    },
+    {
+      "base_seed": 200,
+      "source": "evaluations/research_20261110/il_dagger_clipped_65536_seed200.json",
+      "sha256": "d55a6728a45b191c1daab2f8b09ccc010c0dc6a4df0c9015d5828f13532f3ff5",
+      "mean_goals": 8.59375,
+      "drop_rate": 0.15625
+    },
+    {
+      "base_seed": 300,
+      "source": "evaluations/research_20261110/il_dagger_clipped_65536_seed300.json",
+      "sha256": "00eaef228720d1ce14f0999bbf223d5930ff90031bbe5f988ae5ab381958f89d",
+      "mean_goals": 8.609375,
+      "drop_rate": 0.078125
+    },
+    {
+      "base_seed": 400,
+      "source": "evaluations/research_20261110/il_dagger_clipped_65536_seed400.json",
+      "sha256": "3babc8744767397829630dbeebef092960064792cd6e03c13b7e6c55ddc7955a",
+      "mean_goals": 8.828125,
+      "drop_rate": 0.09375
+    }
+  ],
+  "raw_records": 320,
+  "unique_episodes": 320,
+  "exact_duplicate_records": 0,
+  "round_seed_clusters": 20,
+  "round_seeds": [
+    0,
+    1,
+    2,
+    3,
+    100,
+    101,
+    102,
+    103,
+    200,
+    201,
+    202,
+    203,
+    300,
+    301,
+    302,
+    303,
+    400,
+    401,
+    402,
+    403
+  ],
+  "mean_goals_unique": 8.771875,
+  "drop_rate_unique": 0.121875,
+  "round_seed_cluster_bootstrap_95ci": [
+    8.4125,
+    9.11875
+  ],
+  "method": "Deduplicate (base_seed+round_index, env_index), then resample whole 16-env round-seed clusters.",
+  "bootstrap_seed": 20261110,
+  "bootstrap_repeats": 10000,
+  "limits": [
+    "One trained checkpoint; no training-seed uncertainty.",
+    "Exploratory cluster bootstrap; no universal robustness or algorithm superiority guarantee.",
+    "Base seeds supplied explicitly; corroborate with original job arguments."
+  ]
+}

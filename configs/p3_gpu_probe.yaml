@@ -1,0 +1,13 @@
+# Keep the packaged P3 actor blind; disable unrelated post-training playback.
+training:
+  no_play: true
+  logger: tensorboard
+algo:
+  seed: 1
+  num_envs: 1024
+  max_iterations: 30
+  obs_groups:
+    actor: [actor]
+    critic: [critic]
+env:
+  critic_observation_group: critic

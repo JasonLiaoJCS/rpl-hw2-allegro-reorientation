@@ -1,0 +1,13 @@
+# Official PPO defaults, GPU physics matched to p2_v3, exact actual sample budget.
+# 1024 * 24 * 6002 = 147505152; no resumed iteration for this fresh run.
+training:
+  no_play: true
+  logger: tensorboard
+algo:
+  seed: 1
+  num_envs: 1024
+  num_steps_per_env: 24
+  max_iterations: 6002
+  save_interval: 100
+env:
+  sim_dt: 0.0025

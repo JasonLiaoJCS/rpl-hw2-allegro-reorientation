@@ -1,0 +1,66 @@
+# Keep code/config hashes stable between Windows, WSL and the grader.
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.bib text eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.pt binary
+*.npy binary
+*.mp4 binary
+*.gif binary
+# Preserve captured GPU asset-copy and verification evidence bytes across hosts.
+src/hw2_dexhand/student/gpu_training/assets/** binary
+src/hw2_dexhand/student/gpu_training/*.json -text
+src/hw2_dexhand/student/gpu_training/noslip.patch text eol=lf whitespace=-blank-at-eol
+evaluations/research_20261110/p1_cylinder_cpuft2_failure235/*.json -text
+evaluations/research_20261110/p1_cylinder_v4_failure240/*.json -text
+evaluations/research_20261110/grade_cylinder_v4_240/*.json -text
+evaluations/research_20261110/tests_240.txt -text whitespace=cr-at-eol
+evaluations/research_20261110/grade_cylinder_v3_restored_240/*.json -text
+evaluations/research_20261110/tests_240_restored.txt -text whitespace=cr-at-eol
+evaluations/research_20261110/tests_250.txt -text whitespace=cr-at-eol
+evaluations/research_20261110/p2_baseline1024_cube_failure250/*.json -text
+# Evaluation evidence hashes must survive a Windows checkout.
+evaluations/*.json text eol=lf
+# These raw evaluations have byte hashes in summary.json; preserve their exact bytes.
+evaluations/research_20261110/robustness_seed0_4/*.json -text
+# Official results and captured failure traces carry byte-level provenance.
+evaluations/research_20261110/*.json -text
+evaluations/research_20261110/dagger_failure_seed0/*.json -text
+evaluations/research_20261110/dagger_late_failure_seed0/*.json -text
+evaluations/research_20261110/dagger_clipped_late_failure_seed0/*.json -text
+evaluations/research_20261110/dagger_clipped_s2_late_failure_seed0/*.json -text
+evaluations/research_20261110/cube_v1_failure_seed0/*.json -text
+evaluations/research_20261110/cylinder_comparison/*.json -text
+evaluations/research_20261110/cylinder_v1_failure_seed0/*.json -text
+evaluations/research_20261110/previews/interactive_axes_review_0404*.json -text
+evaluations/research_20261110/robustness_overlap_corrected/*.json -text
+evaluations/research_20261110/robustness_overlap_corrected4/*.json -text
+*.npz binary
+# Frozen P2/P3 observer evidence has byte-level trace provenance.
+evaluations/research_20261110/p2_v1_cube_failure_seed0/*.json -text
+evaluations/research_20261110/p3_rma_v1_failure_seed0/*.json -text
+
+# P3 v2 diagnostic traces retain byte-level source hashes.
+evaluations/research_20261110/p3g_rma_candidate_failure_seed0/*.json -text
+evaluations/research_20261110/p3g_rma_candidate_late_failure_seed0/*.json -text
+# Raw ANSI logger output: preserve bytes and terminal padding.
+evaluations/research_20261110/p2_4096_failure_log.txt -text -diff
+
+# Cylinder v2 observer evidence includes byte-level provenance.
+evaluations/research_20261110/cylinder_v2_failure_seed0/*.json -text
+evaluations/research_20261110/cylinder_v2_late_failure_seed0/*.json -text
+evaluations/p3_stress_v1/**/*.json -text
+evaluations/p3_stress_v1/*.json -text
+evaluations/research_20261110/holdout/*.json -text
+evaluations/research_20261110/p1_ball_t1all_failure_seed0/*.json -text
+evaluations/research_20261110/grade_ball_v2_1659/*.json -text
+
+evaluations/research_20261110/p1_ball_v3_failure253/*.json -text
+evaluations/research_20261110/grade_ball_v3_253_root/*.json -text
+evaluations/research_20261110/grade_ball_v3_253/*.json -text
+evaluations/research_20261110/p2_so3_failure265/*.json -text
+evaluations/research_20261110/p3_so3_failure273/*.json -text

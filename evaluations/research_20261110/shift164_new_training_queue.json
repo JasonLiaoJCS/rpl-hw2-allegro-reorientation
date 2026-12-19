@@ -1,0 +1,117 @@
+{
+  "recorded": "2026-11-10T12:12:05.023144",
+  "note": "Snapshots/configs are pinned at job start. These entries establish intended order and budget, not completed training.",
+  "items": [
+    {
+      "name": "p1c_cube_C_s2_long",
+      "args": [
+        "train",
+        "so3_absolute/cube",
+        "--config",
+        "configs/selected/p1_cube_v1.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=2",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1c_cube_C_s2_long"
+      ],
+      "state": "started",
+      "added": 1794283354.264177,
+      "after": [],
+      "started": 1794283358.1820295
+    },
+    {
+      "name": "p1c_cube_C_s2_long_eval",
+      "args": [
+        "eval",
+        "so3_absolute/cube",
+        "runs/research/p1c_cube_C_s2_long/model_1499.pt",
+        "--config",
+        "configs/selected/p1_cube_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/p1c_cube_C_s2_long_seed0.json"
+      ],
+      "state": "pending",
+      "added": 1794283354.436943,
+      "after": [
+        "p1c_cube_C_s2_long"
+      ]
+    },
+    {
+      "name": "p3g_rma_s2",
+      "args": [
+        "module",
+        "scripts.p3_rma_pipeline",
+        "--teacher",
+        "runs/research/p3g_teacher_s2",
+        "--output",
+        "runs/research/p3g_rma_s2"
+      ],
+      "state": "pending",
+      "added": 1794283355.1130774,
+      "after": [
+        "p3g_teacher_s2"
+      ]
+    },
+    {
+      "name": "p1c_cyl_all_s2_long_eval",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/p1c_cyl_all_s2_long/model_1499.pt",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/p1c_cyl_all_s2_long_seed0.json"
+      ],
+      "state": "pending",
+      "added": 1794283354.7666807,
+      "after": [
+        "p1c_cyl_all_s2_long"
+      ]
+    },
+    {
+      "name": "p3g_teacher_s2",
+      "args": [
+        "train-gpu",
+        "adapt/yaw_absolute/ball",
+        "--config",
+        "configs/p3_teacher.yaml",
+        "env.sim_dt=0.0025",
+        "algo.num_envs=4096",
+        "algo.seed=2",
+        "training.log_dir=runs/research/p3g_teacher_s2"
+      ],
+      "state": "pending",
+      "added": 1794283354.946711,
+      "after": []
+    },
+    {
+      "name": "p1c_cyl_all_s2_long",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=2",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1c_cyl_all_s2_long"
+      ],
+      "state": "pending",
+      "added": 1794283354.591476,
+      "after": []
+    }
+  ]
+}

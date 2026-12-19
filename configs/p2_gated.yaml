@@ -1,0 +1,44 @@
+# Starting configuration; performance must be measured with hw2 eval.
+training:
+  no_play: true
+  logger: tensorboard
+algo:
+  max_iterations: 400
+  run_name: p2_gated
+  seed: 1
+  num_envs: 1024
+  num_steps_per_env: 24
+  save_interval: 50
+  actor:
+    class_name: hw2_dexhand.student.models.GatedHistoryActor
+    latent_dim: 8
+    encoder_hidden_dim: 128
+    hidden_dims: [256, 128]
+    activation: elu
+    obs_normalization: true
+  critic:
+    hidden_dims: [256, 128]
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    learning_rate: 0.0005
+    entropy_coef: 0.01
+    gamma: 0.99
+    lam: 0.95
+    desired_kl: 0.02
+    num_learning_epochs: 5
+    num_mini_batches: 4
+reward:
+  orientation: {weight: 1.0}
+  success: {weight: 250.0}
+  obj_linvel: {weight: -0.3}
+  pose_diff: {weight: -0.3}
+  torque: {weight: -0.1}
+  work: {weight: -2.0}
+env:
+  observations:
+    policy:
+      terms:
+        joint_pos: {history_length: 10}
+        joint_target: {history_length: 10}
+        object_pos: {history_length: 10}

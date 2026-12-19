@@ -1,0 +1,113 @@
+{
+  "evaluations": [
+    {
+      "base_seed": 0,
+      "job": "p1g_cube_C_dt0025_eval",
+      "args": [
+        "eval",
+        "so3_absolute/cube",
+        "runs/research/p1g_cube_C_dt0025/model_1499.pt",
+        "--config",
+        "configs/research/s1_progress_asym.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--out",
+        "../records/research_plan/results/p1g_cube_C_dt0025.json"
+      ],
+      "snapshot": "e6c5d2f60bb1e8d8",
+      "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+      "config_sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938"
+    },
+    {
+      "base_seed": 100,
+      "job": "p1_cube_v1_robust100",
+      "args": [
+        "eval",
+        "so3_absolute/cube",
+        "models/p1_cube_v1.pt",
+        "--config",
+        "configs/selected/p1_cube_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "100",
+        "--out",
+        "evaluations/research_20261110/p1_cube_v1_seed100.json"
+      ],
+      "snapshot": "e6c5d2f60bb1e8d8",
+      "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+      "config_sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938"
+    },
+    {
+      "base_seed": 200,
+      "job": "p1_cube_v1_robust200",
+      "args": [
+        "eval",
+        "so3_absolute/cube",
+        "models/p1_cube_v1.pt",
+        "--config",
+        "configs/selected/p1_cube_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "200",
+        "--out",
+        "evaluations/research_20261110/p1_cube_v1_seed200.json"
+      ],
+      "snapshot": "e6c5d2f60bb1e8d8",
+      "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+      "config_sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938"
+    },
+    {
+      "base_seed": 300,
+      "job": "p1_cube_v1_robust300",
+      "args": [
+        "eval",
+        "so3_absolute/cube",
+        "models/p1_cube_v1.pt",
+        "--config",
+        "configs/selected/p1_cube_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "300",
+        "--out",
+        "evaluations/research_20261110/p1_cube_v1_seed300.json"
+      ],
+      "snapshot": "2803f8f1bd7ae202",
+      "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+      "config_sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938"
+    },
+    {
+      "base_seed": 400,
+      "job": "p1_cube_v1_robust400",
+      "args": [
+        "eval",
+        "so3_absolute/cube",
+        "models/p1_cube_v1.pt",
+        "--config",
+        "configs/selected/p1_cube_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "400",
+        "--out",
+        "evaluations/research_20261110/p1_cube_v1_seed400.json"
+      ],
+      "snapshot": "2803f8f1bd7ae202",
+      "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+      "config_sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938"
+    }
+  ],
+  "confirmed": "Five successful official eval jobs; identical model and overlay hashes, correct original base seeds."
+}

@@ -1,0 +1,77 @@
+{
+  "peer_message": 204,
+  "preregistered_utc": "2026-11-10T10:31:46.090179+00:00",
+  "experiment": "P3 full-network warm-start DAgger: raw vs clipped expert action labels",
+  "roles": [
+    "dagger_clipped_s1",
+    "dagger_clipped_s2"
+  ],
+  "training_seeds": [
+    1,
+    2
+  ],
+  "input_hashes": {
+    "teacher": "3bba98cc63019f18d6f36ae381f6f135b60530db3ad064157d32e0fcef166b44",
+    "teacher_config": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab",
+    "student_config": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+    "initial_student": "df3d0d5c94c814836788d44a6a26fa5139744aebc1e47ec88d9108935ee47c66"
+  },
+  "only_intended_method_change": "action_target: raw -> clipped",
+  "training": {
+    "rounds": 8,
+    "steps": 576,
+    "num_envs": 32,
+    "epochs": 30,
+    "batch_size": 1024,
+    "new_collection_samples": 147456,
+    "action_target": "clipped",
+    "action_delay_probability": 0.0,
+    "sample_weight": "none"
+  },
+  "physics": "Official training ranges only via compose_student; held-out data never collected for training",
+  "raw_reference": {
+    "commit": "3f24bfc6f28347ffbceec5b7d1da2f00b9d92d0d",
+    "source": "evaluations/research_20261110/p3_dagger_seed_review.json",
+    "sha256": "e780a0e5b98b8648811fb20d997ebf6c4244c5586eac322b6318deb379b4feea",
+    "means": [
+      17.796875,
+      18.196875,
+      17.090625
+    ],
+    "mean": 17.694791666666664,
+    "sample_standard_deviation": 0.5601455354042671,
+    "replicate_count": 3,
+    "limits": "Descriptive variability of three DAgger repeats with shared ancestry; not a significance test or independent teacher-training variance."
+  },
+  "pair_mean_threshold": 18.25493720207093,
+  "pair_threshold_operator": ">",
+  "evaluation": {
+    "development_base_seeds": [
+      0,
+      100,
+      200,
+      300,
+      400
+    ],
+    "supplementary_base_seeds": [
+      1000,
+      1100,
+      1200,
+      1300,
+      1400
+    ],
+    "episodes_each": 64,
+    "public_scenarios": 8,
+    "stress_scenarios": 16,
+    "final_reserved_seeds": [
+      500,
+      600,
+      700,
+      800,
+      900
+    ]
+  },
+  "promotion_rule": "Both complete seeds must individually pass all RMA-v2 gates AND their development-mean average must strictly exceed pair_mean_threshold. Provenance/video/clean config/official grade are additionally required; never automatic.",
+  "stopping_rule": "If this pair shows no clear benefit, stop the P3 DAgger direction per Claude204; do not keep seed-shopping.",
+  "limits": "Raw SD from three shared-ancestry repeats is a practical decision margin, not a calibrated significance or equivalence test."
+}

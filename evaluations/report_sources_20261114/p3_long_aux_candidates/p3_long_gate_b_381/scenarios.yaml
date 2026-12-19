@@ -1,0 +1,444 @@
+challenges:
+- name: mass_low
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1000
+  pins:
+    mass: 0.3
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 0.3
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: mass_high
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1100
+  pins:
+    mass: 2.0
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 2.0
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: friction_low
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1200
+  pins:
+    friction: 0.4
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 0.4
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: friction_high
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1300
+  pins:
+    friction: 1.8
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 1.8
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: gain_low
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1400
+  pins:
+    gain: 0.5
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 0.5
+- name: gain_high
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1500
+  pins:
+    gain: 1.6
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 1.6
+            - 1.6
+- name: com_corner_6
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1600
+  pins:
+    corner: &id001
+    - 0.02
+    - 0.02
+    - -0.02
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+            com_corner: *id001
+          func: hw2_dexhand.student.stress_eval.pinned_com_object_physics
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: com_corner_1
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1700
+  pins:
+    corner: &id002
+    - -0.02
+    - -0.02
+    - 0.02
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+            com_corner: *id002
+          func: hw2_dexhand.student.stress_eval.pinned_com_object_physics
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: com_corner_5
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1800
+  pins:
+    corner: &id003
+    - 0.02
+    - -0.02
+    - 0.02
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+            com_corner: *id003
+          func: hw2_dexhand.student.stress_eval.pinned_com_object_physics
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: com_corner_3
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 1900
+  pins:
+    corner: &id004
+    - -0.02
+    - 0.02
+    - 0.02
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+            com_corner: *id004
+          func: hw2_dexhand.student.stress_eval.pinned_com_object_physics
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 1.6
+- name: heavy_slippery_weak
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 2000
+  pins:
+    mass: 2.0
+    friction: 0.4
+    gain: 0.5
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 2.0
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 0.4
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 0.5
+- name: light_sticky_strong
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 2100
+  pins:
+    mass: 0.3
+    friction: 1.8
+    gain: 1.6
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 0.3
+            friction_scale_range:
+            - 1.8
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 1.6
+            - 1.6
+- name: heavy_corner_weak
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 2200
+  pins:
+    mass: 2.0
+    corner: &id005
+    - -0.02
+    - -0.02
+    - -0.02
+    gain: 0.5
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 2.0
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+            com_corner: *id005
+          func: hw2_dexhand.student.stress_eval.pinned_com_object_physics
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 0.5
+- name: light_slippery_weak
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 2300
+  pins:
+    mass: 0.3
+    friction: 0.4
+    gain: 0.5
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 0.3
+            - 0.3
+            friction_scale_range:
+            - 0.4
+            - 0.4
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 0.5
+- name: heavy_sticky_strong
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 2400
+  pins:
+    mass: 2.0
+    friction: 1.8
+    gain: 1.6
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 2.0
+            - 2.0
+            friction_scale_range:
+            - 1.8
+            - 1.8
+            com_offset_range:
+            - -0.02
+            - 0.02
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 1.6
+            - 1.6
+- name: all_extremes_heavy
+  description: Local evaluation-only endpoint/combination; not TA hidden data.
+  episodes: 64
+  seed: 2500
+  pins:
+    mass: 2.0
+    friction: 0.4
+    corner: &id006
+    - 0.02
+    - -0.02
+    - 0.02
+    gain: 0.5
+  config:
+    env:
+      events:
+        randomize_object_physics:
+          params:
+            mass_scale_range:
+            - 2.0
+            - 2.0
+            friction_scale_range:
+            - 0.4
+            - 0.4
+            com_offset_range:
+            - -0.02
+            - 0.02
+            com_corner: *id006
+          func: hw2_dexhand.student.stress_eval.pinned_com_object_physics
+        randomize_hand_gains:
+          params:
+            kp_scale_range:
+            - 0.5
+            - 0.5

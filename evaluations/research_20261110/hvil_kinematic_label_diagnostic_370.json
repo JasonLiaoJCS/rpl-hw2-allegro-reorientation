@@ -1,0 +1,622 @@
+{
+  "joint_names": [
+    "ffj0",
+    "ffj1",
+    "ffj2",
+    "ffj3",
+    "mfj0",
+    "mfj1",
+    "mfj2",
+    "mfj3",
+    "rfj0",
+    "rfj1",
+    "rfj2",
+    "rfj3",
+    "thj0",
+    "thj1",
+    "thj2",
+    "thj3"
+  ],
+  "metrics": {
+    "samples": 23792,
+    "action_mae_clipped_by_joint": [
+      0.6223912481635852,
+      0.726314455190226,
+      0.6334405896125465,
+      0.5903309095727286,
+      0.7300674173017875,
+      0.6289242673668487,
+      0.5960706757074071,
+      0.5669021004309813,
+      0.6700549275238527,
+      0.7317898418725979,
+      0.6068260503946915,
+      0.5579396128515673,
+      0.7191024567573614,
+      0.6241266953764564,
+      0.6402370852450664,
+      0.6132402168855298
+    ],
+    "action_mae_raw_by_joint": [
+      2.70513207431377,
+      2.0685334462611125,
+      2.4466325267812383,
+      2.6279408345489945,
+      1.8520952366955128,
+      3.259316073485394,
+      3.343372096168604,
+      3.511949338527316,
+      2.501700903857525,
+      2.06117030423085,
+      2.680340763082278,
+      2.918110095804414,
+      2.0508765897612773,
+      2.7484855968361233,
+      2.5682326686571018,
+      2.8089173657664652
+    ],
+    "action_pearson_clipped_by_joint": [
+      0.46849744151069367,
+      0.29034721930944796,
+      0.4267580352396417,
+      0.4819815030763912,
+      0.26705000725166844,
+      0.5070270529929638,
+      0.47810445942902047,
+      0.49896677750866913,
+      0.39384984513440197,
+      0.27881946978087757,
+      0.4573511599150593,
+      0.5125003632744454,
+      0.30613181377457366,
+      0.4675898036500212,
+      0.4134203885692753,
+      0.45155575680853394
+    ],
+    "action_saturation_fraction": {
+      "expert": 0.7687379161062542,
+      "kinematic": 0.3941897486550101
+    },
+    "target_mae_rad_all": 0.08647951913407471,
+    "target_mae_rad_contact": 0.0970540524216788,
+    "target_mae_rad_no_contact": 0.08027639939385868,
+    "target_mae_rad_by_joint": [
+      0.08778219441941836,
+      0.07538632116669555,
+      0.08344448536372143,
+      0.0841986712728265,
+      0.07991839512939629,
+      0.10034334740547525,
+      0.09541747335757153,
+      0.09738671864607244,
+      0.08925209370651113,
+      0.07007259523986523,
+      0.09452465087675102,
+      0.09733773720259456,
+      0.0683133608737668,
+      0.08349534063773283,
+      0.08966185899914916,
+      0.08713706184764616
+    ],
+    "target_mae_rad_contact_by_joint": [
+      0.10342557459674749,
+      0.08397501110402708,
+      0.08616724605936522,
+      0.08667264409796262,
+      0.09489352456176842,
+      0.1308252154861588,
+      0.09508671732933846,
+      0.09982473450460243,
+      0.1044288470265707,
+      0.08505850176342576,
+      0.10505120653059538,
+      0.11600976989622858,
+      0.07587685422536006,
+      0.09729233307314075,
+      0.09616780678072646,
+      0.09398169785106644
+    ],
+    "target_mae_rad_no_contact_by_joint": [
+      0.07914404398746934,
+      0.07064371471904621,
+      0.08194099850777647,
+      0.08283256310529341,
+      0.07122617505632235,
+      0.08265033801999512,
+      0.09560945862226547,
+      0.09597158761300287,
+      0.08082078458846303,
+      0.06174730934704454,
+      0.08867671734352334,
+      0.08696465699351867,
+      0.06329729226652725,
+      0.07434524855561322,
+      0.08534714899538702,
+      0.08259773561454962
+    ],
+    "target_signed_gap_rad_contact_by_joint": [
+      -0.08811031020313075,
+      0.03838376705766944,
+      -0.006660675408289406,
+      -0.007607024720680688,
+      -0.027564418308079763,
+      0.11123455660933099,
+      0.04349714119742438,
+      0.01946348332197773,
+      0.0788829498881195,
+      0.012409102228481477,
+      -0.04319850800615488,
+      0.004123736740254881,
+      0.007507662289109239,
+      -0.02002832971873282,
+      -0.035029455896481175,
+      -0.01503604983316056
+    ],
+    "target_signed_gap_rad_no_contact_by_joint": [
+      -0.026590106639680287,
+      0.007421493239881395,
+      0.014139349636159875,
+      0.006705637591396336,
+      0.0067766039110287515,
+      0.03020842969528145,
+      0.02084713067210227,
+      0.01226569625865622,
+      0.02487037703744423,
+      0.004171941652230474,
+      0.015543488809972784,
+      0.010500920540084223,
+      -0.002589771229975911,
+      -0.015338938043009816,
+      0.015321053413404643,
+      0.010060490365799165
+    ],
+    "expert_tracking_mae_rad_contact_by_joint": [
+      0.10130819543986655,
+      0.08240596016830172,
+      0.07788375588671162,
+      0.07611019205810465,
+      0.0930708357153716,
+      0.1293307876928576,
+      0.08470943076168294,
+      0.0823689398733546,
+      0.10089546474030331,
+      0.08440807774169994,
+      0.09567420300499252,
+      0.10498217342785128,
+      0.07516440505225916,
+      0.09036984058946228,
+      0.08735651595843605,
+      0.08277870844175693
+    ],
+    "kinematic_tracking_mae_rad_contact_by_joint": [
+      0.005919140898026584,
+      0.0028822251560734597,
+      0.011854557420747995,
+      0.012964771980584565,
+      0.0037502271357932465,
+      0.0015627512984653668,
+      0.01916297451617787,
+      0.020941440130814417,
+      0.00698824467897352,
+      0.0009034764281705285,
+      0.013196010546545399,
+      0.013623259725456293,
+      0.0017219464160270462,
+      0.010685625499666432,
+      0.016644394647569113,
+      0.015909578051107928
+    ],
+    "fingertip_contact_samples_by_joint": [
+      8464,
+      8464,
+      8464,
+      8464,
+      8738,
+      8738,
+      8738,
+      8738,
+      8497,
+      8497,
+      8497,
+      8497,
+      9487,
+      9487,
+      9487,
+      9487
+    ]
+  },
+  "dataset": {
+    "cell": "so3_absolute/ball",
+    "samples": 23792,
+    "goal_mode": "sliding",
+    "hindsight_steps": 20,
+    "student_config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+    "source": "simulated_expert_video_label_diagnostic",
+    "takes": [
+      {
+        "name": "expert_0.npz",
+        "sha256": "325e3eb7a4fea516ac9497118647d82c14e0a1409593414e5c386f2b2c31657c",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_1.npz",
+        "sha256": "73fdfa14ddd867de2b85ad080407377873d806b2f031fab02fd096c9f0ebd359",
+        "valid_steps": 251,
+        "samples": 229
+      },
+      {
+        "name": "expert_10.npz",
+        "sha256": "5dbbfc20e039a50283a0aa04a172df9fe6e2f3f1e2217ff554627e60e64e2267",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_11.npz",
+        "sha256": "e5e21a3dccac145495037150a3a062bdadacd4e3547aba07e69f7896461dbb90",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_12.npz",
+        "sha256": "492ec3e13510ce69080f3da5e90abfde9442ae31e7145071a2faea783adb99b8",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_13.npz",
+        "sha256": "64436fe6801b344cb6f2a763898df2aff8ba12189a520a024011f59a50db5225",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_14.npz",
+        "sha256": "20bc1f59b4b88e6185f9d768f1a8397193d4d5fcc4c91c3f2a150b168b978ac8",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_15.npz",
+        "sha256": "e9b29fb18def27b61eb784bad61e074f541fb9430165446e1ba4a8a4c56904d5",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_16.npz",
+        "sha256": "4a3dc60b5219d7e915efa641647f06a91c38478e90d837c5b44eea5ab2c4b698",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_17.npz",
+        "sha256": "1352effa04f5e0d8cba0fe93f9c8cd8f3df075e560c5a74e455d74a3901ce608",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_18.npz",
+        "sha256": "f5eaf9db917ef73f7f0947d2c0ecf4f664a4627bc71d0f1bc1cf86d2199968b3",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_19.npz",
+        "sha256": "54581464892b4606ad65d0951b780ec6383d10429181d94230ecd20bfb6f3c03",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_2.npz",
+        "sha256": "ad565351d92224e92c0cbaa2618930673cd490bfdb2362b85b225dc4819979e8",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_20.npz",
+        "sha256": "1538fb8c7f3d49c822bcfc463181dd5c7c95702baabc193905396cfe79060249",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_21.npz",
+        "sha256": "3e7ce4b2f0aafef80773f42707985f2caee5e1ecb232586a4ede3a9e14e8d029",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_22.npz",
+        "sha256": "1ce5dbd0ffdd2dc68535b7ebeaf5eb3c334c78a51456c7bbb53c87d6cccc4c2f",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_23.npz",
+        "sha256": "a7f070b8dbdbc55ad2139333c7ce071d693859dd54d2dc286e43a1800f9df762",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_24.npz",
+        "sha256": "b98a46c844b7524b6a9ba73643d2c58caa78c1ca6e2e4649388310c72d7c41f3",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_25.npz",
+        "sha256": "f717f11d0d1bf1ddfcfab662d678166447b37323391a3ef652fdd22d8f3a82d5",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_26.npz",
+        "sha256": "4cfa71df824f3580f3a198a262747fe2fdac1da71a798bc02c6caf5a04d732e4",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_27.npz",
+        "sha256": "7816aa162c86d0e19b568ddefef4ef53a3cf952c1ecfff1c797d3b68b0ecd3ba",
+        "valid_steps": 323,
+        "samples": 301
+      },
+      {
+        "name": "expert_28.npz",
+        "sha256": "caefa99d8f5a5c4fec9e3a820828753a530ea9bd0c3a4b575c0edaf10939b01b",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_29.npz",
+        "sha256": "02510c38af954336b65e25b1ff08fb90dbe8961115c828590175f80696f53531",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_3.npz",
+        "sha256": "1486d1bcfb997ac276b8b3b8cd4c7f7f4f6fc6c2f8a20000bc1e739192d7bcc8",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_30.npz",
+        "sha256": "b915705a074792df32a8a0843125782c5b2e43d81559154bbd80a898130f95cb",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_31.npz",
+        "sha256": "0c3375518d630ac7f0f98d8fab7fb6cd6b23fd826f21de08f19dddcfaf7726ff",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_32.npz",
+        "sha256": "ac55ed237f3fe482aa934b5f15b92e27b21d62b876eb42243e0bc36e07bad8d3",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_33.npz",
+        "sha256": "7f66922578dca7d165a7e8be84e09221526e11982c313c60b4010769dade4714",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_34.npz",
+        "sha256": "f9b7b1e8010200dca8e45188984468b5c7c4ad8b2c1657eb4ba4063b4a0ec15e",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_35.npz",
+        "sha256": "190945bf20dc13f9f89225dcabba9e04063d72e64bdb06cf884676e19c33e42d",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_36.npz",
+        "sha256": "bd52191e7fef23caf0a24db7e0910efdcb933630cf625e83b09c745a5c106f2f",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_37.npz",
+        "sha256": "e67b2e8c898f3aafeadb6fe536f0c7c28f69ff32e1e30505dea5858bdd3a7bcd",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_38.npz",
+        "sha256": "f9674bda9a06cb2528591856f5ab1a7d8630ab6df34ef8ca309a109bda73d4d0",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_39.npz",
+        "sha256": "ada98c2e3f4bef3e65fbb8a9b7d7bf64ea053dee797ed9f02f8ac08718442dc2",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_4.npz",
+        "sha256": "cd1c930f008678300283e7c8c925d2d6621baad6b5d6377916d95cb0ddf1d99f",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_40.npz",
+        "sha256": "68afc4e21bf84060e3c76f7bc8cad85ab4330bb592ae938ad1ae0cd192f7cda0",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_41.npz",
+        "sha256": "5be26d83008fa242ab0aa4a0ea06e54f227629c98434555c83650e536c885587",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_42.npz",
+        "sha256": "46589c947b8b58c5c9d8ea0326ddb7e7c4a5f8dfe5c943fb14e36284c815bf8b",
+        "valid_steps": 226,
+        "samples": 204
+      },
+      {
+        "name": "expert_43.npz",
+        "sha256": "8947ef1c64f9271ad0d0d26ffe66729280bc8bcdf02edfe85843e973aaad7f70",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_44.npz",
+        "sha256": "f76f3e3c933607c33625162b70a0e6e13cfbd6910fee50227003641200979b11",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_45.npz",
+        "sha256": "d2c490d1927ddedf4e89b33eeee10db7bd77c7b47c1340185c1a7f0f4eb156e9",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_46.npz",
+        "sha256": "617b4896b21ce8d3fefdbdd5577cf005276201249854b3fff44ab680283946e1",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_47.npz",
+        "sha256": "38ab1cd94a6bcc8cac134d2738e44bc7d9c2d69d31f8c702cc0d9050d8dc1928",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_48.npz",
+        "sha256": "5b91a4b8bae4e4402b8fc9ebbcc76066ac1d569c6e3e05d56046da67e493f2f6",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_49.npz",
+        "sha256": "a1dd923b50272e251b77aa2e1c4ed5c05a77f3ba465594b77764765feac263f5",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_5.npz",
+        "sha256": "aad8f25e6c3a5aeb5199b59838355cf423320d22fdde177a5ff70f298def1c29",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_50.npz",
+        "sha256": "f5ba8041ea05d6c5725a081e008924ffbbf0eb4677ad20e7ec447fa8863f47be",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_51.npz",
+        "sha256": "a6e5df2cbc0919fd52331747305b408868b15a213f35410835d70225fd3b4291",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_52.npz",
+        "sha256": "967e63fa0a586eaeef85fcfb29a654af221ef9572e420d29ea5d70d5d1478706",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_53.npz",
+        "sha256": "b954c1fecc980cabe15c9455fcb8e6a49e04a21d2c172f38daedd227956e992c",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_54.npz",
+        "sha256": "fcc534de646b373f182a7063f84161a1bc1ac18fea5af84889409d0b929f1a80",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_55.npz",
+        "sha256": "e339a92c03cf7126b1f2fe614a0d0b399bde6d06d379ad59ebda7ac39a6a863f",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_56.npz",
+        "sha256": "842f66487c86d3503934110a518fda66d65cc4db7dff037d78fa2a644d5dc533",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_57.npz",
+        "sha256": "e45f525a789c46cc858ff855d49549445a684220d319642f1ab526d8afa7ee39",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_58.npz",
+        "sha256": "9983806b47043ed276a852b5a714fdbd50b43aeb949800da451c34dd64f68b8e",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_59.npz",
+        "sha256": "a97945b8a36119c60fea2047562ea3453f0075206b976fc48094497fc5ea36ee",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_6.npz",
+        "sha256": "70c693f4acb7d6de0d75f2294dad5f62d459086aa4f934b0229339d8cee9d97b",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_60.npz",
+        "sha256": "9c5db023d5c60c9e6ac49b5b52fb64475269bdde08d4d1e14880998cdf34a8e1",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_61.npz",
+        "sha256": "87820ecc64edaeac339ed532805bc0f98bd3557b90ea4b871ceed91c932ccae1",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_62.npz",
+        "sha256": "9cd1e79846191889575f9f51459a46226bcb8dc05e1328f68342086b99a9297b",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_63.npz",
+        "sha256": "7f1df87d72b1e3cebdd141b743135da201e9bef942049c45c850fef9e0114dfd",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_7.npz",
+        "sha256": "045bd883d0cede8b6ea75801274d78baa2f6aee32ba0fc06802716ec99232a65",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_8.npz",
+        "sha256": "0773c05d9a4bbbeb8620a354005cd07fa2255ecb8496319a999b828c467b403a",
+        "valid_steps": 400,
+        "samples": 378
+      },
+      {
+        "name": "expert_9.npz",
+        "sha256": "bb5b1d25406404c46762d80ef2c3b9334d657cd8974a822e95233d081da142b8",
+        "valid_steps": 400,
+        "samples": 378
+      }
+    ]
+  }
+}

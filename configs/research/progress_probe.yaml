@@ -1,0 +1,11 @@
+# Smoke check that the goal_progress reward term composes and runs. Not an experiment.
+reward:
+  progress:
+    func: hw2_dexhand.student.rewards.goal_progress
+    weight: 100.0
+    params:
+      clip: 0.25
+      command_name: goal
+      asset_cfg:
+        _target_: unilab.managers.SceneEntityCfg
+        name: object

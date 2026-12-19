@@ -1,0 +1,106 @@
+{
+  "model": "models\\p1_cylinder_v2.pt",
+  "model_sha256": "ad1e9cc0fd0711f1100e386ce770754686fab4a628d7ee7a086731cbbbb45927",
+  "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "training_job": {
+    "name": "p1g_cyl_all_long_b",
+    "args": [
+      "train-gpu",
+      "so3_absolute/cylinder",
+      "--config",
+      "configs/research/t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_cyl_all_long_b"
+    ],
+    "run_args": [
+      "train-gpu",
+      "so3_absolute/cylinder",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b/config_0_t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_cyl_all_long_b"
+    ],
+    "configs": [
+      {
+        "source": "configs/research/t1_all.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b/config_0_t1_all.yaml",
+        "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+      }
+    ],
+    "snapshot": "57b6933c084775e6",
+    "git_head": "fce99d16ab24d7917de45f3f5c5804996c884cd8",
+    "created": 1794276043.4288023,
+    "state": "finished",
+    "supervisor_pid": 36189,
+    "supervisor_started": "3769963",
+    "child_pid": 36190,
+    "child_started": "3769970",
+    "started": 1794276043.5046937,
+    "exit_code": 0,
+    "ended": 1794280910.2041223
+  },
+  "evaluation_job": {
+    "name": "p1g_cyl_all_long_b_eval",
+    "args": [
+      "eval",
+      "so3_absolute/cylinder",
+      "runs/research/p1g_cyl_all_long_b/model_1499.pt",
+      "--config",
+      "configs/research/t1_all.yaml",
+      "--out",
+      "../records/research_plan/results/p1g_cyl_all_long.json"
+    ],
+    "run_args": [
+      "eval",
+      "so3_absolute/cylinder",
+      "runs/research/p1g_cyl_all_long_b/model_1499.pt",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b_eval/config_0_t1_all.yaml",
+      "--out",
+      "../records/research_plan/results/p1g_cyl_all_long.json"
+    ],
+    "configs": [
+      {
+        "source": "configs/research/t1_all.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b_eval/config_0_t1_all.yaml",
+        "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+      }
+    ],
+    "snapshot": "287e5a6db2c76dc0",
+    "git_head": "f889191f93422fb74705feafa0b8c95d2461b2b4",
+    "created": 1794280919.61574,
+    "state": "finished",
+    "supervisor_pid": 39390,
+    "supervisor_started": "4257583",
+    "child_pid": 39391,
+    "child_started": "4257600",
+    "started": 1794280919.8110738,
+    "exit_code": 0,
+    "ended": 1794280944.5553665
+  },
+  "rule": "Predeclared: higher pooled mean and higher cluster CI lower bound than v1",
+  "v1": {
+    "mean": 4.5,
+    "drop_rate": 0.353125,
+    "ci": [
+      4.246875,
+      4.753125
+    ]
+  },
+  "v2": {
+    "mean": 5.615625,
+    "drop_rate": 0.50625,
+    "ci": [
+      5.225,
+      6.003125
+    ]
+  },
+  "limits": [
+    "v2 has1500iterations/147456000samples vsv1400iterations/39321600samples; notsamebudget.",
+    "Mean-goal selection accepts a higher observed drop rate; this is not a safety/stability improvement.",
+    "Selected overlay is the original official evaluation pinned bytes; CLI max_iterations1500 and sim_dt.0025 are recorded in training_job, not inferred from overlay default400.",
+    "Seeds used for selection; exploratory intervals and one GPU training seed only."
+  ]
+}

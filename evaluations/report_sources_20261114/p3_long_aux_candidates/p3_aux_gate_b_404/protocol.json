@@ -1,0 +1,12 @@
+{
+  "evaluation_only": true,
+  "not_ta_reference_policies": true,
+  "ignores_limit": "Existing standard adapt PPO: training-range randomization, no sampled physics input. Not a verified replica of the TA fixed-physics reference.",
+  "reads_limit": "Our GPU teacher, not TA privileged reference; extrapolation may fail.",
+  "episodes": 64,
+  "num_envs": 16,
+  "scenarios_sha256": "5bfda8ee7c94c126c619d986b0da7b29577168198a042d3595b1ee47895fcc48",
+  "scenario_count": 16,
+  "screening_only": true,
+  "limits": "Four round-seed clusters per scenario: exploratory intervals; strongest claims require additional predeclared seeds. Never train on these scenarios."
+}

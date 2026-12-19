@@ -1,0 +1,61 @@
+{
+  "main_grid": {
+    "candidate_mean": 15.00625,
+    "candidate_min": 14.625,
+    "v2_mean": 14.578125,
+    "v2_min": 14.40625
+  },
+  "preregistered_seeds": [
+    1000,
+    1100,
+    1200,
+    1300,
+    1400
+  ],
+  "official_cpu_eval": {
+    "episodes": 64,
+    "num_envs": 16,
+    "max_steps": 400,
+    "tolerance_rad": 0.4
+  },
+  "candidate_checkpoint": "runs/research/p1g_ball_all_long_s2/model_1499.pt",
+  "candidate_sha256": "5bd2f7c4d998d40bc867273bdfac6fe9d7485b1ccdc3c9b2984d094859c97b40",
+  "v2_sha256": "11e20910213f53245afa41623bae22d07164c92fc882f9f92e3b23859ff0b533",
+  "config": "configs/selected/p1_ball_v2.yaml",
+  "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "v2_references": [
+    {
+      "seed": 1000,
+      "reference": "evaluations/research_20261110/holdout/p1g_ball_all_long_seed1000.json",
+      "sha256": "25271b90c50fb6e98f480cb593b45a37c760e48bb066cc406ef45086e78a31f5",
+      "mean_goals": 14.03125
+    },
+    {
+      "seed": 1100,
+      "reference": "evaluations/research_20261110/holdout/p1g_ball_all_long_seed1100.json",
+      "sha256": "409e6896e86a5e37cfe12d8ae9b1ab5d3cea8f23cdbda88493ca5127476ae288",
+      "mean_goals": 14.828125
+    },
+    {
+      "seed": 1200,
+      "reference": "evaluations/research_20261110/holdout/p1g_ball_all_long_seed1200.json",
+      "sha256": "2ac8f27fede726c40eff3104f3c63090e4490e3adffbf813421cbd701587dd58",
+      "mean_goals": 14.40625
+    },
+    {
+      "seed": 1300,
+      "reference": "evaluations/research_20261110/holdout/p1g_ball_all_long_seed1300.json",
+      "sha256": "6b15d005a37b79ec5f91bf0500680d31f5172225e4e78ddef4f860f0b6fe513a",
+      "mean_goals": 13.71875
+    },
+    {
+      "seed": 1400,
+      "reference": "evaluations/research_20261110/holdout/p1g_ball_all_long_seed1400.json",
+      "sha256": "dbd222e1cb8ca0cb66c9030abb23bb559317a7c8f0723bae620159270dd6003c",
+      "mean_goals": 14.703125
+    }
+  ],
+  "v2_mean": 14.3375,
+  "v2_min": 13.71875,
+  "gate": "Both supplemental mean and supplemental minimum of base-seed means must be at least v2. Coordinator owns promotion; no manifest changes here."
+}

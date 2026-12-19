@@ -1,0 +1,80 @@
+{
+  "cell": "so3_absolute/cylinder",
+  "evaluations": [
+    {
+      "base_seed": 0,
+      "source": "evaluations/research_20261110/cyl_long_candidate_seed0.json",
+      "sha256": "be210c514757b658c9b25748f9b51fa0f05176347147b388c1eab89eba083f69",
+      "mean_goals": 6.109375,
+      "drop_rate": 0.453125
+    },
+    {
+      "base_seed": 100,
+      "source": "evaluations/research_20261110/cyl_long_candidate_seed100.json",
+      "sha256": "a22b8985473153cb44ca41e17e73150c90328f22b711b36962b5123ee662d599",
+      "mean_goals": 5.59375,
+      "drop_rate": 0.4375
+    },
+    {
+      "base_seed": 200,
+      "source": "evaluations/research_20261110/cyl_long_candidate_seed200.json",
+      "sha256": "7db4f07e7aaa1126758ee42b78384a21df96ea3492970a42a1b7d3decc19fb08",
+      "mean_goals": 5.375,
+      "drop_rate": 0.546875
+    },
+    {
+      "base_seed": 300,
+      "source": "evaluations/research_20261110/cyl_long_candidate_seed300.json",
+      "sha256": "aaaeae90713db749b82c70ab2495803df02dc31c99a9991a0cf0a9884c349307",
+      "mean_goals": 5.34375,
+      "drop_rate": 0.59375
+    },
+    {
+      "base_seed": 400,
+      "source": "evaluations/research_20261110/cyl_long_candidate_seed400.json",
+      "sha256": "663af671570e2bf1e4ec4bc410ccdea55c62eb287fb0350ce890b0c5cd5b7d7d",
+      "mean_goals": 5.65625,
+      "drop_rate": 0.5
+    }
+  ],
+  "raw_records": 320,
+  "unique_episodes": 320,
+  "exact_duplicate_records": 0,
+  "round_seed_clusters": 20,
+  "round_seeds": [
+    0,
+    1,
+    2,
+    3,
+    100,
+    101,
+    102,
+    103,
+    200,
+    201,
+    202,
+    203,
+    300,
+    301,
+    302,
+    303,
+    400,
+    401,
+    402,
+    403
+  ],
+  "mean_goals_unique": 5.615625,
+  "drop_rate_unique": 0.50625,
+  "round_seed_cluster_bootstrap_95ci": [
+    5.225,
+    6.003125
+  ],
+  "method": "Deduplicate (base_seed+round_index, env_index), then resample whole 16-env round-seed clusters.",
+  "bootstrap_seed": 20261110,
+  "bootstrap_repeats": 10000,
+  "limits": [
+    "One trained checkpoint; no training-seed uncertainty.",
+    "Exploratory cluster bootstrap; no universal robustness or algorithm superiority guarantee.",
+    "Base seeds supplied explicitly; corroborate with original job arguments."
+  ]
+}

@@ -1,0 +1,11 @@
+# Source files for Section 6 (imitation learning), added 2026-11-15
+
+Unmodified copies of evaluation outputs and one audit record behind numbers in Sections 6.3–6.5 that had no file in the repository, plus one statistics file computed from repository files. Nothing was re-run.
+
+- `ilc_raw262k278_s{1,2}_seed{0,100,200,300,400}.json`: official CPU evaluations (64 episodes each) of the 262,144-sample raw-label DAgger students, training seeds 1 and 2. Their per-seed means and drop rates equal the summary in `../../research_20261110/replication_289.json` (14.6125 and 14.6625).
+- `ilg_warm_diag289_s1_curve{9,10,11,14,20}.json`: official evaluation seed 0 of the diagnostic warm-start PPO run, saved every iteration. `model_9` is the last critic-only update (13.9375 goals, 10.9% drops); `model_10` is after the first actor update (4.046875, 82.8%).
+- `il_warm_dense_audit_289.json`: parameter and normaliser changes of the same checkpoints, and the KL between `model_9` and `model_10` on 2,048 fixed observations (full update 361.29; normaliser only 4.38; weights and exploration only 379.31).
+- `il_multi_so3_failure278_result.json`: the 64-episode record of the first three-expert student on the ball (seed 0) that the failure clip `figures/il/il_multi_1x_ball_failure.mp4` replays (episode round 0, env 4: first goal at step 40, drop at step 53).
+- `il_ball_statistics_20261115.json`: written by `scripts/report_figures/il_report_figures.py`. Pooled means, drop rates, 95% round-cluster bootstrap intervals and differences for the ball comparison of Section 6.3, and per-object multi-object means for Figure 18b.
+- `advanced_il_feasibility_265.json`: layout check behind Section 6.5. For each P1 expert it lists the actor layers, the observation terms, and confirms that after dropping the expert-only terms the remaining 109 entries have the same order and definitions as the P2 observation, and that the actions are the same.
+- `il_initial_audit_289.json`: audit of the first three-expert data and of the warm-start runs. `teacher_labels` gives, per expert, the share of action components outside ±1 (ball 78.5%, cube 72.4%, cylinder 78.8%) and the mean magnitude (2.97, 2.51, 3.26) quoted in Section 6.5.

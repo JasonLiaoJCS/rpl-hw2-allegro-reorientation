@@ -1,0 +1,535 @@
+{
+  "historical_jobs": {
+    "p1g_ball_all_long_s2": {
+      "name": "p1g_ball_all_long_s2",
+      "args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_ball_all_long_s2",
+        "algo.seed=2"
+      ],
+      "run_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long_s2/config_0_t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_ball_all_long_s2",
+        "algo.seed=2"
+      ],
+      "configs": [
+        {
+          "source": "configs/research/t1_all.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long_s2/config_0_t1_all.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "snapshot": "b475cb3e4a92bd55",
+      "git_head": "e1e08ec022d2741f43b4157031762bcad25362a1",
+      "created": 1794343013.6631017,
+      "state": "finished",
+      "note": {
+        "gpu_admission": {
+          "guard_owned": true,
+          "time": 1794343006.6348183,
+          "profile": {
+            "num_envs": 4096,
+            "estimated_peak_mib": 12288,
+            "exclusive": false,
+            "large_network": true
+          },
+          "memory": {
+            "total_mib": 24564.0,
+            "used_mib": 5877.0,
+            "free_mib": 18687.0
+          },
+          "reason": "memory and warmup checks passed (estimate, not a reservation)"
+        }
+      },
+      "supervisor_pid": 205220,
+      "supervisor_started": "5559927",
+      "child_pid": 205221,
+      "child_started": "5559943",
+      "started": 1794343013.833068,
+      "exit_code": 0,
+      "ended": 1794349775.0916276
+    },
+    "p1g_ball_all_long": {
+      "name": "p1g_ball_all_long",
+      "args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_ball_all_long"
+      ],
+      "run_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long/config_0_t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_ball_all_long"
+      ],
+      "configs": [
+        {
+          "source": "configs/research/t1_all.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long/config_0_t1_all.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "snapshot": "b2448ea189ec6c97",
+      "git_head": "eb769597bb50e4e076a454aa1baa67727c614469",
+      "created": 1794293410.8558216,
+      "state": "finished",
+      "supervisor_pid": 21566,
+      "supervisor_started": "599691",
+      "child_pid": 21567,
+      "child_started": "599719",
+      "started": 1794293411.1607783,
+      "exit_code": 0,
+      "ended": 1794299417.4573624
+    },
+    "p1g_cube_all_long": {
+      "name": "p1g_cube_all_long",
+      "args": [
+        "train-gpu",
+        "so3_absolute/cube",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_cube_all_long"
+      ],
+      "run_args": [
+        "train-gpu",
+        "so3_absolute/cube",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_all_long/config_0_t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_cube_all_long"
+      ],
+      "configs": [
+        {
+          "source": "configs/research/t1_all.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_all_long/config_0_t1_all.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "snapshot": "1607a09e5e79b626",
+      "git_head": "907ee07e81744a7f95af88abfe535632bd36e757",
+      "created": 1794305787.1864476,
+      "state": "finished",
+      "note": {
+        "gpu_admission": {
+          "guard_owned": true,
+          "time": 1794305785.1600215,
+          "profile": {
+            "num_envs": 4096,
+            "estimated_peak_mib": 12288,
+            "exclusive": false,
+            "large_network": true
+          },
+          "memory": {
+            "total_mib": 24564.0,
+            "used_mib": 8692.0,
+            "free_mib": 15872.0
+          },
+          "reason": "memory and warmup checks passed (estimate, not a reservation)"
+        }
+      },
+      "supervisor_pid": 45043,
+      "supervisor_started": "1837323",
+      "child_pid": 45044,
+      "child_started": "1837337",
+      "started": 1794305787.3384285,
+      "exit_code": 0,
+      "ended": 1794312466.2841873
+    },
+    "p1c_cyl_v2_cpuft": {
+      "name": "p1c_cyl_v2_cpuft",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/selected/p1_cylinder_v2.yaml",
+        "algo.resume=true",
+        "algo.load_run=models/p1_cylinder_v2.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.0",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_v2_cpuft"
+      ],
+      "run_args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v2_cpuft/config_0_p1_cylinder_v2.yaml",
+        "algo.resume=true",
+        "algo.load_run=models/p1_cylinder_v2.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.0",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_v2_cpuft"
+      ],
+      "configs": [
+        {
+          "source": "configs/selected/p1_cylinder_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v2_cpuft/config_0_p1_cylinder_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "snapshot": "1607a09e5e79b626",
+      "git_head": "43474f92c414ac0ed595fb83a4c6fe512305ca9a",
+      "created": 1794308208.9031603,
+      "state": "finished",
+      "supervisor_pid": 50442,
+      "supervisor_started": "2079494",
+      "child_pid": 50443,
+      "child_started": "2079503",
+      "started": 1794308209.003361,
+      "exit_code": 0,
+      "ended": 1794311944.7796144
+    },
+    "p2g_base_2048_diag": {
+      "name": "p2g_base_2048_diag",
+      "args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "--config",
+        "configs/p2_base_2048_diagnostic.yaml",
+        "training.log_dir=runs/research/p2g_base_2048_diag"
+      ],
+      "run_args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p2g_base_2048_diag/config_0_p2_base_2048_diagnostic.yaml",
+        "training.log_dir=runs/research/p2g_base_2048_diag"
+      ],
+      "configs": [
+        {
+          "source": "configs/p2_base_2048_diagnostic.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p2g_base_2048_diag/config_0_p2_base_2048_diagnostic.yaml",
+          "sha256": "f64a7d9393f3f18c1843b97f72eb31769bba35ab3ed208348da01c7298ea9945"
+        }
+      ],
+      "snapshot": "287e5a6db2c76dc0",
+      "git_head": "f889191f93422fb74705feafa0b8c95d2461b2b4",
+      "created": 1794280916.0113933,
+      "state": "lost",
+      "supervisor_pid": 39358,
+      "supervisor_started": "4257224",
+      "child_pid": 39359,
+      "child_started": "4257239",
+      "started": 1794280916.20049,
+      "loss_reconciled_at": "2026-11-10T13:27:18.1237346+08:00",
+      "loss_note": "Process identity absent after reported WSL restart; precise exit time and cause unknown. Checkpoints preserved."
+    },
+    "p2g_base_2048_r1": {
+      "name": "p2g_base_2048_r1",
+      "args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p2g_base_2048_diag/config_0_p2_base_2048_diagnostic.yaml",
+        "algo.resume=true",
+        "algo.load_run=/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/runs/research/p2g_base_2048_diag",
+        "algo.max_iterations=700",
+        "training.log_dir=runs/research/p2g_base_2048_diag_p2g_base_2048_r1"
+      ],
+      "run_args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p2g_base_2048_r1/config_0_config_0_p2_base_2048_diagnostic.yaml",
+        "algo.resume=true",
+        "algo.load_run=/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/runs/research/p2g_base_2048_diag",
+        "algo.max_iterations=700",
+        "training.log_dir=runs/research/p2g_base_2048_diag_p2g_base_2048_r1"
+      ],
+      "configs": [
+        {
+          "source": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p2g_base_2048_diag/config_0_p2_base_2048_diagnostic.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p2g_base_2048_r1/config_0_config_0_p2_base_2048_diagnostic.yaml",
+          "sha256": "f64a7d9393f3f18c1843b97f72eb31769bba35ab3ed208348da01c7298ea9945"
+        }
+      ],
+      "snapshot": "287e5a6db2c76dc0",
+      "git_head": "3c90e544f9c26b450862b30b5e4cc765e735b300",
+      "created": 1794289114.4842176,
+      "state": "finished",
+      "note": {
+        "resumed_from_job": "p2g_base_2048_diag",
+        "checkpoint": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/runs/research/p2g_base_2048_diag/model_2300.pt",
+        "checkpoint_iteration": 2300,
+        "target_iterations": 3000,
+        "code": "snapshot 287e5a6db2c76dc0 of job p2g_base_2048_diag"
+      },
+      "supervisor_pid": 3970,
+      "supervisor_started": "170053",
+      "child_pid": 3971,
+      "child_started": "170072",
+      "started": 1794289114.695686,
+      "exit_code": 0,
+      "ended": 1794292213.309057
+    },
+    "p3g_teacher_research": {
+      "name": "p3g_teacher_research",
+      "args": [
+        "train-gpu",
+        "adapt/yaw_absolute/ball",
+        "--config",
+        "configs/p3_teacher.yaml",
+        "env.sim_dt=0.0025",
+        "algo.num_envs=4096",
+        "training.log_dir=runs/research/p3g_teacher_research"
+      ],
+      "run_args": [
+        "train-gpu",
+        "adapt/yaw_absolute/ball",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p3g_teacher_research/config_0_p3_teacher.yaml",
+        "env.sim_dt=0.0025",
+        "algo.num_envs=4096",
+        "training.log_dir=runs/research/p3g_teacher_research"
+      ],
+      "configs": [
+        {
+          "source": "configs/p3_teacher.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p3g_teacher_research/config_0_p3_teacher.yaml",
+          "sha256": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab"
+        }
+      ],
+      "snapshot": "57b6933c084775e6",
+      "git_head": "edc25d9fddef290179810522f1f83fd0f8feac74",
+      "created": 1794269756.1117575,
+      "state": "finished",
+      "supervisor_pid": 32426,
+      "supervisor_started": "3141232",
+      "child_pid": 32427,
+      "child_started": "3141249",
+      "started": 1794269756.298758,
+      "exit_code": 0,
+      "ended": 1794273504.6977997
+    },
+    "p3g_rma_research": {
+      "name": "p3g_rma_research",
+      "args": [
+        "module",
+        "scripts.p3_rma_pipeline",
+        "--teacher",
+        "runs/research/p3g_teacher_research",
+        "--output",
+        "runs/research/p3g_rma_research"
+      ],
+      "run_args": [
+        "module",
+        "scripts.p3_rma_pipeline",
+        "--teacher",
+        "runs/research/p3g_teacher_research",
+        "--output",
+        "runs/research/p3g_rma_research"
+      ],
+      "configs": [],
+      "snapshot": "57b6933c084775e6",
+      "git_head": "fce99d16ab24d7917de45f3f5c5804996c884cd8",
+      "created": 1794273709.7941434,
+      "state": "finished",
+      "supervisor_pid": 35409,
+      "supervisor_started": "3536599",
+      "child_pid": 35410,
+      "child_started": "3536609",
+      "started": 1794273709.900018,
+      "exit_code": 0,
+      "ended": 1794273903.5490437
+    },
+    "p1g_cyl_all_long_b": {
+      "name": "p1g_cyl_all_long_b",
+      "args": [
+        "train-gpu",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_cyl_all_long_b"
+      ],
+      "run_args": [
+        "train-gpu",
+        "so3_absolute/cylinder",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b/config_0_t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_cyl_all_long_b"
+      ],
+      "configs": [
+        {
+          "source": "configs/research/t1_all.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b/config_0_t1_all.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "snapshot": "57b6933c084775e6",
+      "git_head": "fce99d16ab24d7917de45f3f5c5804996c884cd8",
+      "created": 1794276043.4288023,
+      "state": "finished",
+      "supervisor_pid": 36189,
+      "supervisor_started": "3769963",
+      "child_pid": 36190,
+      "child_started": "3769970",
+      "started": 1794276043.5046937,
+      "exit_code": 0,
+      "ended": 1794280910.2041223
+    },
+    "p1g_cyl_all_long_b_eval": {
+      "name": "p1g_cyl_all_long_b_eval",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/p1g_cyl_all_long_b/model_1499.pt",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "--out",
+        "../records/research_plan/results/p1g_cyl_all_long.json"
+      ],
+      "run_args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/p1g_cyl_all_long_b/model_1499.pt",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b_eval/config_0_t1_all.yaml",
+        "--out",
+        "../records/research_plan/results/p1g_cyl_all_long.json"
+      ],
+      "configs": [
+        {
+          "source": "configs/research/t1_all.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cyl_all_long_b_eval/config_0_t1_all.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "snapshot": "287e5a6db2c76dc0",
+      "git_head": "f889191f93422fb74705feafa0b8c95d2461b2b4",
+      "created": 1794280919.61574,
+      "state": "finished",
+      "supervisor_pid": 39390,
+      "supervisor_started": "4257583",
+      "child_pid": 39391,
+      "child_started": "4257600",
+      "started": 1794280919.8110738,
+      "exit_code": 0,
+      "ended": 1794280944.5553665
+    },
+    "p1c_cyl_v3_cpuft2_ent005": {
+      "name": "p1c_cyl_v3_cpuft2_ent005",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/selected/p1_cylinder_v3.yaml",
+        "algo.resume=true",
+        "algo.load_run=models/p1_cylinder_v3.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.005",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_v3_cpuft2_ent005"
+      ],
+      "run_args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v3_cpuft2_ent005/config_0_p1_cylinder_v3.yaml",
+        "algo.resume=true",
+        "algo.load_run=models/p1_cylinder_v3.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.005",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_v3_cpuft2_ent005"
+      ],
+      "configs": [
+        {
+          "source": "configs/selected/p1_cylinder_v3.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v3_cpuft2_ent005/config_0_p1_cylinder_v3.yaml",
+          "sha256": "bff4b820e3d357575353d3137ebe885e15dd9c8f62f12c90a566b21c9c4ca40e"
+        }
+      ],
+      "snapshot": "0e751be9d48ffe60",
+      "git_head": "854d27d3392f8e5299a5066e00c08044b35943e0",
+      "created": 1794333771.6843548,
+      "state": "finished",
+      "supervisor_pid": 199672,
+      "supervisor_started": "4635729",
+      "child_pid": 199673,
+      "child_started": "4635737",
+      "started": 1794333771.7767096,
+      "exit_code": 0,
+      "ended": 1794337297.8154151
+    }
+  },
+  "versions_on_2026_11_11": {
+    "torch": "2.14.0+cu130",
+    "mujoco": "3.11.0",
+    "mujoco-warp": "3.11.0",
+    "warp-lang": "1.16.0",
+    "unilab": "1.5.2"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090, 24 GiB",
+  "official_assets_unchanged": true,
+  "historical_tools_sha256": {
+    "train_mjwarp.py": "ce18a9958d1813506c8878a4d4c846b253a1ff92911014b9435a987978f4e9ed",
+    "train_checked.py": "5908e191918537ac04b362603253b58fe2de4f39ceea7404c036b68427be82bf"
+  },
+  "portable_copy_note": "Copies add portable relative imports, verified user-writable asset/cache management and option ordering equivalent to the workbench. Backend registration, teacher checks and official CLI dispatch retain original semantics. Historical tools remain unchanged.",
+  "cylinder_v4_chain": {
+    "gpu_v2": {
+      "job": "p1g_cyl_all_long_b",
+      "saved_iteration": 1499,
+      "interactions": 147456000
+    },
+    "cpu_v3": {
+      "job": "p1c_cyl_v2_cpuft",
+      "parent": "models/p1_cylinder_v2.pt",
+      "saved_iteration": 2698,
+      "interactions": 154828800
+    },
+    "cpu_v4": {
+      "job": "p1c_cyl_v3_cpuft2_ent005",
+      "parent": "models/p1_cylinder_v3.pt",
+      "saved_iteration": 3897,
+      "interactions": 162201600
+    }
+  },
+  "candidate_decisions": {
+    "p1_cylinder_v4": {
+      "selected_for_submission": false,
+      "incumbent": "p1_cylinder_v3",
+      "decision": "Claude244: small main-grid gain did not repeat on predeclared supplemental seeds.",
+      "full_grade_candidate": 15,
+      "full_grade_restored_incumbent": 15,
+      "artifact_preserved": true
+    }
+  }
+}

@@ -1,0 +1,36 @@
+# Stage 1, arm B: arm A + goal_progress (error decrease per step, rad), weight 50.
+# A full approach of up to pi rad is then worth about 50 * pi * 0.05 = 7.9, the same order as the
+# success bonus 250 * 0.05 = 12.5, so reaching the goal still dominates.
+algo:
+  num_envs: 4096
+  num_steps_per_env: 24
+  max_iterations: 300
+  save_interval: 50
+  actor:
+    hidden_dims: [512, 256, 128]
+    activation: elu
+    obs_normalization: true
+  critic:
+    hidden_dims: [512, 256, 128]
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    learning_rate: 0.0005
+    entropy_coef: 0.005
+    gamma: 0.99
+    lam: 0.95
+    desired_kl: 0.02
+    num_learning_epochs: 5
+    num_mini_batches: 4
+training:
+  no_play: true
+reward:
+  progress:
+    func: hw2_dexhand.student.rewards.goal_progress
+    weight: 50.0
+    params:
+      clip: 0.25
+      command_name: goal
+      asset_cfg:
+        _target_: unilab.managers.SceneEntityCfg
+        name: object

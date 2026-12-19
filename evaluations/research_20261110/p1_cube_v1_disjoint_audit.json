@@ -1,0 +1,80 @@
+{
+  "cell": "so3_absolute/cube",
+  "evaluations": [
+    {
+      "base_seed": 0,
+      "source": "evaluations/research_20261110/p1_cube_v1_seed0.json",
+      "sha256": "b94bd9b35490ca3fbfee2abc2d5ea910777a48c882ad29ef74d0ea895cf4d81e",
+      "mean_goals": 5.65625,
+      "drop_rate": 0.28125
+    },
+    {
+      "base_seed": 100,
+      "source": "evaluations/research_20261110/p1_cube_v1_seed100.json",
+      "sha256": "0c374f11f0ce291219191e6f049e35561feb2b9d361cfb46ae6e7b64732d480d",
+      "mean_goals": 5.15625,
+      "drop_rate": 0.28125
+    },
+    {
+      "base_seed": 200,
+      "source": "evaluations/research_20261110/p1_cube_v1_seed200.json",
+      "sha256": "4d921b2036fb6758e434403c5c6d52930873325b3889d623244d6019d09733e7",
+      "mean_goals": 6.296875,
+      "drop_rate": 0.171875
+    },
+    {
+      "base_seed": 300,
+      "source": "evaluations/research_20261110/p1_cube_v1_seed300.json",
+      "sha256": "38b5b6ba25834765977001e16c65e0344b3f394ed4cc881c9fc0e32956336eea",
+      "mean_goals": 5.75,
+      "drop_rate": 0.203125
+    },
+    {
+      "base_seed": 400,
+      "source": "evaluations/research_20261110/p1_cube_v1_seed400.json",
+      "sha256": "551dc293fe574632dd0e2353478b2d91e6bd9a09e427da59cf08120437a2bf04",
+      "mean_goals": 5.828125,
+      "drop_rate": 0.171875
+    }
+  ],
+  "raw_records": 320,
+  "unique_episodes": 320,
+  "exact_duplicate_records": 0,
+  "round_seed_clusters": 20,
+  "round_seeds": [
+    0,
+    1,
+    2,
+    3,
+    100,
+    101,
+    102,
+    103,
+    200,
+    201,
+    202,
+    203,
+    300,
+    301,
+    302,
+    303,
+    400,
+    401,
+    402,
+    403
+  ],
+  "mean_goals_unique": 5.7375,
+  "drop_rate_unique": 0.221875,
+  "round_seed_cluster_bootstrap_95ci": [
+    5.362421875,
+    6.10625
+  ],
+  "method": "Deduplicate (base_seed+round_index, env_index), then resample whole 16-env round-seed clusters.",
+  "bootstrap_seed": 20261110,
+  "bootstrap_repeats": 10000,
+  "limits": [
+    "One trained checkpoint; no training-seed uncertainty.",
+    "Exploratory cluster bootstrap; no universal robustness or algorithm superiority guarantee.",
+    "Base seeds supplied explicitly; corroborate with original job arguments."
+  ]
+}

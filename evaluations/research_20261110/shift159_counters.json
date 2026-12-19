@@ -1,0 +1,76 @@
+[
+  {
+    "checkpoint": "runs/research/p3g_rma_research/adaptation/round_007/best.pt",
+    "sha256": "df3d0d5c94c814836788d44a6a26fa5139744aebc1e47ec88d9108935ee47c66",
+    "iteration_or_epoch_index": 4,
+    "unilab_logger_state": {
+      "tot_time": 1.2926422039963654,
+      "tot_timesteps": 98451456
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": {
+      "cell": "adapt/yaw_absolute/ball",
+      "seed": 8,
+      "steps": 576,
+      "num_envs": 32,
+      "samples": 18432,
+      "teacher": "runs/research/p3g_teacher_research/model_999.pt",
+      "teacher_sha256": "3bba98cc63019f18d6f36ae381f6f135b60530db3ad064157d32e0fcef166b44",
+      "teacher_config_sha256": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab",
+      "student_config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "student": "runs/research/p3g_rma_research/adaptation/round_006/best.pt",
+      "student_sha256": "7aa19355bd562ac405b600f3099ffae6bfe559c70cec9a3d9e7d03b6d7d163fe",
+      "expert_probability": 0.0,
+      "physics_sampling": "official training range; no held-out challenge applied",
+      "collection_samples_cumulative": 147456,
+      "teacher_training_samples": 98304000,
+      "student_pretraining_samples": 0
+    },
+    "fit_contract": {
+      "dataset_sha256": "e03f8a82dc0fc64478717f2dbccc70f2451ea33690eab45b5cc40248021add50",
+      "config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "mode": "rma",
+      "split_scheme": "stable_episode_v1"
+    },
+    "can_resume_ppo": false
+  },
+  {
+    "checkpoint": "runs/research/p3g_teacher_research/model_999.pt",
+    "sha256": "3bba98cc63019f18d6f36ae381f6f135b60530db3ad064157d32e0fcef166b44",
+    "iteration_or_epoch_index": 999,
+    "unilab_logger_state": {
+      "tot_time": 3673.7316257953644,
+      "tot_timesteps": 98304000
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": null,
+    "fit_contract": null,
+    "can_resume_ppo": "not determined by this inspection"
+  },
+  {
+    "checkpoint": "runs/research/p3_history_control/model_1005.pt",
+    "sha256": "8e91c89917da7d97641b1bc590d6148652ea2c9574b3023c7feed069a390b11d",
+    "iteration_or_epoch_index": 1005,
+    "unilab_logger_state": {
+      "tot_time": 2839.5557997226715,
+      "tot_timesteps": 24723456
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": null,
+    "fit_contract": null,
+    "can_resume_ppo": "not determined by this inspection"
+  },
+  {
+    "checkpoint": "runs/research/p2g_base_4096_long/model_100.pt",
+    "sha256": "5f8340f877f3e3086e772377ab598cd3ea83356c1d2bf2e42b68fe36e0f95704",
+    "iteration_or_epoch_index": 100,
+    "unilab_logger_state": {
+      "tot_time": 327.2748336791992,
+      "tot_timesteps": 9928704
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": null,
+    "fit_contract": null,
+    "can_resume_ppo": "not determined by this inspection"
+  }
+]

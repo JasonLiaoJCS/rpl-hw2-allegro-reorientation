@@ -1,0 +1,20 @@
+{
+  "teacher_training_envs_affect_weights_shape": false,
+  "gate_envs": 16,
+  "student_collection_envs": 32,
+  "collection_samples": 147456,
+  "code_checks": [
+    "p3_rma_pipeline evaluates teacher with num_envs=16",
+    "distill.collect creates its env from explicit collection num_envs=32, not saved teacher num_envs",
+    "eval.policy load_cfg loads actor only; critic/optimizer/iteration disabled",
+    "student legality and same_policy_layout checked before collection; compose_student enforces training range",
+    "teacher sample cost read from actual checkpoint, not fixed to 1024 environments"
+  ],
+  "source_sha256": {
+    "scripts/p3_rma_pipeline.py": "2645b1ba5cd178daf45ad86f3e93d6cea8ace2070808e55211e429f87c188e79",
+    "src/hw2_dexhand/student/distill.py": "4bafe6bcd6872d98f553f8a64f6d233447d33ce9550b9a19b9a51aa42e2b90a7",
+    "src/hw2_dexhand/eval/policy.py": "bf095e75b0acc71aee2c9d445e34f194e9caa2da719957c13e93c2114649aa7a"
+  },
+  "limits": "Actual4096 PrivilegedTeacherActor run is not finished yet; its gate and student adaptation remain to be exercised. A4096-env baseline GPU checkpoint was separately load-tested at16 CPU envs (16-episode compatibility test, not standard64-episode score).",
+  "budget_note": "GPU teacher4096x1000x24=98304000 planned samples; CPU teacher24576000 actual. GPU RMA cannot be called equal-budget to original24723456 history control."
+}

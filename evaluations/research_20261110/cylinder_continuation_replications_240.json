@@ -1,0 +1,225 @@
+{
+  "generated_utc": "2026-11-10T22:06:36.939034+00:00",
+  "continuation_runs": {
+    "original": {
+      "run": "p1c_cyl_v2_cpuft",
+      "state": "finished",
+      "actual_config_seed": 1,
+      "snapshot": "1607a09e5e79b626",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/selected/p1_cylinder_v2.yaml",
+        "algo.resume=true",
+        "algo.load_run=models/p1_cylinder_v2.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.0",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_v2_cpuft"
+      ],
+      "parent": "models/p1_cylinder_v2.pt",
+      "parent_sha256": "ad1e9cc0fd0711f1100e386ce770754686fab4a628d7ee7a086731cbbbb45927",
+      "evaluations": [
+        {
+          "base_seed": 0,
+          "mean": 6.625,
+          "dropped": 15,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed0.json",
+          "sha256": "e7ce44f1d1b138d9e849b67e0078318db7620612c6d446ce196f302ff8082232"
+        },
+        {
+          "base_seed": 100,
+          "mean": 6.46875,
+          "dropped": 13,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed100.json",
+          "sha256": "6497f0eb656fe110fed4a9f490314aff48b36c238ce96d420bb91cac94dcbaa1"
+        },
+        {
+          "base_seed": 200,
+          "mean": 6.53125,
+          "dropped": 19,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed200.json",
+          "sha256": "e1284d44a80837f6e285376bf0efabc216f19804d58edda26615004e59d182f1"
+        },
+        {
+          "base_seed": 300,
+          "mean": 6.984375,
+          "dropped": 17,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed300.json",
+          "sha256": "8590b762fe85e474c99c599b2a64faafb2c8888e4b25150e9e32cb761add45f0"
+        },
+        {
+          "base_seed": 400,
+          "mean": 6.734375,
+          "dropped": 16,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed400.json",
+          "sha256": "de3d6627ccfd306f1e621d9233eb777eee13b35e33dd8995dc676efd155297c9"
+        }
+      ],
+      "missing_bases": [],
+      "actual_samples": 154828800,
+      "checkpoint_sha256": "c2a50bcb7f195daf14cfd796cc5ea2611014aebaef8ceb726569790b0c90a9a4",
+      "mean": 6.66875,
+      "minimum": 6.46875,
+      "dropped": 80,
+      "beats_v3": false,
+      "beats_v4": false,
+      "mean_minus_gpu_parent": 1.0531250000000005,
+      "minimum_minus_gpu_parent": 1.125
+    },
+    "seed2": {
+      "run": "p1c_cyl_v2_cpuft_s2",
+      "state": "finished",
+      "actual_config_seed": 2,
+      "snapshot": "0e751be9d48ffe60",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/selected/p1_cylinder_v2.yaml",
+        "algo.resume=true",
+        "algo.load_run=models/p1_cylinder_v2.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.0",
+        "algo.seed=2",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_v2_cpuft_s2"
+      ],
+      "parent": "models/p1_cylinder_v2.pt",
+      "parent_sha256": "ad1e9cc0fd0711f1100e386ce770754686fab4a628d7ee7a086731cbbbb45927",
+      "evaluations": [
+        {
+          "base_seed": 0,
+          "mean": 6.671875,
+          "dropped": 13,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s2_seed0.json",
+          "sha256": "8a1f578d25bb1e0d41eef7a250155adc883cc7e299376bc29c056691c271214d"
+        },
+        {
+          "base_seed": 100,
+          "mean": 6.15625,
+          "dropped": 20,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s2_seed100.json",
+          "sha256": "3b91043422aaf89e44b70597ce8a24354e7cadd340f64351fd19491f53080352"
+        },
+        {
+          "base_seed": 200,
+          "mean": 6.65625,
+          "dropped": 10,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s2_seed200.json",
+          "sha256": "51c1ce928f980327f5f30a7ce1f9abfa01259c117f72d750bb449a3626af6c21"
+        },
+        {
+          "base_seed": 300,
+          "mean": 6.5625,
+          "dropped": 18,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s2_seed300.json",
+          "sha256": "4ab908d7f85403dc100f93e0bd642bcc109f37971f04c6f80b84c9299f480f79"
+        },
+        {
+          "base_seed": 400,
+          "mean": 6.96875,
+          "dropped": 13,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s2_seed400.json",
+          "sha256": "7b425532fcbedee06711f6e6dbccea18558e5ddd3b737ffc1f86c9abaca89668"
+        }
+      ],
+      "missing_bases": [],
+      "actual_samples": 154828800,
+      "checkpoint_sha256": "defc2a9f36f786849e64b7cb4b8c94731f87562c84a472c9e4397862390a7f44",
+      "mean": 6.603125,
+      "minimum": 6.15625,
+      "dropped": 74,
+      "beats_v3": false,
+      "beats_v4": false,
+      "mean_minus_gpu_parent": 0.9875000000000007,
+      "minimum_minus_gpu_parent": 0.8125
+    },
+    "seed3": {
+      "run": "p1c_cyl_v2_cpuft_s3",
+      "state": "finished",
+      "actual_config_seed": 3,
+      "snapshot": "0e751be9d48ffe60",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/selected/p1_cylinder_v2.yaml",
+        "algo.resume=true",
+        "algo.load_run=models/p1_cylinder_v2.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.0",
+        "algo.seed=3",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_v2_cpuft_s3"
+      ],
+      "parent": "models/p1_cylinder_v2.pt",
+      "parent_sha256": "ad1e9cc0fd0711f1100e386ce770754686fab4a628d7ee7a086731cbbbb45927",
+      "evaluations": [
+        {
+          "base_seed": 0,
+          "mean": 6.703125,
+          "dropped": 13,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s3_seed0.json",
+          "sha256": "21ec4dbb3ce24c149180ba5e552ce94289ee0230bc82dd89f01892be61592892"
+        },
+        {
+          "base_seed": 100,
+          "mean": 6.578125,
+          "dropped": 13,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s3_seed100.json",
+          "sha256": "bdf0311419b997a9c8d6b103cf80e4b8ecaffec7c063050eaefa4324de99d453"
+        },
+        {
+          "base_seed": 200,
+          "mean": 5.84375,
+          "dropped": 24,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s3_seed200.json",
+          "sha256": "9efaaf5f78564b279e90f839f1125f732d868a1872df0061d93d8925da53d6e2"
+        },
+        {
+          "base_seed": 300,
+          "mean": 6.671875,
+          "dropped": 15,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s3_seed300.json",
+          "sha256": "71768b63ec06d069d85d398ec441eb8e97fbf468540a2251fd3a550389b9a888"
+        },
+        {
+          "base_seed": 400,
+          "mean": 6.890625,
+          "dropped": 15,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_s3_seed400.json",
+          "sha256": "8935b28c089e16f49e7282919f1de40bc2b52478901b208eae7039dfd0e3a6b5"
+        }
+      ],
+      "missing_bases": [],
+      "actual_samples": 154828800,
+      "checkpoint_sha256": "935ef9b7e827a607b32114fdd62ad833238ecd7d4f2af12749c367c3de43e45e",
+      "mean": 6.5375,
+      "minimum": 5.84375,
+      "dropped": 80,
+      "beats_v3": false,
+      "beats_v4": false,
+      "mean_minus_gpu_parent": 0.921875,
+      "minimum_minus_gpu_parent": 0.5
+    }
+  },
+  "0684_chronology": {
+    "producer_end": 1794340791.5894341,
+    "evaluator_start": 1794340806.9914136,
+    "started_after_producer_seconds": 15.401979446411133,
+    "state": "finished_exit0_not_waiting_or_failed"
+  },
+  "no_seed_collision": true,
+  "limits": "Different continuation RNG seeds from one shared frozen GPU-v2 parent, not three independent full training pipelines. Missing grids remain PARTIAL; v3 and v4 comparisons are both shown."
+}

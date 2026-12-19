@@ -1,0 +1,99 @@
+{
+  "policies": {
+    "cylinder_v2": {
+      "mean": 5.615625,
+      "minimum_seed": 5.34375,
+      "base_seed_means": [
+        6.109375,
+        5.59375,
+        5.375,
+        5.34375,
+        5.65625
+      ],
+      "drop_rate": 0.50625,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/cyl_long_candidate_seed0.json",
+          "sha256": "be210c514757b658c9b25748f9b51fa0f05176347147b388c1eab89eba083f69"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/cyl_long_candidate_seed100.json",
+          "sha256": "a22b8985473153cb44ca41e17e73150c90328f22b711b36962b5123ee662d599"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/cyl_long_candidate_seed200.json",
+          "sha256": "7db4f07e7aaa1126758ee42b78384a21df96ea3492970a42a1b7d3decc19fb08"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/cyl_long_candidate_seed300.json",
+          "sha256": "aaaeae90713db749b82c70ab2495803df02dc31c99a9991a0cf0a9884c349307"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/cyl_long_candidate_seed400.json",
+          "sha256": "663af671570e2bf1e4ec4bc410ccdea55c62eb287fb0350ce890b0c5cd5b7d7d"
+        }
+      ],
+      "checkpoint": "models/p1_cylinder_v2.pt",
+      "checkpoint_sha256": "ad1e9cc0fd0711f1100e386ce770754686fab4a628d7ee7a086731cbbbb45927",
+      "saved_iteration": 1499,
+      "actual_training_samples": 147456000
+    },
+    "cpuft": {
+      "mean": 6.66875,
+      "minimum_seed": 6.46875,
+      "base_seed_means": [
+        6.625,
+        6.46875,
+        6.53125,
+        6.984375,
+        6.734375
+      ],
+      "drop_rate": 0.25,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed0.json",
+          "sha256": "e7ce44f1d1b138d9e849b67e0078318db7620612c6d446ce196f302ff8082232"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed100.json",
+          "sha256": "6497f0eb656fe110fed4a9f490314aff48b36c238ce96d420bb91cac94dcbaa1"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed200.json",
+          "sha256": "e1284d44a80837f6e285376bf0efabc216f19804d58edda26615004e59d182f1"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed300.json",
+          "sha256": "8590b762fe85e474c99c599b2a64faafb2c8888e4b25150e9e32cb761add45f0"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed400.json",
+          "sha256": "de3d6627ccfd306f1e621d9233eb777eee13b35e33dd8995dc676efd155297c9"
+        }
+      ],
+      "checkpoint": "runs/research/p1c_cyl_v2_cpuft/model_2698.pt",
+      "checkpoint_sha256": "c2a50bcb7f195daf14cfd796cc5ea2611014aebaef8ceb726569790b0c90a9a4",
+      "saved_iteration": 2698,
+      "actual_training_samples": 154828800
+    }
+  },
+  "new_cpu_collection_samples": 7372800,
+  "paired_base_seed_mean_difference": 1.053125,
+  "exploratory_five_seed_block_95ci": [
+    0.73125,
+    1.390625
+  ],
+  "all_five_seed_means_improved": true,
+  "upgrade_eligible_by_mean_and_minimum": true,
+  "limits": "Continuation of the same pretrained policy, not independent training seeds. CPU physics, extra samples, lower learning rate, zero entropy and a smaller rollout batch change together; no isolated physics-gap causal claim."
+}

@@ -1,0 +1,448 @@
+{
+  "yaw2048_s2": {
+    "cell": "multi/yaw_absolute",
+    "checkpoint": "runs/research/p2g_yaw_2048_samebudget_s2/model_3000.pt",
+    "checkpoint_sha256": "2ce1da060a0a07828d68d9c99628e20f5b16a8f7e812a31ec0eb1809f6b1770b",
+    "config_sha256": "63302de4859a30dab9630ef88987e81da811f09f274fc19004eca56b74fb0124",
+    "ancestor_interactions": 147505152,
+    "new_il_samples": 0,
+    "sources": [
+      {
+        "base_seed": 0,
+        "result_file": "p2g_yaw_2048_samebudget_s2_seed0.json",
+        "sha256": "7420f534e2d2f0f63f0c22ed862725b2bc9fd48276c662b85e66dcb67354b994"
+      },
+      {
+        "base_seed": 100,
+        "result_file": "p2g_yaw_2048_samebudget_s2_seed100.json",
+        "sha256": "0bc0e8e86701281b30e5e7f41c3360a049b65a711c6e3aac634d1f732db3b4a6"
+      },
+      {
+        "base_seed": 200,
+        "result_file": "p2g_yaw_2048_samebudget_s2_seed200.json",
+        "sha256": "17efc96bcf4c458c158ce956e6269a871b2729f3fcffbec82337b3d4f7476e57"
+      },
+      {
+        "base_seed": 300,
+        "result_file": "p2g_yaw_2048_samebudget_s2_seed300.json",
+        "sha256": "3dba0b904ebf6b932688cf2a6ea0d8d4e5301af01e697e5b491025f8feddaee2"
+      },
+      {
+        "base_seed": 400,
+        "result_file": "p2g_yaw_2048_samebudget_s2_seed400.json",
+        "sha256": "8add914f601d038074275c5e7a48fa6a7258b2aded93bb682fe6be142343c0dd"
+      }
+    ],
+    "metrics": {
+      "cell": "multi/yaw_absolute",
+      "seeds": [
+        {
+          "base_seed": 0,
+          "objects": {
+            "ball": 23.859375,
+            "cube": 10.359375,
+            "cylinder": 12.515625
+          },
+          "worst": 10.359375
+        },
+        {
+          "base_seed": 100,
+          "objects": {
+            "ball": 24.21875,
+            "cube": 9.578125,
+            "cylinder": 12.328125
+          },
+          "worst": 9.578125
+        },
+        {
+          "base_seed": 200,
+          "objects": {
+            "ball": 22.046875,
+            "cube": 10.6875,
+            "cylinder": 12.796875
+          },
+          "worst": 10.6875
+        },
+        {
+          "base_seed": 300,
+          "objects": {
+            "ball": 21.46875,
+            "cube": 9.34375,
+            "cylinder": 13.453125
+          },
+          "worst": 9.34375
+        },
+        {
+          "base_seed": 400,
+          "objects": {
+            "ball": 22.9375,
+            "cube": 9.8125,
+            "cylinder": 11.15625
+          },
+          "worst": 9.8125
+        }
+      ],
+      "objects": {
+        "ball": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 22.90625,
+          "drop_rate": 0.234375,
+          "cluster_bootstrap_95ci": [
+            22.0375,
+            23.800078125
+          ]
+        },
+        "cube": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 9.95625,
+          "drop_rate": 0.3,
+          "cluster_bootstrap_95ci": [
+            8.946875,
+            10.878281249999999
+          ]
+        },
+        "cylinder": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 12.45,
+          "drop_rate": 0.446875,
+          "cluster_bootstrap_95ci": [
+            11.7,
+            13.19375
+          ]
+        }
+      },
+      "round_seed_clusters": 20,
+      "round_seeds": [
+        0,
+        1,
+        2,
+        3,
+        100,
+        101,
+        102,
+        103,
+        200,
+        201,
+        202,
+        203,
+        300,
+        301,
+        302,
+        303,
+        400,
+        401,
+        402,
+        403
+      ],
+      "worst_pooled_mean": 9.95625,
+      "worst_pooled_mean_cluster_95ci": [
+        8.946875,
+        10.878281249999999
+      ],
+      "all_base_seed_worst_above_internal_2_4": true,
+      "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+      "limits": [
+        "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+        "Comparing this interval selects models; it is not an independent superiority test.",
+        "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+      ],
+      "bootstrap_repeats": 10000,
+      "bootstrap_seed": 20261110,
+      "mean_base_worst": 9.95625,
+      "min_base_worst": 9.34375
+    }
+  },
+  "so3_2048_s2": {
+    "cell": "multi/so3_absolute",
+    "checkpoint": "runs/research/p2g_so3_v3recipe_s2/model_2999.pt",
+    "checkpoint_sha256": "a32bfb898c88d5e1e8b0b74cdb6b0bfce9b50567f83e4a71d9b5a11a65db31cd",
+    "config_sha256": "63302de4859a30dab9630ef88987e81da811f09f274fc19004eca56b74fb0124",
+    "ancestor_interactions": 147456000,
+    "new_il_samples": 0,
+    "sources": [
+      {
+        "base_seed": 0,
+        "result_file": "p2g_so3_v3recipe_s2_seed0.json",
+        "sha256": "c8d41e5ef67ab28a0a59d8c920f80c3a171ca8ef7d725a90370f0424441a341a"
+      },
+      {
+        "base_seed": 100,
+        "result_file": "p2g_so3_v3recipe_s2_seed100.json",
+        "sha256": "a68fda4c913a0e069b103edd5abe47137b8fe246529bd9039949e0d9a7a0a323"
+      },
+      {
+        "base_seed": 200,
+        "result_file": "p2g_so3_v3recipe_s2_seed200.json",
+        "sha256": "6e21852d47f404d029c1e7cdd8c20446b7265ded3ea7860588380cc3c0ea199b"
+      },
+      {
+        "base_seed": 300,
+        "result_file": "p2g_so3_v3recipe_s2_seed300.json",
+        "sha256": "05a4060257e1dc2a11a4b54b713932760fe2d0e9accbf3b43614cac00c390582"
+      },
+      {
+        "base_seed": 400,
+        "result_file": "p2g_so3_v3recipe_s2_seed400.json",
+        "sha256": "87dbde1d77c91722c883b9d6ecf266d064c681041004df6ffaf5c6e54c3488ea"
+      }
+    ],
+    "metrics": {
+      "cell": "multi/so3_absolute",
+      "seeds": [
+        {
+          "base_seed": 0,
+          "objects": {
+            "ball": 10.09375,
+            "cube": 4.765625,
+            "cylinder": 5.890625
+          },
+          "worst": 4.765625
+        },
+        {
+          "base_seed": 100,
+          "objects": {
+            "ball": 10.5625,
+            "cube": 4.75,
+            "cylinder": 5.6875
+          },
+          "worst": 4.75
+        },
+        {
+          "base_seed": 200,
+          "objects": {
+            "ball": 10.1875,
+            "cube": 4.890625,
+            "cylinder": 5.78125
+          },
+          "worst": 4.890625
+        },
+        {
+          "base_seed": 300,
+          "objects": {
+            "ball": 9.9375,
+            "cube": 4.9375,
+            "cylinder": 6.265625
+          },
+          "worst": 4.9375
+        },
+        {
+          "base_seed": 400,
+          "objects": {
+            "ball": 9.0,
+            "cube": 5.015625,
+            "cylinder": 6.390625
+          },
+          "worst": 5.015625
+        }
+      ],
+      "objects": {
+        "ball": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 9.95625,
+          "drop_rate": 0.1375,
+          "cluster_bootstrap_95ci": [
+            9.565625,
+            10.3125
+          ]
+        },
+        "cube": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 4.871875,
+          "drop_rate": 0.18125,
+          "cluster_bootstrap_95ci": [
+            4.656171875,
+            5.096875
+          ]
+        },
+        "cylinder": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 6.003125,
+          "drop_rate": 0.159375,
+          "cluster_bootstrap_95ci": [
+            5.684375,
+            6.30625
+          ]
+        }
+      },
+      "round_seed_clusters": 20,
+      "round_seeds": [
+        0,
+        1,
+        2,
+        3,
+        100,
+        101,
+        102,
+        103,
+        200,
+        201,
+        202,
+        203,
+        300,
+        301,
+        302,
+        303,
+        400,
+        401,
+        402,
+        403
+      ],
+      "worst_pooled_mean": 4.871875,
+      "worst_pooled_mean_cluster_95ci": [
+        4.656171875,
+        5.096875
+      ],
+      "all_base_seed_worst_above_internal_2_4": true,
+      "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+      "limits": [
+        "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+        "Comparing this interval selects models; it is not an independent superiority test.",
+        "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+      ],
+      "bootstrap_repeats": 10000,
+      "bootstrap_seed": 20261110,
+      "mean_base_worst": 4.871875,
+      "min_base_worst": 4.75
+    }
+  },
+  "raw262k_s1": {
+    "cell": "so3_absolute/ball",
+    "checkpoint": "runs/research/ilc_raw262k278_s1/round_007/best.pt",
+    "checkpoint_sha256": "a0fbc5e71ff0d6458cd750451ec8703a3f137c36d3e7397be06388743f557798",
+    "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+    "ancestor_interactions": 147718144,
+    "new_il_samples": 262144,
+    "sources": [
+      {
+        "base_seed": 0,
+        "result_file": "ilc_raw262k278_s1_seed0.json",
+        "sha256": "476a63dbe5eaa64c99d057e692af278a3d388d8eacae8773cff96a0ec4a7aec0"
+      },
+      {
+        "base_seed": 100,
+        "result_file": "ilc_raw262k278_s1_seed100.json",
+        "sha256": "b201a705f91059a73647c6c55e76182280145270cfefdbd15c04fe17f3d31a38"
+      },
+      {
+        "base_seed": 200,
+        "result_file": "ilc_raw262k278_s1_seed200.json",
+        "sha256": "b5921664562fee2d7ad0339c6d43282e0c9df0466d661b0f3b8fe9edd22d8a58"
+      },
+      {
+        "base_seed": 300,
+        "result_file": "ilc_raw262k278_s1_seed300.json",
+        "sha256": "eafedab4e262a1c48758caf6213b52d82f39c0566729c8676956eee6f8d60be9"
+      },
+      {
+        "base_seed": 400,
+        "result_file": "ilc_raw262k278_s1_seed400.json",
+        "sha256": "3fa2c72297d8a19bb0d59090a6e4ea47418663eed0139732a7d43555498923e4"
+      }
+    ],
+    "metrics": {
+      "seeds": [
+        {
+          "base_seed": 0,
+          "mean_goals": 14.515625,
+          "drop_rate": 0.078125
+        },
+        {
+          "base_seed": 100,
+          "mean_goals": 15.609375,
+          "drop_rate": 0.03125
+        },
+        {
+          "base_seed": 200,
+          "mean_goals": 14.09375,
+          "drop_rate": 0.0625
+        },
+        {
+          "base_seed": 300,
+          "mean_goals": 14.796875,
+          "drop_rate": 0.046875
+        },
+        {
+          "base_seed": 400,
+          "mean_goals": 14.046875,
+          "drop_rate": 0.125
+        }
+      ],
+      "mean_goals": 14.6125,
+      "min_seed_goals": 14.046875,
+      "drop_rate": 0.06875
+    }
+  },
+  "raw262k_s2": {
+    "cell": "so3_absolute/ball",
+    "checkpoint": "runs/research/ilc_raw262k278_s2/round_007/best.pt",
+    "checkpoint_sha256": "f99da72ad44f90c1f86e3ad0e0297e673f8b783c04410e9ae1dcf6661d7012ce",
+    "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+    "ancestor_interactions": 147718144,
+    "new_il_samples": 262144,
+    "sources": [
+      {
+        "base_seed": 0,
+        "result_file": "ilc_raw262k278_s2_seed0.json",
+        "sha256": "f9aa41454b818c3e59df4dcce5c025d5a92e68972168a52afd726770d4d9dce7"
+      },
+      {
+        "base_seed": 100,
+        "result_file": "ilc_raw262k278_s2_seed100.json",
+        "sha256": "5732fd494605f955e101aa3f25efec21e24320ed99389b7366dbbaafb1fe81ca"
+      },
+      {
+        "base_seed": 200,
+        "result_file": "ilc_raw262k278_s2_seed200.json",
+        "sha256": "f1680801d9af911bccdd1558fc92de348c4722d30f32a7adf5cd41310b6658aa"
+      },
+      {
+        "base_seed": 300,
+        "result_file": "ilc_raw262k278_s2_seed300.json",
+        "sha256": "619b01b048352822f871c7a0e86cdfd7b97444a54a0e90662edd2589a95397da"
+      },
+      {
+        "base_seed": 400,
+        "result_file": "ilc_raw262k278_s2_seed400.json",
+        "sha256": "f69f522bc37c68da986e65412c43d0f4670597159641210bf60f782142b9ec9c"
+      }
+    ],
+    "metrics": {
+      "seeds": [
+        {
+          "base_seed": 0,
+          "mean_goals": 14.46875,
+          "drop_rate": 0.09375
+        },
+        {
+          "base_seed": 100,
+          "mean_goals": 15.28125,
+          "drop_rate": 0.03125
+        },
+        {
+          "base_seed": 200,
+          "mean_goals": 14.078125,
+          "drop_rate": 0.078125
+        },
+        {
+          "base_seed": 300,
+          "mean_goals": 14.71875,
+          "drop_rate": 0.0625
+        },
+        {
+          "base_seed": 400,
+          "mean_goals": 14.765625,
+          "drop_rate": 0.0625
+        }
+      ],
+      "mean_goals": 14.6625,
+      "min_seed_goals": 14.078125,
+      "drop_rate": 0.065625
+    }
+  }
+}

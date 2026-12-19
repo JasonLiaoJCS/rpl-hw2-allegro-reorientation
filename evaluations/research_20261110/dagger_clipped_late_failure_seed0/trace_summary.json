@@ -1,0 +1,63 @@
+{
+  "first_failure": {
+    "round_index": 0,
+    "env_index": 5,
+    "terminal_step_zero_based": 349
+  },
+  "frame_count": 60,
+  "step_range_zero_based": [
+    290,
+    349
+  ],
+  "object_z_metres": {
+    "first": 0.145915687084198,
+    "last": 0.12826354801654816,
+    "min": 0.12826354801654816,
+    "max": 0.149077370762825
+  },
+  "specified_z_threshold_metres": 0.125,
+  "last_preterminal_height_margin_metres": 0.0032635480165481567,
+  "error_rad": {
+    "first": 0.7224518060684204,
+    "last": 1.6528236865997314,
+    "min": 0.4148541986942291,
+    "max": 2.9436585903167725
+  },
+  "raw_action_max_abs": 2.283043146133423,
+  "raw_action_fraction_abs_above_one": 0.203125,
+  "note": "Pre-step states only. No terminal state/contact forces; cannot infer impact or causal failure mechanism. Reference episodes share indices, not necessarily identical policy-dependent trajectories.",
+  "reference_episodes": [
+    {
+      "source": "evaluations/research_20261110/il_dagger_clipped_65536.json",
+      "episode": {
+        "round_index": 0,
+        "env_index": 5,
+        "goals_reached": 7,
+        "length": 350,
+        "dropped": true,
+        "first_goal_step": 36,
+        "mean_error_rad": 1.662674355506897,
+        "final_error_rad": 1.6528236865997314
+      }
+    },
+    {
+      "source": "evaluations/research_20261110/il_dagger_65536.json",
+      "episode": {
+        "round_index": 0,
+        "env_index": 5,
+        "goals_reached": 11,
+        "length": 400,
+        "dropped": false,
+        "first_goal_step": 27,
+        "mean_error_rad": 1.4268802814930677,
+        "final_error_rad": 1.371549129486084
+      }
+    }
+  ],
+  "sources_sha256": {
+    "evaluations/research_20261110/dagger_clipped_late_failure_seed0/result.json": "893c2f072e32ee69f3567f61d7f043b4e5956606b2447bbf62c0efe3cd9abcbf",
+    "evaluations/research_20261110/dagger_clipped_late_failure_seed0/trace.npz": "e279094cf8a6e0c2c25c8a3f88b103188e1868f9ce4c11a3f2e18f646dbf3a65",
+    "evaluations/research_20261110/il_dagger_clipped_65536.json": "e38f2929cec8ea95691e23164957a2326002fad528cd76421453665e23c25396",
+    "evaluations/research_20261110/il_dagger_65536.json": "d2ededb4087b6ef7ecc310be7cad1bb676bbcfb71d2c47692325079ed60ac3a4"
+  }
+}

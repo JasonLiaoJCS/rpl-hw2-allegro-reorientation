@@ -1,0 +1,80 @@
+{
+  "cell": "adapt/yaw_absolute/ball",
+  "evaluations": [
+    {
+      "base_seed": 0,
+      "source": "evaluations/research_20261110/p3_cpu_teacher_s2_seed0.json",
+      "sha256": "c04b4e6ffe3c55b59f715b30e92d0e0ffd99a552b73265c54e4f782399a19ccf",
+      "mean_goals": 8.6875,
+      "drop_rate": 0.515625
+    },
+    {
+      "base_seed": 100,
+      "source": "evaluations/research_20261110/p3_cpu_teacher_s2_seed100.json",
+      "sha256": "4c5e6544808471fddfc01c33f1bde78fcaad1096bb9bd3cd4af3c56b671c365b",
+      "mean_goals": 8.59375,
+      "drop_rate": 0.546875
+    },
+    {
+      "base_seed": 200,
+      "source": "evaluations/research_20261110/p3_cpu_teacher_s2_seed200.json",
+      "sha256": "69adb4e9bfdea200421f64845bfdd7ce0e20fd291e25b0be160810724bd6435a",
+      "mean_goals": 8.515625,
+      "drop_rate": 0.609375
+    },
+    {
+      "base_seed": 300,
+      "source": "evaluations/research_20261110/p3_cpu_teacher_s2_seed300.json",
+      "sha256": "f3db22109dd324c560ded0c37d3e7cdf90783a3f84db6c9227170a05fd2bc06a",
+      "mean_goals": 8.9375,
+      "drop_rate": 0.515625
+    },
+    {
+      "base_seed": 400,
+      "source": "evaluations/research_20261110/p3_cpu_teacher_s2_seed400.json",
+      "sha256": "8c3e9fa803eaebee631166e272a928abbf04e9343dd956a1d548de8cbda24ddb",
+      "mean_goals": 7.546875,
+      "drop_rate": 0.59375
+    }
+  ],
+  "raw_records": 320,
+  "unique_episodes": 320,
+  "exact_duplicate_records": 0,
+  "round_seed_clusters": 20,
+  "round_seeds": [
+    0,
+    1,
+    2,
+    3,
+    100,
+    101,
+    102,
+    103,
+    200,
+    201,
+    202,
+    203,
+    300,
+    301,
+    302,
+    303,
+    400,
+    401,
+    402,
+    403
+  ],
+  "mean_goals_unique": 8.45625,
+  "drop_rate_unique": 0.55625,
+  "round_seed_cluster_bootstrap_95ci": [
+    7.753125,
+    9.140625
+  ],
+  "method": "Deduplicate (base_seed+round_index, env_index), then resample whole 16-env round-seed clusters.",
+  "bootstrap_seed": 20261110,
+  "bootstrap_repeats": 10000,
+  "limits": [
+    "One trained checkpoint; no training-seed uncertainty.",
+    "Exploratory cluster bootstrap; no universal robustness or algorithm superiority guarantee.",
+    "Base seeds supplied explicitly; corroborate with original job arguments."
+  ]
+}

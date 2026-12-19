@@ -1,0 +1,60 @@
+{
+  "source": {
+    "path": "evaluations/research_20261110/s1_cube_C.json",
+    "sha256": "e04781bfc8dcc06652da3c7f12804b403c0281324c054d66f3bb15be6a6fb3c4"
+  },
+  "method": "independent episode percentile bootstrap, exploratory nominal 95% intervals",
+  "repeats": 10000,
+  "bootstrap_seed": 20261110,
+  "limits": [
+    "Assumes independent evaluation episodes; simulator/batch correlations are not modeled.",
+    "No training-seed uncertainty or multiple-checkpoint/multiple-comparison correction.",
+    "Same evaluator seed does not prove paired trajectories; no paired test is performed.",
+    "Verify sample budgets, environment backend, seed and config provenance separately.",
+    "A positive interval is exploratory evidence, not a guaranteed improvement or official score."
+  ],
+  "baseline_source": {
+    "path": "evaluations/research_20261110/s1_cube_B.json",
+    "sha256": "3b420ba1c7d66fcd67858e82ff93689b414da097ffef7501233200a06826a3e9"
+  },
+  "groups": {
+    "yaw_absolute/cube": {
+      "episodes": 64,
+      "mean_goals": 3.421875,
+      "mean_goals_95ci": [
+        2.671875,
+        4.21875
+      ],
+      "drop_rate": 0.703125,
+      "protocol": {
+        "max_steps": 400,
+        "success_tolerance_rad": 0.4
+      }
+    }
+  },
+  "baseline_groups": {
+    "yaw_absolute/cube": {
+      "episodes": 64,
+      "mean_goals": 3.1875,
+      "mean_goals_95ci": [
+        2.4375,
+        3.984375
+      ],
+      "drop_rate": 0.625,
+      "protocol": {
+        "max_steps": 400,
+        "success_tolerance_rad": 0.4
+      }
+    }
+  },
+  "differences": {
+    "yaw_absolute/cube": {
+      "candidate_minus_baseline": 0.234375,
+      "difference_95ci": [
+        -0.875,
+        1.328125
+      ],
+      "exploratory_direction": "uncertain"
+    }
+  }
+}

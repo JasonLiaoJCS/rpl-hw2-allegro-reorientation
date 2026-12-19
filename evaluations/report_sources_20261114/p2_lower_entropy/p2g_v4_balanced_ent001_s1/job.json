@@ -1,0 +1,57 @@
+{
+  "name": "p2g_v4_balanced_ent001_s1",
+  "args": [
+    "train-gpu",
+    "multi/yaw_absolute",
+    "--config",
+    "configs/research/p2_v4_object_balanced.yaml",
+    "algo.seed=1",
+    "algo.algorithm.entropy_coef=0.001",
+    "training.log_dir=runs/research/p2g_v4_balanced_ent001_s1"
+  ],
+  "run_args": [
+    "train-gpu",
+    "multi/yaw_absolute",
+    "--config",
+    "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_v4_balanced_ent001_s1/config_0_p2_v4_object_balanced.yaml",
+    "algo.seed=1",
+    "algo.algorithm.entropy_coef=0.001",
+    "training.log_dir=runs/research/p2g_v4_balanced_ent001_s1"
+  ],
+  "configs": [
+    {
+      "source": "configs/research/p2_v4_object_balanced.yaml",
+      "copy": "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_v4_balanced_ent001_s1/config_0_p2_v4_object_balanced.yaml",
+      "sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+    }
+  ],
+  "snapshot": "0996399c2bc161b3",
+  "git_head": "92b2ac480b908e365dbd1eec63c0d1ca43af5215",
+  "created": 1794528311.3133688,
+  "state": "failed",
+  "note": {
+    "gpu_admission": {
+      "guard_owned": true,
+      "time": 1794528308.9283748,
+      "profile": {
+        "num_envs": 2048,
+        "estimated_peak_mib": 10240,
+        "exclusive": false,
+        "large_network": true
+      },
+      "memory": {
+        "total_mib": 24564.0,
+        "used_mib": 4726.0,
+        "free_mib": 19838.0
+      },
+      "reason": "memory and warmup checks passed (estimate, not a reservation)"
+    }
+  },
+  "supervisor_pid": 956506,
+  "supervisor_started": "24089693",
+  "child_pid": 956507,
+  "child_started": "24089701",
+  "started": 1794528311.4166005,
+  "exit_code": 1,
+  "ended": 1794531181.887618
+}

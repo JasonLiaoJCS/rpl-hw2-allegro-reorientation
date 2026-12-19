@@ -1,0 +1,91 @@
+{
+  "first_failure": {
+    "round_index": 0,
+    "env_index": 15,
+    "terminal_step_zero_based": 5
+  },
+  "frame_count": 6,
+  "step_range_zero_based": [
+    0,
+    5
+  ],
+  "object_z_metres": {
+    "first": 0.1253443956375122,
+    "last": 0.12519259750843048,
+    "min": 0.12519259750843048,
+    "max": 0.12560182809829712
+  },
+  "specified_z_threshold_metres": 0.125,
+  "last_preterminal_height_margin_metres": 0.00019259750843048096,
+  "error_rad": {
+    "first": 2.420605421066284,
+    "last": 2.5023233890533447,
+    "min": 2.420605421066284,
+    "max": 2.5023233890533447
+  },
+  "raw_action_max_abs": 42.21143341064453,
+  "raw_action_fraction_abs_above_one": 0.9583333333333334,
+  "note": "Pre-step states only. No terminal state/contact forces; cannot infer impact or causal failure mechanism. Reference episodes share indices, not necessarily identical policy-dependent trajectories.",
+  "reference_episodes": [
+    {
+      "source": "evaluations/p1_ball_v1.json",
+      "episode": {
+        "round_index": 0,
+        "env_index": 15,
+        "goals_reached": 0,
+        "length": 14,
+        "dropped": true,
+        "first_goal_step": null,
+        "mean_error_rad": 2.3635768038885936,
+        "final_error_rad": 2.3791165351867676
+      }
+    },
+    {
+      "source": "evaluations/research_20261110/il_bc_65536.json",
+      "episode": {
+        "round_index": 0,
+        "env_index": 15,
+        "goals_reached": 0,
+        "length": 4,
+        "dropped": true,
+        "first_goal_step": null,
+        "mean_error_rad": 1.8310141563415527,
+        "final_error_rad": 2.4625988006591797
+      }
+    },
+    {
+      "source": "evaluations/research_20261110/il_bc_clipped_65536.json",
+      "episode": {
+        "round_index": 0,
+        "env_index": 15,
+        "goals_reached": 0,
+        "length": 5,
+        "dropped": true,
+        "first_goal_step": null,
+        "mean_error_rad": 1.9546785354614258,
+        "final_error_rad": 2.4697673320770264
+      }
+    },
+    {
+      "source": "evaluations/research_20261110/il_dagger_65536.json",
+      "episode": {
+        "round_index": 0,
+        "env_index": 15,
+        "goals_reached": 0,
+        "length": 6,
+        "dropped": true,
+        "first_goal_step": null,
+        "mean_error_rad": 2.043999354044596,
+        "final_error_rad": 2.5023233890533447
+      }
+    }
+  ],
+  "sources_sha256": {
+    "evaluations/research_20261110/dagger_failure_seed0/result.json": "e8c0f95d10445aab946f5c08ebfeb12c9d60efa7ed8fed517f9e0cd562924311",
+    "evaluations/research_20261110/dagger_failure_seed0/trace.npz": "3ab341bbce8e919959c42fff0cb26cce19c0cb7cf969414f01c306494c4ffe37",
+    "evaluations/p1_ball_v1.json": "102cbb63436f1aa4e2fd805fd5f3fa421ea563f92577084bb6c136524f0cf8ec",
+    "evaluations/research_20261110/il_bc_65536.json": "762548533b186422d0dd3b4c4e4a447d510fe2e8277610d50304af3e3310268a",
+    "evaluations/research_20261110/il_bc_clipped_65536.json": "cdbb4d1afcb5681e6dd39380b4e88459037b0a2f01fa60ccadde25cebabe7ce4",
+    "evaluations/research_20261110/il_dagger_65536.json": "d2ededb4087b6ef7ecc310be7cad1bb676bbcfb71d2c47692325079ed60ac3a4"
+  }
+}

@@ -1,0 +1,1370 @@
+{
+  "generated_utc": "2026-11-10T14:06:21.455526+00:00",
+  "expert_sha256": "11e20910213f53245afa41623bae22d07164c92fc882f9f92e3b23859ff0b533",
+  "policies": {
+    "expert_ball_v2": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 14.578125,
+        "drop_rate": 0.065625,
+        "minimum_base_seed_mean": 14.40625,
+        "base_seed_means": {
+          "0": 14.515625,
+          "100": 14.65625,
+          "200": 14.40625,
+          "300": 14.890625,
+          "400": 14.421875
+        },
+        "round_cluster_95ci": [
+          14.084375,
+          14.996875
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed0.json",
+          "sha256": "8279dd80ee5d5ae958d00ce74405047ea8a5e4ca921a19bdaad6c4ea7c285184"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed100.json",
+          "sha256": "402e75e499e14e6784b8a3da809ad736a3452d01bd8060e455299c08a6f22af4"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed200.json",
+          "sha256": "4ad21bc85a5855fc085a08315354947b91d759922a991a413d5a9f2e7eefc505"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed300.json",
+          "sha256": "9483f65f31fa2e540c78b3fb1f57a26b4c294a143d2672964bc448d39179bcd4"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed400.json",
+          "sha256": "867bb70ee32aa190988f54dfb354b6abb8e25542892e8a744ce168953fff7a72"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "models/p1_ball_v2.pt",
+      "training_state": "finished",
+      "stage_interactions": 147456000,
+      "teacher_pretraining_interactions": 0,
+      "total_ancestry_interactions": 147456000,
+      "producer": "p1g_ball_all_long",
+      "producer_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_ball_all_long"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/research/t1_all.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long/config_0_t1_all.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "b2448ea189ec6c97",
+      "producer_wall_seconds": 6006.2965841293335,
+      "checkpoint_sha256": "11e20910213f53245afa41623bae22d07164c92fc882f9f92e3b23859ff0b533"
+    },
+    "ppo_first_checkpoint": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.01875,
+        "drop_rate": 0.984375,
+        "minimum_base_seed_mean": 0.0,
+        "base_seed_means": {
+          "0": 0.03125,
+          "100": 0.03125,
+          "200": 0.015625,
+          "300": 0.015625,
+          "400": 0.0
+        },
+        "round_cluster_95ci": [
+          0.00625,
+          0.03125
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_ppo_first_seed0.json",
+          "sha256": "582440b6810bbd70f306bbadb6c4da71c3df59ae7b4768254b0e5b386f875e67"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_ppo_first_seed100.json",
+          "sha256": "535f39c19669864e8cede1ed71e006e3994a94b48b4c062bdb2c60a5bb03044a"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_ppo_first_seed200.json",
+          "sha256": "ba2c7f887c0c69104acc1faac9ca7fe0af94eec97bb45eb008cafa9493f4f33a"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_ppo_first_seed300.json",
+          "sha256": "e76c067977218507a5edc877f0ef7bbe13ccbba121645b1404bc1a0a994b198a"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_ppo_first_seed400.json",
+          "sha256": "d080fd2d1ca4748058c94a34504f54bc9747eac368eb8034b72314f08301a14f"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/p1g_ball_all_long/model_0.pt",
+      "training_state": "finished",
+      "stage_interactions": 98304,
+      "teacher_pretraining_interactions": 0,
+      "total_ancestry_interactions": 98304,
+      "producer": "p1g_ball_all_long",
+      "producer_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_ball_all_long"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/research/t1_all.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long/config_0_t1_all.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "b2448ea189ec6c97",
+      "producer_wall_seconds": 6006.2965841293335,
+      "checkpoint_sha256": "cf79fd7c7363e99b6911aabb2c700b5dff89f881b242f147c631b1c4054e754e"
+    },
+    "ppo_s1_65536": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.01875,
+        "drop_rate": 0.98125,
+        "minimum_base_seed_mean": 0.0,
+        "base_seed_means": {
+          "0": 0.0625,
+          "100": 0.0,
+          "200": 0.015625,
+          "300": 0.015625,
+          "400": 0.0
+        },
+        "round_cluster_95ci": [
+          0.00625,
+          0.03125
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_65536_seed0.json",
+          "sha256": "2057442e35ba746185f7f0b8a7ceda4fd63f9946d4109ee821a70ca5860847be"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_65536_seed100.json",
+          "sha256": "8657bc3ffc921a40e699e114006e9fc583ccdd1487699e457901d56587559ed5"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_65536_seed200.json",
+          "sha256": "b1c13a4d866b88a5ba1adfe66f0a57c0c7c0d844f12adce7f4c527d74bab93de"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_65536_seed300.json",
+          "sha256": "00e615697d79b594a0bc42a3a013b3fe0527e164d57162a30077d2ff96656cff"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_65536_seed400.json",
+          "sha256": "94ec359dcc612b2e00115934edb1385323948ed5243e9e9da45fb49e98f37c6d"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_ppo_s1_262k/model_0.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 0,
+      "total_ancestry_interactions": 65536,
+      "producer": "ilv2_ppo_s1_262k",
+      "producer_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=1",
+        "algo.num_envs=2048",
+        "algo.num_steps_per_env=32",
+        "algo.max_iterations=4",
+        "algo.save_interval=1",
+        "algo.resume=false",
+        "training.device=cuda",
+        "training.log_dir=runs/research/ilv2_ppo_s1_262k"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_ppo_s1_262k/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 47.50379824638367,
+      "checkpoint_sha256": "b89b230362a04344bc79e31f8a18b46c20b80a9187515ae1bc5d13a6bd949492"
+    },
+    "ppo_s1_262144": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.015625,
+        "drop_rate": 0.78125,
+        "minimum_base_seed_mean": 0.0,
+        "base_seed_means": {
+          "0": 0.03125,
+          "100": 0.0,
+          "200": 0.015625,
+          "300": 0.03125,
+          "400": 0.0
+        },
+        "round_cluster_95ci": [
+          0.00625,
+          0.028125
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_262144_seed0.json",
+          "sha256": "7ff70b3a3030f51fda13ba2bb4c7b03be532f85ee1402f15f1346a675f02f80b"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_262144_seed100.json",
+          "sha256": "86a0f3aa1132f7db25ecd40019ceca2fef1ac4f4304131f10f818c8db8c308cc"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_262144_seed200.json",
+          "sha256": "f307758f317fd9e3ab727622e7a81d44ae5b254628d1d8a85cee82342ad5157a"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_262144_seed300.json",
+          "sha256": "3d1f451f33b90828983476659d6c17b9194aa8587c6b45a828153aa8b916db72"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_ppo_s1_262144_seed400.json",
+          "sha256": "5fbd9a12671928fe2fb9901a6190f3c500857c42bf4182dd9822fe9d4e7d96ee"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_ppo_s1_262k/model_3.pt",
+      "training_state": "finished",
+      "stage_interactions": 262144,
+      "teacher_pretraining_interactions": 0,
+      "total_ancestry_interactions": 262144,
+      "producer": "ilv2_ppo_s1_262k",
+      "producer_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=1",
+        "algo.num_envs=2048",
+        "algo.num_steps_per_env=32",
+        "algo.max_iterations=4",
+        "algo.save_interval=1",
+        "algo.resume=false",
+        "training.device=cuda",
+        "training.log_dir=runs/research/ilv2_ppo_s1_262k"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_ppo_s1_262k/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 47.50379824638367,
+      "checkpoint_sha256": "ee2d009277c5045e771f124831c0414aff6f22d1a6418e44919c1b799b800388"
+    },
+    "ppo_s2_65536": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.009375,
+        "drop_rate": 1.0,
+        "minimum_base_seed_mean": 0.0,
+        "base_seed_means": {
+          "0": 0.015625,
+          "100": 0.015625,
+          "200": 0.0,
+          "300": 0.015625,
+          "400": 0.0
+        },
+        "round_cluster_95ci": [
+          0.0,
+          0.01875
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_65536_seed0.json",
+          "sha256": "189f7dee9d1bf478fe23397fde4f89f5cc3f69e24deff3daeff1ca2800ac76ea"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_65536_seed100.json",
+          "sha256": "f2e4503e523855ad5bb9f5c8d75252a9126badff75a65c0c523cea321e9bd611"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_65536_seed200.json",
+          "sha256": "9ec5895fb47bd3dabc72304bd6a7b82d8c97316b32d59984b1672820fb6f4466"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_65536_seed300.json",
+          "sha256": "fb87fb41d11eec261cdc8aac2e963c1d83eda78218be162b6966ab99205901e5"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_65536_seed400.json",
+          "sha256": "239f898d3a12ebb1bf3c8df3291b9f922354d09ccf1f8b280179c7ad9c66bb5e"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_ppo_s2_262k/model_0.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 0,
+      "total_ancestry_interactions": 65536,
+      "producer": "ilv2_ppo_s2_262k",
+      "producer_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=2",
+        "algo.num_envs=2048",
+        "algo.num_steps_per_env=32",
+        "algo.max_iterations=4",
+        "algo.save_interval=1",
+        "algo.resume=false",
+        "training.device=cuda",
+        "training.log_dir=runs/research/ilv2_ppo_s2_262k"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_ppo_s2_262k/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 33.09917902946472,
+      "checkpoint_sha256": "5873a3678bad7427ce36a1f26a4f4264834527003d4ad294b5543121a768af04"
+    },
+    "ppo_s2_262144": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.028125,
+        "drop_rate": 0.765625,
+        "minimum_base_seed_mean": 0.0,
+        "base_seed_means": {
+          "0": 0.046875,
+          "100": 0.03125,
+          "200": 0.03125,
+          "300": 0.03125,
+          "400": 0.0
+        },
+        "round_cluster_95ci": [
+          0.0125,
+          0.04375
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_262144_seed0.json",
+          "sha256": "1c82c68c3d30886c432f8650ae10706b2e25ce7cbbe1cbf262778bd3a49a5fa7"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_262144_seed100.json",
+          "sha256": "3b531b11db961270e7a80f2796a450c3d90828b583733be7d1ba0123279e346a"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_262144_seed200.json",
+          "sha256": "b8f906178abb62c1ebda3f2a7d85629d2899f9e0b866218776314c652822b33f"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_262144_seed300.json",
+          "sha256": "5c74673830d7f5baf2630e45c3fd420a5bee87e04866f11e47b024b4049e8fe3"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_ppo_s2_262144_seed400.json",
+          "sha256": "466e1999940b553a1a55431f75c5d1f78cc7ed3a392b7093cb1c861dee9c99b1"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_ppo_s2_262k/model_3.pt",
+      "training_state": "finished",
+      "stage_interactions": 262144,
+      "teacher_pretraining_interactions": 0,
+      "total_ancestry_interactions": 262144,
+      "producer": "ilv2_ppo_s2_262k",
+      "producer_args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/selected/p1_ball_v2.yaml",
+        "env.sim_dt=0.0025",
+        "algo.seed=2",
+        "algo.num_envs=2048",
+        "algo.num_steps_per_env=32",
+        "algo.max_iterations=4",
+        "algo.save_interval=1",
+        "algo.resume=false",
+        "training.device=cuda",
+        "training.log_dir=runs/research/ilv2_ppo_s2_262k"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_ppo_s2_262k/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 33.09917902946472,
+      "checkpoint_sha256": "a581b3c44ce7ca22ceafffa249c6319e1e59374906d33a839d3719fbc62c339f"
+    },
+    "ilv2_s1_bc": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 12.790625,
+        "drop_rate": 0.215625,
+        "minimum_base_seed_mean": 12.125,
+        "base_seed_means": {
+          "0": 12.921875,
+          "100": 13.125,
+          "200": 12.9375,
+          "300": 12.84375,
+          "400": 12.125
+        },
+        "round_cluster_95ci": [
+          12.275,
+          13.315625
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s1_bc_seed0.json",
+          "sha256": "202469f322779e020bc03cd84e41313671e47767364aaf514c5dee2442dba21a"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s1_bc_seed100.json",
+          "sha256": "55ca94e8460f3f10bc001573aac0043394cac1c702b1ff721f3417050f68f79c"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s1_bc_seed200.json",
+          "sha256": "b63ee5749bd0389bf83a9ebb9fafc2d6243cbb6f3a627252398a864ab09dd562"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s1_bc_seed300.json",
+          "sha256": "73b4a5b9bfb6f223e25e8ebd380f81c408cb1af02d737b90281b9aad4240673b"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s1_bc_seed400.json",
+          "sha256": "95340082d51f7bd577a06067693341f6b43af506ff4795be8656c06c04f3e978"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s1_bc/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s1_bc",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "fit",
+        "--dataset",
+        "outputs/research_ilv2_65536_s1/data.pt",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--mode",
+        "bc",
+        "--epochs",
+        "100",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "1",
+        "--output",
+        "runs/research/ilv2_s1_bc"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_bc/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 52.95793581008911,
+      "checkpoint_sha256": "d3d78f3c0682c3effa5fe08908c74df553c7cb62ee62e3518490ae2b0967ef27"
+    },
+    "ilv2_s1_bcclip": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 11.396875,
+        "drop_rate": 0.196875,
+        "minimum_base_seed_mean": 10.328125,
+        "base_seed_means": {
+          "0": 12.21875,
+          "100": 11.703125,
+          "200": 11.671875,
+          "300": 11.0625,
+          "400": 10.328125
+        },
+        "round_cluster_95ci": [
+          10.809375,
+          11.978125
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s1_bcclip_seed0.json",
+          "sha256": "7907ee89584fed14d0bb0eec45f09a9b05d6369efab6b780582e26a9ee6b9ba2"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s1_bcclip_seed100.json",
+          "sha256": "1e11ddc359c362e97813798feb73c84faf140437fe7a3061889e6d1b32bbe661"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s1_bcclip_seed200.json",
+          "sha256": "b9a7274bb85ac5314ae981a555f02d32c8169db72fdcea7eafee591e4422863d"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s1_bcclip_seed300.json",
+          "sha256": "b943fae174a42447d804fa89638adee601d99144aa5073afa3440d1e46523731"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s1_bcclip_seed400.json",
+          "sha256": "0bb65fb9324577ff9506c21946c59b3c9ec66d77071e05847eaf78fc6ac96b23"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s1_bcclip/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s1_bcclip",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "fit",
+        "--dataset",
+        "outputs/research_ilv2_65536_s1/data.pt",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--mode",
+        "bc",
+        "--epochs",
+        "100",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "1",
+        "--action-target",
+        "clipped",
+        "--output",
+        "runs/research/ilv2_s1_bcclip"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_bcclip/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 53.211427211761475,
+      "checkpoint_sha256": "a979b34ea24013fa0437a7a7673cf73efc96d89db7652fc6e6f3aa532aa1c399"
+    },
+    "ilv2_s1_dag": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 13.871875,
+        "drop_rate": 0.109375,
+        "minimum_base_seed_mean": 13.203125,
+        "base_seed_means": {
+          "0": 13.9375,
+          "100": 14.09375,
+          "200": 14.546875,
+          "300": 13.578125,
+          "400": 13.203125
+        },
+        "round_cluster_95ci": [
+          13.371875,
+          14.328125
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s1_dag_seed0.json",
+          "sha256": "96c7fd5ac7476eacd18d298dbf3c0f4c82bd03610625eca69868c33e5b58e662"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s1_dag_seed100.json",
+          "sha256": "dd69a489eba27f339c5ae0b72fe1d53d4d40d539c337e35c599a414e3fec8a25"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s1_dag_seed200.json",
+          "sha256": "d01967aabc9ac296a4a9afdc2f01943463d133b90c21ef43f33d5c3a7ed23099"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s1_dag_seed300.json",
+          "sha256": "8e430ecf309e6caa536ed5fead9c4bb6f10d2fcbb98d9dcf87bd2df02e37adbe"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s1_dag_seed400.json",
+          "sha256": "308dfbd34cac35a8347f061ce1624de97eba68c732c01c4b84be09da5bf46f01"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s1_dag/round_007/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s1_dag",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "dagger",
+        "--cell",
+        "so3_absolute/ball",
+        "--teacher",
+        "models/p1_ball_v2.pt",
+        "--teacher-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--rounds",
+        "8",
+        "--steps",
+        "256",
+        "--num-envs",
+        "32",
+        "--epochs",
+        "30",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "1",
+        "--output",
+        "runs/research/ilv2_s1_dag"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_dag/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        },
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_dag/config_1_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 116.50202965736389,
+      "checkpoint_sha256": "668e0f06407dc66fff63bf9980f2ef475767ed60659418e56ac14017b8387dab"
+    },
+    "ilv2_s1_dagclip": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 12.30625,
+        "drop_rate": 0.146875,
+        "minimum_base_seed_mean": 11.84375,
+        "base_seed_means": {
+          "0": 11.84375,
+          "100": 11.90625,
+          "200": 12.515625,
+          "300": 12.96875,
+          "400": 12.296875
+        },
+        "round_cluster_95ci": [
+          11.85625,
+          12.734375
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_seed0.json",
+          "sha256": "46047340eb47f630760d5e31365e3ceb3be74d14373482572d07aac376376853"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_seed100.json",
+          "sha256": "81bcc4a6189f297a5b10ac1ad4f4a69c6cd1602f36ebd0c788a3e8b45fd04172"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_seed200.json",
+          "sha256": "77d28f487f6da98044853f3da8c8630a068fc73db59c8aba4c1e99d0eaa30b3e"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_seed300.json",
+          "sha256": "1b9bb7394057d50ad2f25599cceaf6f422c1ff51ca7eb015e26d047c444407de"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_seed400.json",
+          "sha256": "546c48f8b7534561071dbeb0d215cbf5c848c6be586ea4293763a5b6ed87b346"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s1_dagclip/round_007/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s1_dagclip",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "dagger",
+        "--cell",
+        "so3_absolute/ball",
+        "--teacher",
+        "models/p1_ball_v2.pt",
+        "--teacher-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--rounds",
+        "8",
+        "--steps",
+        "256",
+        "--num-envs",
+        "32",
+        "--epochs",
+        "30",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "1",
+        "--action-target",
+        "clipped",
+        "--output",
+        "runs/research/ilv2_s1_dagclip"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_dagclip/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        },
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_dagclip/config_1_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 107.10158181190491,
+      "checkpoint_sha256": "8168f1d8e095c764096fe06c5afb7cb6940f7197b59112395d03139c85858e45"
+    },
+    "ilv2_s2_bc": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 12.921875,
+        "drop_rate": 0.2,
+        "minimum_base_seed_mean": 12.171875,
+        "base_seed_means": {
+          "0": 12.5,
+          "100": 13.734375,
+          "200": 13.046875,
+          "300": 13.15625,
+          "400": 12.171875
+        },
+        "round_cluster_95ci": [
+          12.378046875,
+          13.465625
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s2_bc_seed0.json",
+          "sha256": "e3fdf6586eb23f009829bff7bd91a65f50522c27dff4db3f5c8f0064bc0f022b"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s2_bc_seed100.json",
+          "sha256": "e33626859d5410ba6a7af737f27634e9aa1d0822750ae0061148fae090b4a1f3"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s2_bc_seed200.json",
+          "sha256": "d5d9afa706628b52fd7a415f013681baa9bf035acadfd1775910f0df16105f0a"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s2_bc_seed300.json",
+          "sha256": "13287ed408bfa1f646ee2aa49665536cd2e46d43a012723347cce96c0466f75a"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s2_bc_seed400.json",
+          "sha256": "5c34f6db8673454ce7b4e19401153803a765faeaddd7449834e063c5c4dd89b7"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s2_bc/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s2_bc",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "fit",
+        "--dataset",
+        "outputs/research_ilv2_65536_s2/data.pt",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--mode",
+        "bc",
+        "--epochs",
+        "100",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "2",
+        "--output",
+        "runs/research/ilv2_s2_bc"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s2_bc/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 49.8833122253418,
+      "checkpoint_sha256": "9990c9f0e9d6426053d22032075b73b413eedf128f5ab1ca745353c8a3379150"
+    },
+    "ilv2_s2_bcclip": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 11.803125,
+        "drop_rate": 0.165625,
+        "minimum_base_seed_mean": 11.171875,
+        "base_seed_means": {
+          "0": 12.171875,
+          "100": 12.25,
+          "200": 12.140625,
+          "300": 11.28125,
+          "400": 11.171875
+        },
+        "round_cluster_95ci": [
+          11.40625,
+          12.196875
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s2_bcclip_seed0.json",
+          "sha256": "147ca37041d28bbb02a7d7fbc9048213fa50ff5245a16fa976be6fd218042b14"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s2_bcclip_seed100.json",
+          "sha256": "fcda5a12f2bf72ca2787bdefe9c8fe7910162c4d4d1607ccd01bbf665e1b83eb"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s2_bcclip_seed200.json",
+          "sha256": "2f0254828f0bdd5525281c3324339de04db74e238e5a716982bc57952177fa58"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s2_bcclip_seed300.json",
+          "sha256": "d3408f513aaa40c9c8d22ec4d968f4862c846cbf49dbf6d0797992588b26e04e"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s2_bcclip_seed400.json",
+          "sha256": "203501c664921561f71e9c60b03fc2f58ce227b8ac062fe5c421d1ad0706e57b"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s2_bcclip/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s2_bcclip",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "fit",
+        "--dataset",
+        "outputs/research_ilv2_65536_s2/data.pt",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--mode",
+        "bc",
+        "--epochs",
+        "100",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "2",
+        "--action-target",
+        "clipped",
+        "--output",
+        "runs/research/ilv2_s2_bcclip"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s2_bcclip/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 55.05977272987366,
+      "checkpoint_sha256": "98ca0b34d8b666458b3348495b9757a93967735c7e8972d0775479f4fbe17aa7"
+    },
+    "ilv2_s2_dag": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 13.83125,
+        "drop_rate": 0.11875,
+        "minimum_base_seed_mean": 13.203125,
+        "base_seed_means": {
+          "0": 13.203125,
+          "100": 13.390625,
+          "200": 14.375,
+          "300": 14.359375,
+          "400": 13.828125
+        },
+        "round_cluster_95ci": [
+          13.246875,
+          14.3
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s2_dag_seed0.json",
+          "sha256": "be93f2fface688ed095b91072bee4356268fd5429a905ba118285d43af34c120"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s2_dag_seed100.json",
+          "sha256": "e64b5cf75a70bcfcd0d1091cfe5df29428b653e515b66398e504f65d18cf3cf2"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s2_dag_seed200.json",
+          "sha256": "b81cd9edb2ae7169a94061b03024fd79d41bdc1ff21a981c430ced277ff891aa"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s2_dag_seed300.json",
+          "sha256": "229da5a2c104958d01906dc860423c60d432fa867c68892ee51a6c001038f24c"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s2_dag_seed400.json",
+          "sha256": "99db025583e484f2e7f23dd7a11b50738f783be9d58912ca2036d16dc421f47e"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s2_dag/round_007/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s2_dag",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "dagger",
+        "--cell",
+        "so3_absolute/ball",
+        "--teacher",
+        "models/p1_ball_v2.pt",
+        "--teacher-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--rounds",
+        "8",
+        "--steps",
+        "256",
+        "--num-envs",
+        "32",
+        "--epochs",
+        "30",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "2",
+        "--output",
+        "runs/research/ilv2_s2_dag"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s2_dag/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        },
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s2_dag/config_1_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 118.49695444107056,
+      "checkpoint_sha256": "aafecc6e1a792a707826793e5355433f1f215c3603c1c5471c8ee23471fed01c"
+    },
+    "ilv2_s2_dagclip": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 12.4125,
+        "drop_rate": 0.1625,
+        "minimum_base_seed_mean": 12.15625,
+        "base_seed_means": {
+          "0": 12.53125,
+          "100": 12.15625,
+          "200": 12.296875,
+          "300": 12.65625,
+          "400": 12.421875
+        },
+        "round_cluster_95ci": [
+          11.853125,
+          12.959375
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s2_dagclip_seed0.json",
+          "sha256": "042afa3af982eadf52caa6c2e852536a4ad85d86a3f70b64f66acc2d8fd4bbb4"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s2_dagclip_seed100.json",
+          "sha256": "4bb82c7b65797efbc66c1cdcedfa7566747aff4c5086e1fbf39b7464301bfac8"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s2_dagclip_seed200.json",
+          "sha256": "1444758d5470782232da68046786c81d69247c4c26b1df3a68dc1725567be3e6"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s2_dagclip_seed300.json",
+          "sha256": "d956cd8c9da8a61c8a1ba18d2b7610bcc156c45ae8edfe0c884c2e309df90008"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s2_dagclip_seed400.json",
+          "sha256": "e5797be2d2d0f4af1e4fbebe09a08b5f7c7a61cc73b87428ab9047575a6c264f"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s2_dagclip/round_007/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 65536,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147521536,
+      "producer": "ilv2_s2_dagclip",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "dagger",
+        "--cell",
+        "so3_absolute/ball",
+        "--teacher",
+        "models/p1_ball_v2.pt",
+        "--teacher-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--rounds",
+        "8",
+        "--steps",
+        "256",
+        "--num-envs",
+        "32",
+        "--epochs",
+        "30",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "2",
+        "--action-target",
+        "clipped",
+        "--output",
+        "runs/research/ilv2_s2_dagclip"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s2_dagclip/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        },
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s2_dagclip/config_1_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 115.67974424362183,
+      "checkpoint_sha256": "f7ec1af72892bd009631293ef6e21003e635e8dd09541ed504bf643a2afee363"
+    },
+    "ilv2_s1_dagclip_262k": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 13.853125,
+        "drop_rate": 0.075,
+        "minimum_base_seed_mean": 13.375,
+        "base_seed_means": {
+          "0": 13.609375,
+          "100": 14.609375,
+          "200": 14.15625,
+          "300": 13.515625,
+          "400": 13.375
+        },
+        "round_cluster_95ci": [
+          13.406171875,
+          14.278125
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_262k_seed0.json",
+          "sha256": "c1ec4bfa328845f0b5521a59e1deafc396dc689577f7c7f74d00c02b67041726"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_262k_seed100.json",
+          "sha256": "a2d887a264a23293558b4d64720b0d5b05cf2163ebf29c5691f750374d43d5d0"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_262k_seed200.json",
+          "sha256": "d5be0374f631f9c5974147df7464bacb118f113d2643e9924f6a6ff4c983654f"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_262k_seed300.json",
+          "sha256": "be866294d9982e52a5334c4fd816a479f7bfb509d4cb6a9496cfdd1e4c292f20"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/ilv2_s1_dagclip_262k_seed400.json",
+          "sha256": "977861c8daf1b3f5679f6d8b7a3b62e43d2d0c2dc16efc779afafd60dc9a8044"
+        }
+      ],
+      "errors": [],
+      "checkpoint": "runs/research/ilv2_s1_dagclip_262k/round_007/best.pt",
+      "training_state": "finished",
+      "stage_interactions": 262144,
+      "teacher_pretraining_interactions": 147456000,
+      "total_ancestry_interactions": 147718144,
+      "producer": "ilv2_s1_dagclip_262k",
+      "producer_args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "dagger",
+        "--cell",
+        "so3_absolute/ball",
+        "--teacher",
+        "models/p1_ball_v2.pt",
+        "--teacher-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--rounds",
+        "8",
+        "--steps",
+        "1024",
+        "--num-envs",
+        "32",
+        "--epochs",
+        "30",
+        "--batch-size",
+        "1024",
+        "--device",
+        "cuda",
+        "--seed",
+        "1",
+        "--action-target",
+        "clipped",
+        "--output",
+        "runs/research/ilv2_s1_dagclip_262k"
+      ],
+      "producer_config_copies": [
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_dagclip_262k/config_0_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        },
+        {
+          "source": "configs/selected/p1_ball_v2.yaml",
+          "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/ilv2_s1_dagclip_262k/config_1_p1_ball_v2.yaml",
+          "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+        }
+      ],
+      "producer_snapshot": "1607a09e5e79b626",
+      "producer_wall_seconds": 293.7192361354828,
+      "checkpoint_sha256": "56f9075c93ff5fa850a84a3567f2cb317ef90347328a8e6f8e609c11fba40ca2"
+    }
+  },
+  "BC_shared_collection_jobs": {
+    "1": {
+      "name": "ilv2_s1_data",
+      "args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "collect",
+        "--cell",
+        "so3_absolute/ball",
+        "--teacher",
+        "models/p1_ball_v2.pt",
+        "--teacher-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--steps",
+        "2048",
+        "--num-envs",
+        "32",
+        "--device",
+        "cuda",
+        "--seed",
+        "1",
+        "--output",
+        "outputs/research_ilv2_65536_s1/data.pt"
+      ],
+      "snapshot": "1607a09e5e79b626",
+      "state": "finished",
+      "wall_seconds": 26.77229928970337
+    },
+    "2": {
+      "name": "ilv2_s2_data",
+      "args": [
+        "module",
+        "hw2_dexhand.student.distill",
+        "collect",
+        "--cell",
+        "so3_absolute/ball",
+        "--teacher",
+        "models/p1_ball_v2.pt",
+        "--teacher-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--student-config",
+        "configs/selected/p1_ball_v2.yaml",
+        "--steps",
+        "2048",
+        "--num-envs",
+        "32",
+        "--device",
+        "cuda",
+        "--seed",
+        "2",
+        "--output",
+        "outputs/research_ilv2_65536_s2/data.pt"
+      ],
+      "snapshot": "1607a09e5e79b626",
+      "state": "finished",
+      "wall_seconds": 24.749020099639893
+    }
+  },
+  "completion_state": "complete",
+  "limits": "Development seed grid, not untouched final testing. Two student training seeds share one expert. Stage interactions exclude the expert only for IL; total ancestry includes it. Shared BC data/expert must not be double-counted as machine-wide collection. PPO model0 uses 98304 interactions, not an exact 65536/262144 match. No isolated benefit is attributed to the v2 expert vs older v1 results (network, observations and expert training budget also changed)."
+}

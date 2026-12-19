@@ -1,0 +1,3409 @@
+{
+  "generated_utc": "2026-11-10T11:15:16.226196+00:00",
+  "candidates": {
+    "rma_v2": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 17.5875,
+        "drop_rate": 0.371875,
+        "minimum_base_seed_mean": 14.75,
+        "base_seed_means": {
+          "0": 17.4375,
+          "100": 18.953125,
+          "200": 19.09375,
+          "300": 17.703125,
+          "400": 14.75
+        },
+        "round_cluster_95ci": [
+          16.421875,
+          18.75
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 24.578125,
+        "light": 25.390625,
+        "heavy": 13.71875,
+        "slippery": 15.53125,
+        "sticky": 25.828125,
+        "off_center": 20.5625,
+        "weak_motor": 17.9375,
+        "strong_motor": 23.34375
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.890625,
+          "proxy_normalized_point": 0.42857142857142855,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 3.953125,
+          "proxy_normalized_point": 0.8016528925619835,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 5.796875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 3.703125,
+          "proxy_normalized_point": 0.9083969465648855,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 14.0,
+          "proxy_normalized_point": 0.8887262079062958,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 20.203125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 10.984375,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 12.921875,
+          "proxy_normalized_point": 0.804945054945055,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 9.6875,
+          "proxy_normalized_point": 0.9573033707865168,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.515625,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.234375,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 12.703125,
+          "proxy_normalized_point": 0.6302211302211302,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 14.6875,
+          "proxy_normalized_point": 0.9263456090651558,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 28.578125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 5.9375,
+          "proxy_normalized_point": 0.3407079646017699,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 20.0625,
+          "proxy_normalized_point": 0.8868445262189513,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.4287109375,
+      "stress_min": 0.890625,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.403125,
+        "drop_rate": 0.446875,
+        "minimum_base_seed_mean": 14.578125,
+        "base_seed_means": {
+          "1000": 15.03125,
+          "1100": 14.578125,
+          "1200": 19.25,
+          "1300": 16.6875,
+          "1400": 16.46875
+        },
+        "round_cluster_95ci": [
+          15.5125,
+          17.36875
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed0.json",
+          "sha256": "3f3d3283552f863c9f053f04542ddd00670f866999316ce13e3bb6b8450aa021"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed100.json",
+          "sha256": "7addaa21d3fabb9c6639103918b224ac79198668d244e395bdd185c1d3017a93"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed200.json",
+          "sha256": "dd61b98b0fdd600511e4e638c35ce88a20d17bd56f04e8ce563f6cc592978c9c"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed300.json",
+          "sha256": "61bb62bfcc04cddaf6acd9bc52e81d87aff350a2ce4cb70f001c52c5f2eb8169"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed400.json",
+          "sha256": "4adc8c2612dbc6856853903d5c94b81ad2e059ba8fd18e6d0f44765d8128bd33"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/rma_v2.json",
+          "sha256": "0e943791b747f0e238a0b9fc6ffa6050502d7ad6882065400ec74074cff462c9"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/rma_v2.json",
+          "sha256": "f6507f65c5df90396fb9a3163f3b3e129835eefc7db067eca2fc4258afb1d439"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/rma_v2.json",
+          "sha256": "63371b16052b2d55ee84c1ea5b6e211b71dd51222eb1be40fac100439c25b89f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/rma_v2.json",
+          "sha256": "d3b46e2cb0afa64e06776f7069d7a13102600475349eb0275508285e869247bb"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/rma_v2.json",
+          "sha256": "5185986231aafcaa685ca83075f167672e6b5e71c09b5032685501aa7bc312eb"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/rma_v2.json",
+          "sha256": "b33fec7760937480bd073f27a869a9f86a750f2b510ebe4931ee13cc14cbdd1c"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/rma_v2.json",
+          "sha256": "482700e678a1c0bad1891d90717855f48ad3ab9a0f0686c0c78df5aa516c467b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/rma_v2.json",
+          "sha256": "b1466ef10ae365ccc5f5f0178e239502aee1dcc3b1dde312143e54799483f80d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/rma_v2.json",
+          "sha256": "106a7101c2b38922e5790b6697b6f830eb7edd0fff8d26c0bf705ae22e289b7e"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/rma_v2.json",
+          "sha256": "223ccc1661dffa125cc836b990de04ccb39670069c8e50a000c2af2af157c384"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/rma_v2.json",
+          "sha256": "2526fe1ec4faf5dd60e39237fed2bd31c268ec94f577610f18b7b132c7f6379a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/rma_v2.json",
+          "sha256": "957333ee13396d6a4b6fcd490a3fe48e5959bebcba756789a507144e979afb4f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/rma_v2.json",
+          "sha256": "61a75f9b2fde5bb46fcdfc04c9c18d5f7753b099d91e05fb86c9282743779975"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/rma_v2.json",
+          "sha256": "7159c77ec79348080b927bfc0c1533fe467795807fc1a473fb06083ce5b20648"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/rma_v2.json",
+          "sha256": "3e2d83b2f5bed8ccbdfdda3ce2e1ef54937dc50b6f0a747360c2e7517bd3deb5"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/rma_v2.json",
+          "sha256": "1c9c9fae1ebf6b26bd9ddc12ae79e6da22a6921a84d5fcc18bb313575b6dd336"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1000.json",
+          "sha256": "dfd464ac805e042690a05d0e0f74cfb715825473ff21ef7a40a70957569cc862"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1100.json",
+          "sha256": "2728601daa8d566972c91b84fcdfec9e1f7ed88df22e8016bf341e05867feb56"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1200.json",
+          "sha256": "5b7df44e14bd38d4436503413dd18a638d37156b66c98d7cd1bef644567e6266"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1300.json",
+          "sha256": "d7551cf8cbd1a0adc5f4e25ba25421b3e12f3c761840df094d60f1ccd7e999d3"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1400.json",
+          "sha256": "3af24ef8ef90f5632539e2979bd63c1f5ab32cbdc36d980cab9aa6f20c1cf8ed"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": true,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": true,
+        "complete_supplementary_validation": true,
+        "validation_mean": true,
+        "validation_minimum": true
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "complete",
+        "mean_difference": 0.0,
+        "base_seed_differences": {
+          "1000": 0.0,
+          "1100": 0.0,
+          "1200": 0.0,
+          "1300": 0.0,
+          "1400": 0.0
+        },
+        "exploratory_seed_block_95ci": [
+          0.0,
+          0.0
+        ],
+        "method": "Paired whole-base-seed means (five blocks), not paired trajectories or independent episodes",
+        "used_for_candidate_eligibility": true
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.8573187463747494,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": true,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": true,
+        "complete_supplementary_validation": true,
+        "validation_mean": true,
+        "validation_minimum": true
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u73fe\u5f79",
+      "method_pair_gate_required": false
+    },
+    "rma_v2_big": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.621875,
+        "drop_rate": 0.43125,
+        "minimum_base_seed_mean": 15.328125,
+        "base_seed_means": {
+          "0": 15.328125,
+          "100": 17.125,
+          "200": 17.328125,
+          "300": 17.6875,
+          "400": 15.640625
+        },
+        "round_cluster_95ci": [
+          15.56875,
+          17.578125
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 24.265625,
+        "light": 26.453125,
+        "heavy": 14.859375,
+        "slippery": 17.546875,
+        "sticky": 25.671875,
+        "off_center": 19.328125,
+        "weak_motor": 17.875,
+        "strong_motor": 25.484375
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.65625,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 3.859375,
+          "proxy_normalized_point": 0.7520661157024794,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 5.921875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 3.65625,
+          "proxy_normalized_point": 0.8854961832061069,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 14.1875,
+          "proxy_normalized_point": 0.9062957540263543,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 18.921875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 10.421875,
+          "proxy_normalized_point": 0.9606879606879607,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 14.6875,
+          "proxy_normalized_point": 0.9601648351648352,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 10.703125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.546875,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.546875,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 14.09375,
+          "proxy_normalized_point": 0.7395577395577395,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 12.890625,
+          "proxy_normalized_point": 0.7634560906515581,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 27.84375,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 6.703125,
+          "proxy_normalized_point": 0.4491150442477876,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 22.765625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.650390625,
+      "stress_min": 0.65625,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed0.json",
+          "sha256": "b60fdba9c6c5a4fe9cd2842d2cdb6b29edd0599ee9ed8b48a3afa90759ac2305"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed100.json",
+          "sha256": "e2e09e4abc511e873ea30bdd200f6b3edc5954a718c7fe5ad5ed788f730d6708"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed200.json",
+          "sha256": "e5407a69c2e15d4f92df37b756bb572371d331c7aab8a766637c924974fc1b61"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed300.json",
+          "sha256": "6feca1da9203d1f814938ab7f96250f8023f1516e1d0cbbdcee37964b679cdf8"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed400.json",
+          "sha256": "cc47a621ad14ddf8ff9d5e7995f775c09e864d40c2a4c9ce43d6fdea9260c6bd"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/rma_v2_big.json",
+          "sha256": "527f4cf1a56ea7d7413a76678b26f1a95e82acc29a5a1e1592bab9f4d2b4564a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/rma_v2_big.json",
+          "sha256": "6a1c29c9e6a461e22fcff94b4c807ae1cb0156b2c28678138cd25af96d3e2e10"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/rma_v2_big.json",
+          "sha256": "10c880223e125c3491e9aa46a8f239251393226bf5ed6235378085bd39fdfbfd"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/rma_v2_big.json",
+          "sha256": "eb035103cd9d4ba0a85fdba0724ba8e899b4a4de3f11179c6bac228359a12987"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/rma_v2_big.json",
+          "sha256": "70efe0c3b78f9b124d981ee6bd94cc0bbd1b8d258fb79eecf0de01c9c5658e9f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/rma_v2_big.json",
+          "sha256": "6b6e338ab092793192e963ad6ee0655dff9ac6f675d0074640febb9ea9d4a64c"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/rma_v2_big.json",
+          "sha256": "db518a4b3d70aecbebd838f46779773be9fa3479fba4c57f454fb120977a5edc"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/rma_v2_big.json",
+          "sha256": "0d2cb0ce351e93b923056a2ce498fa8cab6b928ddf067f0ab586ec1885a4471f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/rma_v2_big.json",
+          "sha256": "d6013524f4f429efc4ab99da0485a6b3bb57b78e2f6247bd46cb54e9b7c41667"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/rma_v2_big.json",
+          "sha256": "e65bd97cf9ec5199ed584eca0a2d8976db0dd567d9f8396557901af3c1d90740"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/rma_v2_big.json",
+          "sha256": "3c7656fb9ca79fd672e7ea3cd170bfbfc2351c26e985b11764160378f0541f9c"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/rma_v2_big.json",
+          "sha256": "5a87fbd278f46f274bf591376dc71f7d015264b2e411ae27d29fe7ef350d774d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/rma_v2_big.json",
+          "sha256": "4dfddc594eb009646c1b0a9dea3bddb82afd426e42c0367d3ccb68890212712b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/rma_v2_big.json",
+          "sha256": "6b0d1d69c10520ba78fa584230858aac22ac8b10396f711ae989ba451480ccd3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/rma_v2_big.json",
+          "sha256": "5e26407f278ab06996ea832e7cc9ea99356f6972e8cdd385cb34275d042ccb8c"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/rma_v2_big.json",
+          "sha256": "243d2b1df5d5d916bcbbeff144c35b5c5caad3f7f3ac71404a4fa378083efc0e"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": true,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": true,
+        "complete_supplementary_validation": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "PARTIAL"
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.8782184402496018,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": true,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": true,
+        "complete_supplementary_validation": false
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u5c1a\u672a\u5347\u7d1a",
+      "method_pair_gate_required": false
+    },
+    "rma_gpu_s2": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.384375,
+        "drop_rate": 0.4125,
+        "minimum_base_seed_mean": 15.265625,
+        "base_seed_means": {
+          "0": 16.546875,
+          "100": 16.3125,
+          "200": 18.109375,
+          "300": 15.265625,
+          "400": 15.6875
+        },
+        "round_cluster_95ci": [
+          15.4375,
+          17.315625
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 21.375,
+        "light": 22.78125,
+        "heavy": 15.109375,
+        "slippery": 16.6875,
+        "sticky": 24.34375,
+        "off_center": 19.890625,
+        "weak_motor": 15.46875,
+        "strong_motor": 23.03125
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.921875,
+          "proxy_normalized_point": 0.5714285714285714,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 4.171875,
+          "proxy_normalized_point": 0.9173553719008265,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 6.15625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 3.515625,
+          "proxy_normalized_point": 0.816793893129771,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 16.21875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 18.671875,
+          "proxy_normalized_point": 0.9915865384615384,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 9.03125,
+          "proxy_normalized_point": 0.742014742014742,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 13.8125,
+          "proxy_normalized_point": 0.8832417582417582,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 9.5,
+          "proxy_normalized_point": 0.9303370786516854,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.84375,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.78125,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 15.9375,
+          "proxy_normalized_point": 0.8845208845208845,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 11.609375,
+          "proxy_normalized_point": 0.6473087818696884,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 27.8125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 8.375,
+          "proxy_normalized_point": 0.6858407079646017,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 19.65625,
+          "proxy_normalized_point": 0.8629254829806807,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.5634765625,
+      "stress_min": 0.921875,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed0.json",
+          "sha256": "4b4b538f0972dc429d03471e155aa93ecf8568cb9388437186ab6aa4a49accbe"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed100.json",
+          "sha256": "749819420ca5016b2ce85f9621696042bc5e681c4782b0ecd6c79415effbac30"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed200.json",
+          "sha256": "ae2a9c75d446188811f84fb90f0f641c8ce38610933b02eacd481bdffbfb0a9d"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed300.json",
+          "sha256": "25b81f1c30428f71d80fa7f2ca3565a583d9c0da93cac744c198a7fa327c73c3"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed400.json",
+          "sha256": "97916d37ffd1c2d9d7b465ba1e5a37b4dacda1573780223eafbcfbc435c49a0f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/rma_gpu_s2.json",
+          "sha256": "4446be8561748cf3aafd6660920e72669434c9adc2cf5579d67865e47b790efb"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/rma_gpu_s2.json",
+          "sha256": "6c210df9734a4d25a38ca91612322b94f708b434808fd21c8320c686c1e1c62e"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/rma_gpu_s2.json",
+          "sha256": "2703e714d74b4943ee6fed90c2e4978ac9da3f34a1c70356d8f58aea5c37f524"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/rma_gpu_s2.json",
+          "sha256": "36c55d343683f29b3d6c44756659b4638666d530fc016e4023efaf28b6d8acbe"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/rma_gpu_s2.json",
+          "sha256": "42c35323eb4e416fd3ce5484f709ecb9b402ea3be6960a304f5c755e4f8ac73f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/rma_gpu_s2.json",
+          "sha256": "bb89567688f049e4557a796e00ec1d76643fb1fb64bd86a2f51f0b90fc00a2ac"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/rma_gpu_s2.json",
+          "sha256": "fbe9a28012d9bc1ea3448fd97c2a99dff5aedab4c6379e323be15969d4febf72"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/rma_gpu_s2.json",
+          "sha256": "9b135a4e9715c462e388264be4f6c41ad3cc108d101a4c290f5039ace6fa044b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/rma_gpu_s2.json",
+          "sha256": "7db8b7ff3fd4d5fccf9fce8b693ad77406d4e8c597aee09d61a17c1332452322"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/rma_gpu_s2.json",
+          "sha256": "0c052a05a1a539874e66edb2c1f817d6d4e1f60b721054d05c4c9f199a178bd0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/rma_gpu_s2.json",
+          "sha256": "367915ce06d761c7940746beac0ef00093d148cd1b598fd63035a072336f8e3d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/rma_gpu_s2.json",
+          "sha256": "7b5b55df0004ee1ee06bacf0c762cd5f39c4224ac6e4f47f2e11b309c1b667db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/rma_gpu_s2.json",
+          "sha256": "1feeb32c1a3b8bb1660b8d50144f3b42f6d694c083a6d5b5c2d3d4448d18d280"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/rma_gpu_s2.json",
+          "sha256": "a41dd38036b3e557b996275e1b520de88b31d0936e0a60e28ac4543687e23837"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/rma_gpu_s2.json",
+          "sha256": "407dc972917887f62b4177f608292d0b1ef0a607976938499ec577e477f65b6f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/rma_gpu_s2.json",
+          "sha256": "b0cb404141b7fe6ee73567ba1f098d7e36a96e4fcedfb6899b5b135db1e6d647"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "PARTIAL"
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.8739942492104752,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": false
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u5c1a\u672a\u5347\u7d1a",
+      "method_pair_gate_required": false
+    },
+    "dagger_full": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 17.796875,
+        "drop_rate": 0.4,
+        "minimum_base_seed_mean": 15.5625,
+        "base_seed_means": {
+          "0": 17.21875,
+          "100": 17.75,
+          "200": 20.765625,
+          "300": 15.5625,
+          "400": 17.6875
+        },
+        "round_cluster_95ci": [
+          16.46875,
+          19.134375
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 22.84375,
+        "light": 26.046875,
+        "heavy": 15.640625,
+        "slippery": 18.15625,
+        "sticky": 25.296875,
+        "off_center": 21.640625,
+        "weak_motor": 16.359375,
+        "strong_motor": 22.34375
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.96875,
+          "proxy_normalized_point": 0.7857142857142857,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 3.203125,
+          "proxy_normalized_point": 0.4049586776859504,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 5.25,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 2.734375,
+          "proxy_normalized_point": 0.4351145038167939,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 16.875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 19.78125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 10.90625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 15.453125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 10.46875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.28125,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.46875,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 12.3125,
+          "proxy_normalized_point": 0.5995085995085995,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 12.046875,
+          "proxy_normalized_point": 0.6869688385269122,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 27.125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 8.28125,
+          "proxy_normalized_point": 0.672566371681416,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 22.15625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.64453125,
+      "stress_min": 0.96875,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 15.68125,
+        "drop_rate": 0.45,
+        "minimum_base_seed_mean": 14.671875,
+        "base_seed_means": {
+          "1000": 15.484375,
+          "1100": 14.671875,
+          "1200": 15.46875,
+          "1300": 15.84375,
+          "1400": 16.9375
+        },
+        "round_cluster_95ci": [
+          14.89375,
+          16.540625
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed0.json",
+          "sha256": "1b4b7a1d9397a1fdcc529b8bc1ab4b39057ae5151447d1d3ec91d0867f4abd2b"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed100.json",
+          "sha256": "de32a867d52669860b8ad2e53a906582408a4e5a700d2245cd515d3537c313ca"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed200.json",
+          "sha256": "609cf9d204634a81c321eb19e4f3f452035af0757f81937f8028bd6985e14519"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed300.json",
+          "sha256": "35fc9c15e3e10c416bcabc8d10a1c6515cc020881bfcf315bff15bb72856d95c"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed400.json",
+          "sha256": "58987e67deda7633c6cd776d7ac649d36b7df1a37eae7e80000c525f7044e9c1"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/dagger_full.json",
+          "sha256": "fe2543a89f59f669114d9ae1e9e015d7c0f4aa6c695c28c38659624c7bfce1ea"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/dagger_full.json",
+          "sha256": "5408c0c5e0544a0afb806b540365c19a0d2b2d805a1844402ddbf18b2119ce2a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/dagger_full.json",
+          "sha256": "209f856ed43d4a34f60984b46a544f2abe59220ecb8313e1e3e2f362b916243a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/dagger_full.json",
+          "sha256": "dc24bd2cefd0b5e2a178626edb744eedaff9e4dabe4ed544a0d82ca204911be4"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/dagger_full.json",
+          "sha256": "dd269b4d5e5e63dbe15634bdb00ae207e77f954f01e5d3cb91d17384a1d4913c"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/dagger_full.json",
+          "sha256": "0053dc7ad80ed5172cb9c3a47f82d4cc13c971e6d289c3c3c22cbda976fb4096"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/dagger_full.json",
+          "sha256": "f4f1d45d70265f70e5353427c1685fdc4c1b639a22b97c88316d98e2432408f7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/dagger_full.json",
+          "sha256": "d5089624ddf229509d57d2c25d4f7bd8e88e393c54ca72681f9e18e6c9646742"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/dagger_full.json",
+          "sha256": "0945a30c880834d00324a16fb4ee105e252780791f2ce69d611f6d7858c5e7c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/dagger_full.json",
+          "sha256": "ed3a555a0626e575139d0fe4dec211eab7e809d9c8118b0233ff60ddd3489af0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/dagger_full.json",
+          "sha256": "fef1d6849ad4360407c56e9fb2fd29e916f032e359e1fbcbc716c3b776a1bfcc"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/dagger_full.json",
+          "sha256": "1c78c53a432bafbbffa2a31f477c04a0c632d00ba6fdef7be500a94f4f18c24e"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/dagger_full.json",
+          "sha256": "3817fb2a40247ff36cc2a9654b53baae17bf1f1f9712ebd43239c84c3dde6803"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/dagger_full.json",
+          "sha256": "60635ac73bf4b3450e5acdc08fdb01b08742c3dd99e7e66e737d49a8e30b8cec"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/dagger_full.json",
+          "sha256": "308733ba0586d1e4119d5e9899cfddcb4839968d3b98296fdb7ce49af62592b9"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/dagger_full.json",
+          "sha256": "0eea24911edab724df13ad9c4d094500dd066d7427f8018110d1b7bb32723899"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1000.json",
+          "sha256": "8ffd7668a5aeb513e9d4a83e37ee479f533568bd827e485a87efe80861be4089"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1100.json",
+          "sha256": "605d5b8f7794cf6f857e8798d80980d0b73981614357e49f2affc6181a197ec7"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1200.json",
+          "sha256": "725f0d250efe01c08fedef33ebbdde0a0cfa5d04c61225a1eaf25cef1e27d90a"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1300.json",
+          "sha256": "204cede732b48b1962a7d3bde8aea2c0319dfc9027e4dbf430f79b180a54f13f"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1400.json",
+          "sha256": "f9625291f87202d19b2a1e9f2f647841361f4c0a7a465dde24ee03fbec2ffba3"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": true
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "complete",
+        "mean_difference": -0.721875,
+        "base_seed_differences": {
+          "1000": 0.453125,
+          "1100": 0.09375,
+          "1200": -3.78125,
+          "1300": -0.84375,
+          "1400": 0.46875
+        },
+        "exploratory_seed_block_95ci": [
+          -2.34375,
+          0.3875
+        ],
+        "method": "Paired whole-base-seed means (five blocks), not paired trajectories or independent episodes",
+        "used_for_candidate_eligibility": true
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.8307013070168978,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": true
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u5c1a\u672a\u5347\u7d1a",
+      "method_pair_gate_required": false
+    },
+    "dagger_delay15": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.853125,
+        "drop_rate": 0.41875,
+        "minimum_base_seed_mean": 15.984375,
+        "base_seed_means": {
+          "0": 15.984375,
+          "100": 17.125,
+          "200": 18.515625,
+          "300": 16.234375,
+          "400": 16.40625
+        },
+        "round_cluster_95ci": [
+          15.325,
+          18.246953124999997
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 23.15625,
+        "light": 25.453125,
+        "heavy": 15.75,
+        "slippery": 15.171875,
+        "sticky": 25.0625,
+        "off_center": 20.640625,
+        "weak_motor": 17.015625,
+        "strong_motor": 23.828125
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.6875,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 4.46875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 5.203125,
+          "proxy_normalized_point": 0.9858156028368794,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 3.375,
+          "proxy_normalized_point": 0.7480916030534351,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 14.046875,
+          "proxy_normalized_point": 0.8931185944363104,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 18.671875,
+          "proxy_normalized_point": 0.9915865384615384,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 11.65625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 13.6875,
+          "proxy_normalized_point": 0.8722527472527473,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 10.515625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.5,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.75,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 14.390625,
+          "proxy_normalized_point": 0.7628992628992629,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 14.0,
+          "proxy_normalized_point": 0.8640226628895185,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 28.40625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 8.03125,
+          "proxy_normalized_point": 0.6371681415929203,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 23.984375,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.8984375,
+      "stress_min": 0.6875,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed0.json",
+          "sha256": "3dd9c3fb398d202c0f9e18f4739cefc5ab18eb0237406b5770970960bc8ff1ca"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed100.json",
+          "sha256": "b7be679baf8a3e3d36dfe30cfb365a42a2b52838aeebdab6de4139b9363a78ac"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed200.json",
+          "sha256": "31e1d13664114cb774b13247f808cfd2e928e5e9b3a025279ddfead18ddb25a9"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed300.json",
+          "sha256": "ed914fccc3123cb32652f40e5730fea5fd1b5aaa47be0f70ecb0c7a677c75dea"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed400.json",
+          "sha256": "8359eb108a737f9c03c786f6e8986707183aaf968c57a3e0a05ca519550d9ab0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/dagger_delay15.json",
+          "sha256": "29684092248027cb9d7969a08fcbb2a3677ccb0bfa68c7ce0a43875e79cd7721"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/dagger_delay15.json",
+          "sha256": "a9fe63dadf9c7a992091d26d5ed36b337c76c4f1475b229194dc7595ad127960"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/dagger_delay15.json",
+          "sha256": "49406b29ff7479863a90a189a7f292e3ad1a8528a203d1ad5129630bd5fdb322"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/dagger_delay15.json",
+          "sha256": "cabdc70a86febd6291a71152368edfc879a742dabf80d9583aecdb0ded1c6b1b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/dagger_delay15.json",
+          "sha256": "d4c3d80a3adeb0eef5b29d144dea74fea67c632fef1e33307eadba887e9b1e54"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/dagger_delay15.json",
+          "sha256": "6dd41391dd53f0761cd60d09e56413216904b9643b2fdc28ce0edc48cc7867fb"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/dagger_delay15.json",
+          "sha256": "aa4b06c6f3e176be1950d9f07b2068120661eb2bc10c64a635b95c3ab7d21412"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/dagger_delay15.json",
+          "sha256": "f09ffd820caa6f30f9965d10069f1175060d02a93bef0019dab53d51ab264188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/dagger_delay15.json",
+          "sha256": "68a7d3611290dc1e21e0a494ef867bed53ce1aa0a63e62642c368d6285e3de11"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/dagger_delay15.json",
+          "sha256": "e562c288e648b224fd3009ae70a15f87e9307466d23e52825e9593e9709bbae5"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/dagger_delay15.json",
+          "sha256": "31fac430fd37d53a8e9931f5f2cc62adce78210543cf19c38aa3f46bd5e46796"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/dagger_delay15.json",
+          "sha256": "35fa8525caa2d488711427008baf6409d81b336f0d54766c69fcb6c49fb49aa1"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/dagger_delay15.json",
+          "sha256": "b00c091b92f038f9089f1de0a49f8dbd87abb35580d7f4dca039c4ba8c7f4cfe"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/dagger_delay15.json",
+          "sha256": "6e1bdb98484a55e9ca2745a43411f4c3a82e900df59d34f14d271c3471941686"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/dagger_delay15.json",
+          "sha256": "0a12d3dfdb753e7376736e40be03c052c0476f3893bb368921197be9cc5a24ab"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/dagger_delay15.json",
+          "sha256": "16ba8d9b736ed9f1f77aa87b7b1d2ba3344332b0607ed3840d095a746bd00139"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": true,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": true,
+        "complete_supplementary_validation": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "PARTIAL"
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.904227319494047,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": true,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": true,
+        "complete_supplementary_validation": false
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u5c1a\u672a\u5347\u7d1a",
+      "method_pair_gate_required": false
+    },
+    "dagger_s2t": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.88125,
+        "drop_rate": 0.365625,
+        "minimum_base_seed_mean": 15.8125,
+        "base_seed_means": {
+          "0": 15.8125,
+          "100": 18.015625,
+          "200": 17.015625,
+          "300": 17.171875,
+          "400": 16.390625
+        },
+        "round_cluster_95ci": [
+          16.015546875,
+          17.765625
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 21.71875,
+        "light": 22.234375,
+        "heavy": 13.9375,
+        "slippery": 15.078125,
+        "sticky": 20.703125,
+        "off_center": 18.296875,
+        "weak_motor": 16.90625,
+        "strong_motor": 21.953125
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.890625,
+          "proxy_normalized_point": 0.42857142857142855,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 3.578125,
+          "proxy_normalized_point": 0.6033057851239669,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 5.875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 3.21875,
+          "proxy_normalized_point": 0.6717557251908397,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 13.390625,
+          "proxy_normalized_point": 0.8316251830161054,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 17.546875,
+          "proxy_normalized_point": 0.9050480769230769,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 8.796875,
+          "proxy_normalized_point": 0.7051597051597052,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 14.09375,
+          "proxy_normalized_point": 0.907967032967033,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 9.96875,
+          "proxy_normalized_point": 0.9977528089887641,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.609375,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.859375,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 14.953125,
+          "proxy_normalized_point": 0.8071253071253072,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 11.625,
+          "proxy_normalized_point": 0.6487252124645893,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 26.796875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 8.9375,
+          "proxy_normalized_point": 0.7654867256637168,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 19.4375,
+          "proxy_normalized_point": 0.8500459981600736,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.1611328125,
+      "stress_min": 0.890625,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed0.json",
+          "sha256": "df97a8baf85c73899c56fe3440f66a3a28c76739b1191a8261850de3e6ddf310"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed100.json",
+          "sha256": "f4daf989c3877dd40eeee6df0fb1e427542561e5ab0e603814b27b42cfb8f887"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed200.json",
+          "sha256": "d790c3bcb45def12a019d85c0d31cb583a8b656f363b42c5587198d9a7cda3bc"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed300.json",
+          "sha256": "ea3b59f1c6f5259172482618423033990de60165ea3542227bddd212502b9453"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed400.json",
+          "sha256": "1fa94425ccf74d1b61d399080025772fe9cec40aba168b344356a0b9ae1da0dd"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/dagger_s2t.json",
+          "sha256": "9f1e59628917f6a9f1eb1046a4003d30e7b616b86a691c3e92cd8594c3af09a4"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/dagger_s2t.json",
+          "sha256": "c10f02221a9aca119ca1ed937a2838cc260b4b2794d990ed63497255da668987"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/dagger_s2t.json",
+          "sha256": "90a4ae51c4ff5e2fc82face7916a6e0c93e8e3e1cabee75a19375bf0eb484a8a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/dagger_s2t.json",
+          "sha256": "ee416ae1b915076a83c294ed26091381b21fe7aea106f72c9e9d40dd466de4ba"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/dagger_s2t.json",
+          "sha256": "6314243124d01c5da1482461fb79286b37ff62adddedeec6ae49c57951ce5893"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/dagger_s2t.json",
+          "sha256": "0052f748617f0d97f0ad854779934f2ef12358a7e54b94743009b88d9880923d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/dagger_s2t.json",
+          "sha256": "0df8ee2a18d05d65013effb50199007f4d98be3d67e969a4308cf2e344e12559"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/dagger_s2t.json",
+          "sha256": "1e9ab6cf06b7eddca0a5ac9d7b001e76e10d906a994452546245f2d95738d7f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/dagger_s2t.json",
+          "sha256": "5e1812afe7dde23a8e273c03d08454671a1ecce825ef096f8901aeb82e9026ae"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/dagger_s2t.json",
+          "sha256": "cf63a91f24741480795684e530f608d46fed23b5a35602fabdf49f39421eb0ea"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/dagger_s2t.json",
+          "sha256": "20044c6c5f995f9d0b06e3937a89fb81e24d0d0a6f69068c07d1bc85cdaeef27"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/dagger_s2t.json",
+          "sha256": "0516d13e5a99b7b18e81c4c7c1347acf0ba71b5606693922d1a7ebdf10657923"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/dagger_s2t.json",
+          "sha256": "21556a18d44251940c04b6db9b3c6df78484ae7ec2055bb21dcc3ff5a52e7fc8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/dagger_s2t.json",
+          "sha256": "34341d2f89a8d471d3468e691bd8a0642594a39ff6cfc07b8112672a8337c619"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/dagger_s2t.json",
+          "sha256": "1bdb2c658e3bdfc5b9147a62dd2814a8f1aa0fa620345f6d84a87d80e35b9251"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/dagger_s2t.json",
+          "sha256": "db37aaee8e35a7b52b0bf82b63092042ae374efadc34d0530d11808336046ba0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": false,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "PARTIAL"
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.8226151969833213,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": false,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": false
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u6dd8\u6c70\uff1a\u63dbteacher\u5f8c\u5e73\u5747\u53capublic\u9000\u6b65",
+      "method_pair_gate_required": false
+    },
+    "dagger_full_seed2": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 18.196875,
+        "drop_rate": 0.38125,
+        "minimum_base_seed_mean": 17.25,
+        "base_seed_means": {
+          "0": 17.625,
+          "100": 17.25,
+          "200": 21.171875,
+          "300": 17.515625,
+          "400": 17.421875
+        },
+        "round_cluster_95ci": [
+          17.075,
+          19.334375
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 21.421875,
+        "light": 24.421875,
+        "heavy": 15.265625,
+        "slippery": 15.640625,
+        "sticky": 24.234375,
+        "off_center": 19.90625,
+        "weak_motor": 18.84375,
+        "strong_motor": 23.125
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.890625,
+          "proxy_normalized_point": 0.42857142857142855,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 3.890625,
+          "proxy_normalized_point": 0.768595041322314,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 4.5,
+          "proxy_normalized_point": 0.6666666666666666,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 3.015625,
+          "proxy_normalized_point": 0.5725190839694656,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 14.296875,
+          "proxy_normalized_point": 0.9165446559297218,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 17.625,
+          "proxy_normalized_point": 0.9110576923076923,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 11.15625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 15.21875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 9.984375,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.359375,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.1875,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 13.71875,
+          "proxy_normalized_point": 0.7100737100737101,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 12.53125,
+          "proxy_normalized_point": 0.7308781869688386,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 27.515625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 8.0625,
+          "proxy_normalized_point": 0.6415929203539823,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 21.71875,
+          "proxy_normalized_point": 0.984360625574977,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.4169921875,
+      "stress_min": 0.890625,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.221875,
+        "drop_rate": 0.415625,
+        "minimum_base_seed_mean": 14.21875,
+        "base_seed_means": {
+          "1000": 16.234375,
+          "1100": 14.21875,
+          "1200": 17.015625,
+          "1300": 14.859375,
+          "1400": 18.78125
+        },
+        "round_cluster_95ci": [
+          15.009375,
+          17.334375
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed0.json",
+          "sha256": "dae6b2c5d052ec8df09b7644069b49675b20dd65d0536b8c81bcff566917afe7"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed100.json",
+          "sha256": "ecd5eccf9fce2348387a7dbc778dfefdd04c51a15feec4e17609f64557cd8b6e"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed200.json",
+          "sha256": "c0320789d5cee749699da034efd06bc4945541c3384ed27a34cb7ebad2ae98c2"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed300.json",
+          "sha256": "b9d32193fe888139fc6a58505753c538c07c38efd3d594034cba766fe4c39b2c"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed400.json",
+          "sha256": "39f9a268de136f5a81c48977e68f083f4074c8f4b829f01d8fbe2f6c22154cbc"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/dagger_full_seed2.json",
+          "sha256": "b593febca2d3821216576a08db2b0c0f0eb3571cb98a3f5926d1dd4a7e0ddb2d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/dagger_full_seed2.json",
+          "sha256": "46c92a19a888e8beb21fc5cd8819f81597932675a41ffe24bcc66de23136cbef"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/dagger_full_seed2.json",
+          "sha256": "9294ef7ff54d5eae52240715e765a6796c2fdaa42f137274539ab0952ce9dd69"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/dagger_full_seed2.json",
+          "sha256": "3bb89817e0b43b26c6ada6f316e1b71e977ad959ae39b74aa22a3624172faa2a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/dagger_full_seed2.json",
+          "sha256": "6d27fadfc4464cbf7f16466b720445ab2034cc08cb97eeab3b27d6e85e8fb87a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/dagger_full_seed2.json",
+          "sha256": "52a356d08a0d77d632d6961c59de04d4a0650d153bbef4c9113de26c6b4871e9"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/dagger_full_seed2.json",
+          "sha256": "f2c3141a1568f159bc3f03e1b2189d48218a761f63ee170f3fa3c1c3fd6cad62"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/dagger_full_seed2.json",
+          "sha256": "bc2dcbddcee6133f1b55473aeb43506054b252114f175c0ca8740cdaa628403a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/dagger_full_seed2.json",
+          "sha256": "e195f66691f146bbd2ef0eef018357e3d5bb2c15d723629dd7d5280e2ba192e1"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/dagger_full_seed2.json",
+          "sha256": "95a1043b304bbc266ec6725d22dd1437b817ad142b6d083326778ab243550092"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/dagger_full_seed2.json",
+          "sha256": "ff1fc8a4041125a1e00a34a76215acd89e3b5f11b643831c69f2b698e129fe75"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/dagger_full_seed2.json",
+          "sha256": "020931ab0ac563cc577cdb4998414a448d6e0162d8bf5666633d8109a89a1c78"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/dagger_full_seed2.json",
+          "sha256": "847d2f69881daa61a3555babc46a3c68dffdd8da64cc65ee4e090c3ee6b01c7e"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/dagger_full_seed2.json",
+          "sha256": "211ba042f7242751e16f2344585df4884ac4b67f2b251ee2c1295f40473ccbbd"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/dagger_full_seed2.json",
+          "sha256": "b33751edb52ee7bccc55f636d25c28193786ef30d747dff8f4cac74ff514dccc"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/dagger_full_seed2.json",
+          "sha256": "79aae25026ca477fff8a8e3c0738589fe11c2da4ef779215cfc8d2ac68025f5a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed2_seed1000.json",
+          "sha256": "afdd4e3bbd598ea49a759c5bcaff60288255426112ff77e228bf10aaf6452cfe"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed2_seed1100.json",
+          "sha256": "a455e775faf216b588d3d2b7cfd59269351d425fc420a943836bc30cb1bd0a03"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed2_seed1200.json",
+          "sha256": "fe526dc6dfb90489ee33432fbc5b169c72f5e2f46b006cce6545029bf120a485"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed2_seed1300.json",
+          "sha256": "c499c23af9b8ee8a4a5f6745e17a4a26decf6bf8387c092ea5bf8bff3a75a732"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed2_seed1400.json",
+          "sha256": "ab19e8f97c79696a509a65610fda9b06ec7e30f3d078497a39ded70ae1fa6fc7"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": false,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "complete",
+        "mean_difference": -0.18125,
+        "base_seed_differences": {
+          "1000": 1.203125,
+          "1100": -0.359375,
+          "1200": -2.234375,
+          "1300": -1.828125,
+          "1400": 2.3125
+        },
+        "exploratory_seed_block_95ci": [
+          -1.696875,
+          1.334375
+        ],
+        "method": "Paired whole-base-seed means (five blocks), not paired trajectories or independent episodes",
+        "used_for_candidate_eligibility": true
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.8386375833205668,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": true,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": false
+      },
+      "coordinator_decision": {
+        "peer_message": 200,
+        "check": "stress_mean",
+        "decision": "\u4f9d Claude \u6c7a\u5b9a\uff0c\u8996\u70ba\u6301\u5e73",
+        "raw_difference": -0.01171875,
+        "post_hoc": true,
+        "statistical_equivalence_established": false,
+        "scope": "Only this named candidate and these exact full16 means; all other checks remain required"
+      },
+      "selection_status": "\u5c1a\u672a\u5347\u7d1a",
+      "method_pair_gate_required": false
+    },
+    "dagger_full_seed3": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 17.090625,
+        "drop_rate": 0.39375,
+        "minimum_base_seed_mean": 15.90625,
+        "base_seed_means": {
+          "0": 18.546875,
+          "100": 16.640625,
+          "200": 18.34375,
+          "300": 16.015625,
+          "400": 15.90625
+        },
+        "round_cluster_95ci": [
+          16.096875,
+          18.084375
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 21.359375,
+        "light": 25.046875,
+        "heavy": 14.40625,
+        "slippery": 16.734375,
+        "sticky": 23.671875,
+        "off_center": 17.84375,
+        "weak_motor": 17.84375,
+        "strong_motor": 24.28125
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.84375,
+          "proxy_normalized_point": 0.21428571428571427,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 3.171875,
+          "proxy_normalized_point": 0.3884297520661157,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 5.09375,
+          "proxy_normalized_point": 0.9361702127659575,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 4.40625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 14.8125,
+          "proxy_normalized_point": 0.9648609077598829,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 19.53125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 10.265625,
+          "proxy_normalized_point": 0.9361179361179361,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 13.53125,
+          "proxy_normalized_point": 0.8585164835164835,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 10.125,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 1.515625,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 1.3125,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 14.484375,
+          "proxy_normalized_point": 0.7702702702702703,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 12.203125,
+          "proxy_normalized_point": 0.7011331444759207,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 27.65625,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 6.90625,
+          "proxy_normalized_point": 0.4778761061946903,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 22.671875,
+          "proxy_normalized_point": 1.0,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 10.533203125,
+      "stress_min": 0.84375,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.275,
+        "drop_rate": 0.428125,
+        "minimum_base_seed_mean": 14.359375,
+        "base_seed_means": {
+          "1000": 16.578125,
+          "1100": 14.359375,
+          "1200": 17.296875,
+          "1300": 16.578125,
+          "1400": 16.5625
+        },
+        "round_cluster_95ci": [
+          15.309375,
+          17.231328124999997
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed3_seed0.json",
+          "sha256": "0b9c5e638ff6837fcc37a9bff132545ead2ec839a8afa04a48934a068672f9ff"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed3_seed100.json",
+          "sha256": "8e14f59d6a818090ac61e4c5119cfc30e1e83cf2fb7e1a66b53c4ad0461013c1"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed3_seed200.json",
+          "sha256": "8a9fb3846bc0ae148db07c421b70ef95533d48d34e609c669fc4a55a88c47567"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed3_seed300.json",
+          "sha256": "4bf878e328291367ecdbd1260932bca6bf6ce7e291da0678c19cbaa82e2ace76"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed3_seed400.json",
+          "sha256": "7a59a3f6cf6f9699e197d9ce975397bd8e7cf24bb6e5c724bb9923089bea5769"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/dagger_full_seed3.json",
+          "sha256": "b5978d163b46b7fc0223bccac1d19d92e78605d15e438c255a6c0c2eeccf903a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/dagger_full_seed3.json",
+          "sha256": "4dfa688d8aa411ed1698ee3cf1cbf5196c5db3866bf65aa61a1d0c966947ce41"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/dagger_full_seed3.json",
+          "sha256": "bc99bb28f4435afbdd9f315104c71bd2e8a3adaa5b44a8784f0b509beb523b7f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/dagger_full_seed3.json",
+          "sha256": "0f1ad8300e4e083722577db558d02e6a10f7e582b5d3cfce74f2630f07584194"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/dagger_full_seed3.json",
+          "sha256": "698856eff1ddf7d0d8ec9e15639c398634a0a1a76b4b4e86427f16c2248e1f86"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/dagger_full_seed3.json",
+          "sha256": "2a9b18fe6b0ccd70fcdec5cabc0794e012460041f20a02fa8062c7edb9072c07"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/dagger_full_seed3.json",
+          "sha256": "1974c7c9c8716b2db4157f1829637e20e9d3e9da343a067f4c397a1bf784b26c"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/dagger_full_seed3.json",
+          "sha256": "e4a84dc832d55ee65d7a23d8cfaee1e0acb663447c5dfa895c9a03c8882f9282"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/dagger_full_seed3.json",
+          "sha256": "2cebec026f0c67fe90c1b0b3d1298c034491de568ede59b06f14921d0d33137c"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/dagger_full_seed3.json",
+          "sha256": "93f13e5a0befb4e3bb42422d5e40ee1327cdae00827edc8d16296b00ef64c6be"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/dagger_full_seed3.json",
+          "sha256": "81459ca1dd98ef819e50f339f10ee1583782f497e74f27280118932916f918e6"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/dagger_full_seed3.json",
+          "sha256": "68f7bdd4a3ca961fddf42a0304c152bf0b21d4d6e57050d17566fe15004bf7ad"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/dagger_full_seed3.json",
+          "sha256": "f164f56b376e976c0c2c1573f57289f458530e74998570069b0857e7cb624ba9"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/dagger_full_seed3.json",
+          "sha256": "e807ce8a8ea74eabf16048304c937422b84694e2c305566db17d1ac53a8fab95"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/dagger_full_seed3.json",
+          "sha256": "ff7c96623796972ca8b9d847bb7da6819b3d1a4376e6a79ee2de81076d3d6ffc"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/dagger_full_seed3.json",
+          "sha256": "f87298af0dd51fe642f0231816a8b68b0f9b9cc32c8dd22f1b4972bffe2ed7e3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed3_seed1000.json",
+          "sha256": "9b85c1537b72d90dea06f87bc114e005b988cb32b156ed88acd9202394cb9c96"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed3_seed1100.json",
+          "sha256": "99114732bab747a8b2f02123731e0697a0cc9db9678023de03038ece16ae0df6"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed3_seed1200.json",
+          "sha256": "def509e36ee463628a4575e6e5c681807251167f25b515ebe529e7023280ca02"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed3_seed1300.json",
+          "sha256": "3c77a1419509661ae59a1ab3d34307ab6b3a8ebcb6692341856f5de3124b4edf"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed3_seed1400.json",
+          "sha256": "3aba814f6aa5637d4c0c665f71a7d927fea2939ad4c81be65fd445cf703fc7b6"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "complete",
+        "mean_difference": -0.128125,
+        "base_seed_differences": {
+          "1000": 1.546875,
+          "1100": -0.21875,
+          "1200": -1.953125,
+          "1300": -0.109375,
+          "1400": 0.09375
+        },
+        "exploratory_seed_block_95ci": [
+          -1.196875,
+          0.884375
+        ],
+        "method": "Paired whole-base-seed means (five blocks), not paired trajectories or independent episodes",
+        "used_for_candidate_eligibility": true
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.8487211394744045,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": true,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": false
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u5c1a\u672a\u5347\u7d1a",
+      "method_pair_gate_required": false
+    },
+    "dagger_clipped_s1": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.284375,
+        "drop_rate": 0.91875,
+        "minimum_base_seed_mean": 0.15625,
+        "base_seed_means": {
+          "0": 0.34375,
+          "100": 0.4375,
+          "200": 0.25,
+          "300": 0.234375,
+          "400": 0.15625
+        },
+        "round_cluster_95ci": [
+          0.225,
+          0.35
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 0.40625,
+        "light": 0.375,
+        "heavy": 0.296875,
+        "slippery": 0.390625,
+        "sticky": 0.34375,
+        "off_center": 0.34375,
+        "weak_motor": 0.421875,
+        "strong_motor": 0.359375
+      },
+      "public_complete": true,
+      "stress_count": 16,
+      "stress": [
+        {
+          "scenario": "all_extremes_heavy",
+          "goals": 0.09375,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "com_corner_1",
+          "goals": 0.21875,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_3",
+          "goals": 0.3125,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_5",
+          "goals": 0.140625,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "com_corner_6",
+          "goals": 0.328125,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_high",
+          "goals": 0.296875,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "friction_low",
+          "goals": 0.3125,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_high",
+          "goals": 0.203125,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "gain_low",
+          "goals": 0.140625,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "heavy_corner_weak",
+          "goals": 0.28125,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_slippery_weak",
+          "goals": 0.171875,
+          "proxy_normalized_point": null,
+          "proxy_identifiable": false
+        },
+        {
+          "scenario": "heavy_sticky_strong",
+          "goals": 0.328125,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_slippery_weak",
+          "goals": 0.296875,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "light_sticky_strong",
+          "goals": 0.21875,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_high",
+          "goals": 0.28125,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        },
+        {
+          "scenario": "mass_low",
+          "goals": 0.484375,
+          "proxy_normalized_point": 0.0,
+          "proxy_identifiable": true
+        }
+      ],
+      "stress_mean": 0.2568359375,
+      "stress_min": 0.09375,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.3125,
+        "drop_rate": 0.8875,
+        "minimum_base_seed_mean": 0.265625,
+        "base_seed_means": {
+          "1000": 0.28125,
+          "1100": 0.328125,
+          "1200": 0.390625,
+          "1300": 0.296875,
+          "1400": 0.265625
+        },
+        "round_cluster_95ci": [
+          0.25625,
+          0.36875
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_clipped_s1_seed0.json",
+          "sha256": "5b6ed19f5b4fc9656ac5ebdac9aef3ced1b8b0d88e799e34da719bfe2410d97b"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_clipped_s1_seed100.json",
+          "sha256": "9dcaa8d55a5b32e39b37ec765258c00756579b80430c6ba00bd34969ef40c308"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_clipped_s1_seed200.json",
+          "sha256": "0ad527346e0c113d40ecef191e26685dc54300c4400cdce9d49be0a35e07d5ee"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_clipped_s1_seed300.json",
+          "sha256": "5d9405b6a040eaa81cb9c97a3e439cc5ed12565ae3a149a06b4f3ade304a887f"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_clipped_s1_seed400.json",
+          "sha256": "7a3b0d6ea8e40ccead9cdfcefa68330c18059d7537e9bde178e74a13e4f72e99"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/dagger_clipped_s1.json",
+          "sha256": "0bfe5ca392d0c2d60cf2203cf2185bca4641fddf7643585a0a9d4fd9ab9776b4"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/all_extremes_heavy/summary.json",
+          "sha256": "e949b61298ca3193d9e175a36c18e5e60d87ae014e809bca3a26f54616e2c5f8"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/dagger_clipped_s1.json",
+          "sha256": "7af2c9a36d1de62c05cb1a376a2d73a552b46fffe34c1a99b0ab8c8255f7ee1d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_1/summary.json",
+          "sha256": "ca8ea43f536e278dca3472bf4e2bc05939a7247319e641e102adf79412e5ac23"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/dagger_clipped_s1.json",
+          "sha256": "dbfded708bf98d22e3804e3b9d2883890dd5001abd78ab489a4a5cccffc3ed4a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_3/summary.json",
+          "sha256": "6722cc730f962a9a4186242e0804e3dc30e500667f0af3b608e2d54fb29e491b"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/dagger_clipped_s1.json",
+          "sha256": "84abdf354d049eb713e32ee2f676969914f8cf04ba8e25da6f0a2dbdf280fb49"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_5/summary.json",
+          "sha256": "33ced8360514e1e9cbe265906bccad87b28aab0d886cf86257343f3f30a681c7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/dagger_clipped_s1.json",
+          "sha256": "b042af6c64cb8e527684fb9b3fa8731fcc6862b3456456f7c4afc6f36433d1df"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/com_corner_6/summary.json",
+          "sha256": "da6f2bd79c09eb36d3d203fc742aa9e7e28c80874ac30da2f22f4086bdd45583"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/dagger_clipped_s1.json",
+          "sha256": "22b0fd87f7e9ec27da68b25fc6aaf233b85a9ef8e5ecb5cd6bdb32361b7e1e85"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_high/summary.json",
+          "sha256": "5437f5646d28ddcd345c113f294b635ad20020c039d59bc1d8c78090c67c795a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/dagger_clipped_s1.json",
+          "sha256": "23c1fd33cd99e5df1fb075a95f8d27c83dc9541a1dc91c84863f74e465228eaf"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/friction_low/summary.json",
+          "sha256": "7db3d48c3fc73ba7b65e53cf0f1825852c177a112bc1b3c87b1806def7202df0"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/dagger_clipped_s1.json",
+          "sha256": "8cca0c2d49a7f734f58c26a57d175eeaf9002dd3f4c6388b8b54efb98fab451a"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_high/summary.json",
+          "sha256": "cac0b0f6080fe029bbe638a7eff47bbdf6cee88ce93d91d6b81578a62e7dbe09"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/dagger_clipped_s1.json",
+          "sha256": "c7ce2b4bd55066ea2ddb7151b865c06561e29c97587620f6ebc85653af82f066"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/gain_low/summary.json",
+          "sha256": "0dd88e60ad57a991fcc04545f939069f70748532faea8d54d29447db0101040d"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/dagger_clipped_s1.json",
+          "sha256": "a166c95c6ba1b87ee36129329ed7cad0facc00be01a8a585907387b6254b30b7"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_corner_weak/summary.json",
+          "sha256": "56cf6fb6b076c8a04618cac18f0b8445e28bbcb892f1f2678408b8e69f2c8188"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/dagger_clipped_s1.json",
+          "sha256": "d2d11b7e40528b2a7c653b057049f9159acbb12168bfe707cb93cea7e1d31fba"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_slippery_weak/summary.json",
+          "sha256": "618a45b4c3397528ce88a10cab634b79cbfb230dbc43c855cb000575dff1baa2"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/dagger_clipped_s1.json",
+          "sha256": "22c27f69e99eb0c23e6f5037c6e8319156a33c27cade8c4f63d412f10e3399ca"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/heavy_sticky_strong/summary.json",
+          "sha256": "8275d757230f9e8095d6be1a7c60349f582a1c873312b0f84422bb614ac845f3"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/dagger_clipped_s1.json",
+          "sha256": "2c26db5b781a9954e69fe8b7072c648be3f39711d86ce3ac6a38e039a23ad044"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_slippery_weak/summary.json",
+          "sha256": "3612f265fc6e5fd76dd55fdf6547375c2c5cc09c6328521415de3c39a804a1db"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/dagger_clipped_s1.json",
+          "sha256": "c24b6e3c05165690d1ee52903d1819e7d5d8cb62f8729a879005a782728e4b85"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/light_sticky_strong/summary.json",
+          "sha256": "f61e149bba563bc02754f40f492c00b610bd6b8f957311ebe9cab9481aecf426"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/dagger_clipped_s1.json",
+          "sha256": "2b481305a7bd98d91afb54fe0c0916d358e670b1c6a648f280dfc5050d0105c4"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_high/summary.json",
+          "sha256": "4a8ba3a01801eeeb3a42c87f80cf875e7cd7c0459437c618ff4e63566813ea2f"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/dagger_clipped_s1.json",
+          "sha256": "f8d7bce9ad01ec86e28c75e4ec25385bea4ceebd72cc4cda256533da4c85f255"
+        },
+        {
+          "path": "evaluations/p3_stress_v1/mass_low/summary.json",
+          "sha256": "f7110fd8f6d780b88003c6fa0430d5a173f71c9012f9854c62e0f9c3300ccb01"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_clipped_s1_seed1000.json",
+          "sha256": "fa1ec14ef79dd6f7fe17f10c8ff6afd10a163e0757eb8a470f0d619ab8116292"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_clipped_s1_seed1100.json",
+          "sha256": "3659a4f9df0a5220944cc6ab929e7d4321cbe637b0a7ff90fa071db8424b8294"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_clipped_s1_seed1200.json",
+          "sha256": "65c71998f6b81a889a2b2733d505d80ca9e71a7ab711ecb8f654cf15ce99ae6b"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_clipped_s1_seed1300.json",
+          "sha256": "2ea7a6c2eb0f92f84b3a3f071cddfaab54db1a4bff9a6d9223b5518123bb79b6"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_clipped_s1_seed1400.json",
+          "sha256": "b150e94a3b1bf382a09c0d5d333cd81f3bcb324e7b86477abbe1d61e8c3c75e1"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": false,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": false,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "complete",
+        "mean_difference": -16.090625,
+        "base_seed_differences": {
+          "1000": -14.75,
+          "1100": -14.25,
+          "1200": -18.859375,
+          "1300": -16.390625,
+          "1400": -16.203125
+        },
+        "exploratory_seed_block_95ci": [
+          -17.54375,
+          -14.778125
+        ],
+        "method": "Paired whole-base-seed means (five blocks), not paired trajectories or independent episodes",
+        "used_for_candidate_eligibility": true
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": 0.0,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": true,
+        "same_scenario_names": true,
+        "development_mean": false,
+        "development_minimum": false,
+        "public_no_regression_over_1_5": false,
+        "mass_high_gain_at_least_1_5": false,
+        "stress_mean": false,
+        "light_friction_gain_no_regression_over_2": false,
+        "complete_supplementary_validation": true,
+        "validation_mean": false,
+        "validation_minimum": false
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u505c\u6b62\uff1a206\u4f9d\u5b8c\u6574\u5d29\u9000\u7d50\u675f\u6b64\u65b9\u5411",
+      "method_pair_gate_required": true
+    },
+    "dagger_clipped_s2": {
+      "official": {
+        "base_seeds_available": 2,
+        "mean_goals": 0.28125,
+        "drop_rate": 0.75,
+        "minimum_base_seed_mean": 0.234375,
+        "base_seed_means": {
+          "0": 0.234375,
+          "100": 0.328125
+        },
+        "round_cluster_95ci": [
+          0.1875,
+          0.3984375
+        ],
+        "state": "PARTIAL"
+      },
+      "public": {
+        "in_range": 0.296875,
+        "light": 0.359375,
+        "heavy": 0.21875,
+        "slippery": 0.234375,
+        "sticky": 0.21875,
+        "off_center": 0.28125,
+        "weak_motor": 0.28125,
+        "strong_motor": 0.328125
+      },
+      "public_complete": true,
+      "stress_count": 0,
+      "stress": [],
+      "stress_mean": null,
+      "stress_min": null,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_clipped_s2_seed0.json",
+          "sha256": "3688b2817006134c61adea703ebd088112ba0d24e34d2299d1f0d4bc76a31eef"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_clipped_s2_seed100.json",
+          "sha256": "7215d093bbaa75446310cad1cf02505bb0e5dbf9a45235a136ea6f6fa07ec32f"
+        }
+      ],
+      "errors": [],
+      "gate_checks": {
+        "complete_development_matrix": false
+      },
+      "passes_metric_gate_only": false,
+      "paired_supplementary_validation": {
+        "state": "PARTIAL"
+      },
+      "proxy_fixed_reference_scenarios": [
+        "com_corner_1",
+        "com_corner_3",
+        "com_corner_5",
+        "com_corner_6",
+        "friction_high",
+        "friction_low",
+        "gain_high",
+        "gain_low",
+        "heavy_sticky_strong",
+        "light_slippery_weak",
+        "light_sticky_strong",
+        "mass_high",
+        "mass_low"
+      ],
+      "proxy_identifiable_mean": null,
+      "ignored_low_baseline_scenarios_for_individual_veto": [
+        "all_extremes_heavy",
+        "com_corner_1",
+        "com_corner_5",
+        "heavy_corner_weak",
+        "heavy_slippery_weak"
+      ],
+      "effective_gate_checks": {
+        "complete_development_matrix": false
+      },
+      "coordinator_decision": null,
+      "selection_status": "\u505c\u6b62\uff1a206\u53d6\u6d88\u5269\u9918\u9a57\u8b49\uff0c\u8cc7\u6599PARTIAL",
+      "method_pair_gate_required": true
+    }
+  },
+  "gate_version": "20261110_1800_explicit_seed2_stress_tie_exception",
+  "limits": "Exploratory intervals; no training-seed uncertainty. Seeds1000-1400 are now supplementary selection validation, not untouched holdout. Seeds500-900 remain reserved. Baseline<5 scenarios do not individually veto but remain in the full16 mean. Proxy means use the same baseline-identifiable scenario set and never gate selection. Failure-video review remains mandatory."
+}

@@ -1,0 +1,125 @@
+# Official CPU fine-tuning of cylinder v2; source, overrides and costs are recorded in provenance.
+algo:
+  num_envs: 256
+  num_steps_per_env: 24
+  max_iterations: 1200
+  save_interval: 100
+  obs_groups:
+    actor:
+    - policy
+    critic:
+    - critic
+  actor:
+    hidden_dims:
+    - 1024
+    - 512
+    - 256
+    activation: elu
+    obs_normalization: true
+  critic:
+    hidden_dims:
+    - 1024
+    - 512
+    - 256
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    learning_rate: 0.0001
+    entropy_coef: 0.0
+    gamma: 0.995
+    lam: 0.95
+    desired_kl: 0.02
+    num_learning_epochs: 8
+    num_mini_batches: 8
+  resume: true
+  load_run: models/p1_cylinder_v2.pt
+training:
+  no_play: true
+  device: cpu
+reward:
+  progress:
+    func: hw2_dexhand.student.rewards.goal_progress
+    weight: 50.0
+    params:
+      clip: 0.25
+      command_name: goal
+      asset_cfg:
+        _target_: unilab.managers.SceneEntityCfg
+        name: object
+  drop:
+    func: unilab.envs.mdp.is_terminated
+    weight: -100.0
+  action_rate:
+    func: unilab.envs.mdp.action_rate_l2
+    weight: -0.02
+env:
+  critic_observation_group: critic
+  observations:
+    critic:
+      concatenate_terms: true
+      terms:
+        joint_pos:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.hand_joint_pos_normalized
+          history_length: 3
+          params:
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: robot
+        joint_target:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.joint_position_target
+          history_length: 3
+          params:
+            action_name: hand
+            entity_name: robot
+        object_pos:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.object_pos_w
+          history_length: 3
+          params:
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: object
+        goal_rel_quat:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.goal_relative_quat
+          history_length: 0
+          params:
+            command_name: goal
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: object
+        object_quat:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.object_quat_canonical_w
+          history_length: 0
+          params:
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: object
+        object_lin_vel:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.object_lin_vel_w
+          history_length: 0
+          params:
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: object
+        object_ang_vel:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.object_ang_vel_w
+          history_length: 0
+          params:
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: object
+    policy:
+      terms:
+        object_lin_vel:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.object_lin_vel_w
+          history_length: 0
+          params:
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: object
+        object_ang_vel:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.object_ang_vel_w
+          history_length: 0
+          params:
+            asset_cfg:
+              _target_: unilab.managers.SceneEntityCfg
+              name: object

@@ -1,0 +1,180 @@
+{
+  "team": "B11501015",
+  "members": [],
+  "episodes_per_cell": 64,
+  "seed": 0,
+  "total_points": 0.0,
+  "max_points": 15.0,
+  "cells": [
+    {
+      "cell": "so3_absolute/ball",
+      "checkpoint": "evaluations/research_20261110/models/p1_ball_v3.pt",
+      "config": "evaluations/research_20261110/configs/selected/p1_ball_v3.yaml",
+      "metrics": null,
+      "score": {
+        "metric": "goals_per_episode",
+        "value": null,
+        "tier": 0,
+        "points": 0.0,
+        "max_points": 3.0,
+        "thresholds": [
+          1.5,
+          3.0,
+          5.0
+        ]
+      },
+      "warnings": [],
+      "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p1_ball_v3.pt",
+      "seconds": 0.0011918169984710403
+    },
+    {
+      "cell": "so3_absolute/cube",
+      "checkpoint": "evaluations/research_20261110/models/p1_cube_v2.pt",
+      "config": "evaluations/research_20261110/configs/selected/p1_cube_v2.yaml",
+      "metrics": null,
+      "score": {
+        "metric": "goals_per_episode",
+        "value": null,
+        "tier": 0,
+        "points": 0.0,
+        "max_points": 3.0,
+        "thresholds": [
+          0.25,
+          0.75,
+          1.5
+        ]
+      },
+      "warnings": [],
+      "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p1_cube_v2.pt",
+      "seconds": 0.0006108410016167909
+    },
+    {
+      "cell": "so3_absolute/cylinder",
+      "checkpoint": "evaluations/research_20261110/models/p1_cylinder_v3.pt",
+      "config": "evaluations/research_20261110/configs/selected/p1_cylinder_v3.yaml",
+      "metrics": null,
+      "score": {
+        "metric": "goals_per_episode",
+        "value": null,
+        "tier": 0,
+        "points": 0.0,
+        "max_points": 3.0,
+        "thresholds": [
+          0.25,
+          0.75,
+          1.5
+        ]
+      },
+      "warnings": [],
+      "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p1_cylinder_v3.pt",
+      "seconds": 0.00079988400102593
+    },
+    {
+      "cell": "multi/yaw_absolute",
+      "checkpoint": "evaluations/research_20261110/models/p2_v3.pt",
+      "config": "evaluations/research_20261110/configs/selected/p2_v3.yaml",
+      "metrics": null,
+      "score": {
+        "metric": "goals_per_episode",
+        "value": null,
+        "tier": 0,
+        "points": 0.0,
+        "max_points": 3.0,
+        "thresholds": [
+          0.5,
+          1.0,
+          2.0
+        ]
+      },
+      "warnings": [],
+      "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p2_v3.pt; CheckpointError: checkpoint not found: evaluations/research_20261110/models/p2_v3.pt; CheckpointError: checkpoint not found: evaluations/research_20261110/models/p2_v3.pt",
+      "seconds": 0.0018038380003417842,
+      "parts": [
+        {
+          "cell": "multi/yaw_absolute/ball",
+          "checkpoint": "evaluations/research_20261110/models/p2_v3.pt",
+          "config": "evaluations/research_20261110/configs/selected/p2_v3.yaml",
+          "metrics": null,
+          "score": {
+            "metric": "goals_per_episode",
+            "value": null,
+            "tier": 0,
+            "points": 0.0,
+            "max_points": 3.0,
+            "thresholds": [
+              0.5,
+              1.0,
+              2.0
+            ]
+          },
+          "warnings": [],
+          "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p2_v3.pt",
+          "seconds": 0.0006319849999272265
+        },
+        {
+          "cell": "multi/yaw_absolute/cube",
+          "checkpoint": "evaluations/research_20261110/models/p2_v3.pt",
+          "config": "evaluations/research_20261110/configs/selected/p2_v3.yaml",
+          "metrics": null,
+          "score": {
+            "metric": "goals_per_episode",
+            "value": null,
+            "tier": 0,
+            "points": 0.0,
+            "max_points": 3.0,
+            "thresholds": [
+              0.5,
+              1.0,
+              2.0
+            ]
+          },
+          "warnings": [],
+          "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p2_v3.pt",
+          "seconds": 0.0006110510003054515
+        },
+        {
+          "cell": "multi/yaw_absolute/cylinder",
+          "checkpoint": "evaluations/research_20261110/models/p2_v3.pt",
+          "config": "evaluations/research_20261110/configs/selected/p2_v3.yaml",
+          "metrics": null,
+          "score": {
+            "metric": "goals_per_episode",
+            "value": null,
+            "tier": 0,
+            "points": 0.0,
+            "max_points": 3.0,
+            "thresholds": [
+              0.5,
+              1.0,
+              2.0
+            ]
+          },
+          "warnings": [],
+          "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p2_v3.pt",
+          "seconds": 0.0005313699948601425
+        }
+      ]
+    },
+    {
+      "cell": "adapt/yaw_absolute/ball",
+      "checkpoint": "evaluations/research_20261110/models/p3_rma_v2.pt",
+      "config": "evaluations/research_20261110/configs/selected/p3_rma_v2.yaml",
+      "metrics": null,
+      "score": {
+        "metric": "goals_per_episode",
+        "value": null,
+        "tier": 0,
+        "points": 0.0,
+        "max_points": 3.0,
+        "thresholds": [
+          5.0,
+          6.5,
+          8.0
+        ]
+      },
+      "warnings": [],
+      "error": "CheckpointError: checkpoint not found: evaluations/research_20261110/models/p3_rma_v2.pt",
+      "seconds": 0.0006238510031835176
+    }
+  ]
+}

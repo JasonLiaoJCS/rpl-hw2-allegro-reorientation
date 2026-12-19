@@ -1,0 +1,135 @@
+{
+  "generated_utc": "2026-11-10T22:06:40.137707+00:00",
+  "cube": {
+    "seed1_v2": {
+      "mean": 6.409375,
+      "minimum": 5.609375,
+      "base_seed_means": [
+        6.171875,
+        5.609375,
+        7.078125,
+        6.875,
+        6.3125
+      ],
+      "dropped": 70,
+      "episodes": 320,
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed0.json",
+          "sha256": "4f98d5dade335068612eb90bca7df49e0e918dd9a17444d9c8c1cac5b563eb63"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed100.json",
+          "sha256": "5686463fffa3990edab443f79bceb094f29358003f002cc70b05e73d27203c59"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed200.json",
+          "sha256": "54ec0433185f7657c01817e3f825246c8c053fc827341b09b7cb48c892c30771"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed300.json",
+          "sha256": "3501b41059d1de4a4e1b9f760e1018804ddf8d0625a3b35f5b2ba8880053fa49"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_seed400.json",
+          "sha256": "01a3a05ef5b6c62361c6414a28d431de1594c383644554cfb2059f776e5bebed"
+        }
+      ]
+    },
+    "seed2": {
+      "mean": 5.834375,
+      "minimum": 5.375,
+      "base_seed_means": [
+        5.609375,
+        5.375,
+        5.78125,
+        6.09375,
+        6.3125
+      ],
+      "dropped": 88,
+      "episodes": 320,
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_s2_seed0.json",
+          "sha256": "c783efa7467d5c1e7352d8d2bb13c310f196445c2f3e6604318c81ade24f5f41"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_s2_seed100.json",
+          "sha256": "631984b6b923deb1692cdc4633d8200356d26fe2d007302175536b0b5f044677"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_s2_seed200.json",
+          "sha256": "14395c31cf52ff68a8d9df886eb49025ac2a1d130f414e7720e85ace21d8f97d"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_s2_seed300.json",
+          "sha256": "e5aef2a783ced4fd7e82e813fa3b75474ce8c6e72ad9bab50afe34528931af4e"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p1g_cube_all_long_s2_seed400.json",
+          "sha256": "5e8a001125ff35f0a735981b222502c5a621044825ed22279980ba62d326ecac"
+        }
+      ]
+    }
+  },
+  "cube_seed2_main_gate": false,
+  "cube_seed2_actual_interactions": 147456000,
+  "cube_seed2_checkpoint_sha256": "43543c37ce175a5616dccbd2de25222413bed7aacf583354e85113f629e766a7",
+  "cube_paired_seed_mean_delta": -0.575,
+  "cube_exploratory_base_seed_95ci": [
+    -0.98125,
+    -0.203125
+  ],
+  "cylinder_gpu_parent": {
+    "mean": 5.615625,
+    "minimum": 5.34375,
+    "base_seed_means": [
+      6.109375,
+      5.59375,
+      5.375,
+      5.34375,
+      5.65625
+    ],
+    "dropped": 162,
+    "episodes": 320,
+    "sources": [
+      {
+        "base_seed": 0,
+        "path": "evaluations/research_20261110/cyl_long_candidate_seed0.json",
+        "sha256": "be210c514757b658c9b25748f9b51fa0f05176347147b388c1eab89eba083f69"
+      },
+      {
+        "base_seed": 100,
+        "path": "evaluations/research_20261110/cyl_long_candidate_seed100.json",
+        "sha256": "a22b8985473153cb44ca41e17e73150c90328f22b711b36962b5123ee662d599"
+      },
+      {
+        "base_seed": 200,
+        "path": "evaluations/research_20261110/cyl_long_candidate_seed200.json",
+        "sha256": "7db4f07e7aaa1126758ee42b78384a21df96ea3492970a42a1b7d3decc19fb08"
+      },
+      {
+        "base_seed": 300,
+        "path": "evaluations/research_20261110/cyl_long_candidate_seed300.json",
+        "sha256": "aaaeae90713db749b82c70ab2495803df02dc31c99a9991a0cf0a9884c349307"
+      },
+      {
+        "base_seed": 400,
+        "path": "evaluations/research_20261110/cyl_long_candidate_seed400.json",
+        "sha256": "663af671570e2bf1e4ec4bc410ccdea55c62eb287fb0350ce890b0c5cd5b7d7d"
+      }
+    ]
+  },
+  "cylinder_replications_path": "evaluations/research_20261110/cylinder_continuation_replications_240.json",
+  "limits": "Two GPU training seeds are limited replication evidence, not an accurate training variance estimate. CPU branches share one GPU parent. A CPU branch may improve over its GPU parent while not improving on the incumbent CPU branch."
+}

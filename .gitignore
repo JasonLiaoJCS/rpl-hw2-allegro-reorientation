@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+logs/
+outputs/
+*.pt
+*.onnx
+*.mp4
+# Small H.264 report videos for Section 6.7 (raw footage stays local).
+!figures/hvil/videos/*.mp4
+# Grasp caches are generated locally (make-caches) and are too large for git.
+src/hw2_dexhand/assets/caches/*
+!src/hw2_dexhand/assets/caches/.gitkeep
+.DS_Store
+# Local experiments; explicitly stage only the selected final submission files.
+runs/
+evaluations/p3_stress_v1/.*.lock

@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "run": "p2_history_research",
+      "backend": "CPU MuJoCo",
+      "samples": 9830400,
+      "seed0_worst": 1.375,
+      "objects": {
+        "ball": 1.5625,
+        "cube": 1.5,
+        "cylinder": 1.375
+      },
+      "source": "p2_history_research_eval.json",
+      "sha256": "fc4e8fa48457b909f2815312ab795f4d84d8d7c273c4edf21c36ba11863c1c0f"
+    },
+    {
+      "run": "p2_history_mlp_research",
+      "backend": "CPU MuJoCo",
+      "samples": 9830400,
+      "seed0_worst": 1.125,
+      "objects": {
+        "ball": 1.234375,
+        "cube": 1.25,
+        "cylinder": 1.125
+      },
+      "source": "p2_history_mlp_research_eval.json",
+      "sha256": "74be27bf714b188effdde598e396eeff9a625fda64e25a5992702f0039615d8f"
+    },
+    {
+      "run": "p2_gated_research",
+      "backend": "CPU MuJoCo",
+      "samples": 9830400,
+      "seed0_worst": 1.375,
+      "objects": {
+        "ball": 1.5625,
+        "cube": 1.375,
+        "cylinder": 1.375
+      },
+      "source": "p2_gated_research_eval.json",
+      "sha256": "4ef9f44630537ac24cd8f1854ca38e3dc62d5b3033627aaab4855136dac54fc6"
+    }
+  ],
+  "interpretation": "Only a preliminary association between larger training budgets and better results. GPU1500 vsCPU400 also differs in backend/sim_dt, and cannot isolate training volume or architecture effects."
+}

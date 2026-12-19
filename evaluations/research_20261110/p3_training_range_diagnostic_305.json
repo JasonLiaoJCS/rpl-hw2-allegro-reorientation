@@ -1,0 +1,155 @@
+{
+  "conditions": [
+    {
+      "condition": "heavy",
+      "physical_values": [
+        1.5,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "goals": {
+        "teacher_true": 21.234375,
+        "teacher_nominal": 20.625,
+        "student_v2": 18.515625
+      },
+      "drop_rate": {
+        "teacher_true": 0.296875,
+        "teacher_nominal": 0.375,
+        "student_v2": 0.375
+      },
+      "true_minus_nominal": 0.609375,
+      "source": "p3_diag_heavy_305.json",
+      "sha256": "4ae0962398dea3879c15451e68ca36cb7ed6491440940b6e78143279afacf990"
+    },
+    {
+      "condition": "light",
+      "physical_values": [
+        0.5,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "goals": {
+        "teacher_true": 25.625,
+        "teacher_nominal": 24.15625,
+        "student_v2": 25.53125
+      },
+      "drop_rate": {
+        "teacher_true": 0.125,
+        "teacher_nominal": 0.15625,
+        "student_v2": 0.125
+      },
+      "true_minus_nominal": 1.46875,
+      "source": "p3_diag_light_305.json",
+      "sha256": "1eb9ce0a0db5e8a128b8895d07029ce938d28d2db84a06955dba80bb89664a4f"
+    },
+    {
+      "condition": "slippery",
+      "physical_values": [
+        1.0,
+        0.6,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "goals": {
+        "teacher_true": 20.21875,
+        "teacher_nominal": 22.375,
+        "student_v2": 20.71875
+      },
+      "drop_rate": {
+        "teacher_true": 0.421875,
+        "teacher_nominal": 0.21875,
+        "student_v2": 0.34375
+      },
+      "true_minus_nominal": -2.15625,
+      "source": "p3_diag_slippery_305.json",
+      "sha256": "cb58e31378db7a570fddebe4b0208fa3b88e13672afc08edcc43d6ef2e3aefb3"
+    },
+    {
+      "condition": "weak",
+      "physical_values": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ],
+      "goals": {
+        "teacher_true": 20.484375,
+        "teacher_nominal": 21.265625,
+        "student_v2": 21.796875
+      },
+      "drop_rate": {
+        "teacher_true": 0.125,
+        "teacher_nominal": 0.125,
+        "student_v2": 0.15625
+      },
+      "true_minus_nominal": -0.78125,
+      "source": "p3_diag_weak_305.json",
+      "sha256": "dd3b02e53618ca784b374f918c743d2946654fc133e7ee2d58f38fa98ced00e3"
+    },
+    {
+      "condition": "heavy_slippery",
+      "physical_values": [
+        1.5,
+        0.6,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "goals": {
+        "teacher_true": 19.421875,
+        "teacher_nominal": 17.03125,
+        "student_v2": 17.671875
+      },
+      "drop_rate": {
+        "teacher_true": 0.34375,
+        "teacher_nominal": 0.484375,
+        "student_v2": 0.390625
+      },
+      "true_minus_nominal": 2.390625,
+      "source": "p3_diag_heavy_slippery_305.json",
+      "sha256": "27461026de3edb8acf9655f8585e7fbc2d2704b77d614a28ddd4ed6b84e11b61"
+    },
+    {
+      "condition": "heavy_weak",
+      "physical_values": [
+        1.5,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ],
+      "goals": {
+        "teacher_true": 14.90625,
+        "teacher_nominal": 11.1875,
+        "student_v2": 14.90625
+      },
+      "drop_rate": {
+        "teacher_true": 0.359375,
+        "teacher_nominal": 0.71875,
+        "student_v2": 0.453125
+      },
+      "true_minus_nominal": 3.71875,
+      "source": "p3_diag_heavy_weak_305.json",
+      "sha256": "d8c0b9f0ea58ab3eb4c2b34d2aaaa37e1cb28177f4ad1cce9c83dd000c4f221b"
+    }
+  ],
+  "mean_true_minus_nominal": 0.875,
+  "student_mean_abs_distances": {
+    "teacher_true": 1.0625,
+    "teacher_nominal": 1.671875
+  },
+  "branch": "B",
+  "qualification": "Paired intervention on six pinned training-range conditions; no stress data."
+}

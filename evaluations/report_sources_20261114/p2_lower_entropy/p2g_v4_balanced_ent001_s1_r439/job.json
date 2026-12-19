@@ -1,0 +1,68 @@
+{
+  "name": "p2g_v4_balanced_ent001_s1_r439",
+  "args": [
+    "train-gpu",
+    "multi/yaw_absolute",
+    "--config",
+    "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_v4_balanced_ent001_s1/config_0_p2_v4_object_balanced.yaml",
+    "algo.seed=1",
+    "algo.algorithm.entropy_coef=0.001",
+    "algo.resume=true",
+    "algo.load_run=/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/github_repo/runs/research/p2g_v4_balanced_ent001_s1",
+    "algo.max_iterations=2501",
+    "training.log_dir=runs/research/p2g_v4_balanced_ent001_s1_r439"
+  ],
+  "run_args": [
+    "train-gpu",
+    "multi/yaw_absolute",
+    "--config",
+    "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_v4_balanced_ent001_s1_r439/config_0_config_0_p2_v4_object_balanced.yaml",
+    "algo.seed=1",
+    "algo.algorithm.entropy_coef=0.001",
+    "algo.resume=true",
+    "algo.load_run=/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/github_repo/runs/research/p2g_v4_balanced_ent001_s1",
+    "algo.max_iterations=2501",
+    "training.log_dir=runs/research/p2g_v4_balanced_ent001_s1_r439"
+  ],
+  "configs": [
+    {
+      "source": "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_v4_balanced_ent001_s1/config_0_p2_v4_object_balanced.yaml",
+      "copy": "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_v4_balanced_ent001_s1_r439/config_0_config_0_p2_v4_object_balanced.yaml",
+      "sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+    }
+  ],
+  "snapshot": "0996399c2bc161b3",
+  "git_head": "4730c4ccba1a58c020f81bbff65a85c67c4bf472",
+  "created": 1794535545.1584415,
+  "state": "finished",
+  "note": {
+    "resumed_from_job": "p2g_v4_balanced_ent001_s1",
+    "checkpoint": "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/github_repo/runs/research/p2g_v4_balanced_ent001_s1/model_500.pt",
+    "checkpoint_iteration": 500,
+    "target_iterations": 3001,
+    "code": "snapshot 0996399c2bc161b3 of job p2g_v4_balanced_ent001_s1",
+    "gpu_admission": {
+      "guard_owned": true,
+      "time": 1794535544.8581362,
+      "profile": {
+        "num_envs": 2048,
+        "estimated_peak_mib": 10240,
+        "exclusive": false,
+        "large_network": true
+      },
+      "memory": {
+        "total_mib": 24564.0,
+        "used_mib": 11764.0,
+        "free_mib": 12800.0
+      },
+      "reason": "memory and warmup checks passed (estimate, not a reservation)"
+    }
+  },
+  "supervisor_pid": 957933,
+  "supervisor_started": "24813077",
+  "child_pid": 957934,
+  "child_started": "24813095",
+  "started": 1794535545.3544502,
+  "exit_code": 0,
+  "ended": 1794546771.1850624
+}

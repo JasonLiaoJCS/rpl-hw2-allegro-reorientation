@@ -1,0 +1,93 @@
+{
+  "run_contract": {
+    "teacher_sha256": "9fae8b36136388a6d6b18f2c784d0c80d418eecd8eda06c57c9c92817e299674",
+    "implementation_scheme": "episode_disjoint_aggregate_v1",
+    "teacher_config_sha256": "5329367ce5d720d4f2bfdff314a5e6ab3ff9a7681bc66eb88950cf56cfb835e1",
+    "student_config_sha256": "5329367ce5d720d4f2bfdff314a5e6ab3ff9a7681bc66eb88950cf56cfb835e1",
+    "command": "dagger",
+    "rounds": 8,
+    "steps": 256,
+    "num_envs": 32,
+    "seed": 1,
+    "epochs": 30,
+    "batch_size": 1024,
+    "learning_rate": 0.0003,
+    "action_weight": 0.1,
+    "initial_student_sha256": null,
+    "action_target": "clipped"
+  },
+  "rounds_completed": [
+    {
+      "round": 0,
+      "checkpoint_sha256": "060b9c6617bf17b1e9092a823b515ad412421dd42e584f5258da1ba2d9a7296c"
+    },
+    {
+      "round": 1,
+      "checkpoint_sha256": "88fb027fcfb8859dc1409a2cfb22f0a406efb1fb7d6a3b22eedcbc5056d06cb1"
+    },
+    {
+      "round": 2,
+      "checkpoint_sha256": "b57e0992a2bb0f5f68a11aa4b690cd69b46a311070e7f1d6c0a8b413fffa6242"
+    },
+    {
+      "round": 3,
+      "checkpoint_sha256": "7abffd7d8aa8790f646492607ad21417928e29c3f69be99067a68af6b00f1bc4"
+    },
+    {
+      "round": 4,
+      "checkpoint_sha256": "ba667fa5140335bc8191ea1b1da0f13043e976d6df1716b9e882e9e0b2d60616"
+    },
+    {
+      "round": 5,
+      "checkpoint_sha256": "ee6531a9251790a7a75afc00608e3370e6e2344a768ab40e621103f62d9fc125"
+    },
+    {
+      "round": 6,
+      "checkpoint_sha256": "f6d97e3cb1dd888d8f50226e9183e09cd058d07cc60170786c00364b0af775ad"
+    },
+    {
+      "round": 7,
+      "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94"
+    }
+  ],
+  "job_args": [
+    "module",
+    "hw2_dexhand.student.distill",
+    "dagger",
+    "--cell",
+    "so3_absolute/ball",
+    "--teacher",
+    "models/p1_ball_v1.pt",
+    "--teacher-config",
+    "configs/selected/p1_ball_v1.yaml",
+    "--student-config",
+    "configs/selected/p1_ball_v1.yaml",
+    "--rounds",
+    "8",
+    "--steps",
+    "256",
+    "--num-envs",
+    "32",
+    "--epochs",
+    "30",
+    "--batch-size",
+    "1024",
+    "--device",
+    "cuda",
+    "--seed",
+    "1",
+    "--action-target",
+    "clipped",
+    "--output",
+    "runs/research/il_dagger_clipped_65536"
+  ],
+  "snapshot": "d9d7c8084f9f3fc4",
+  "git_head_at_launch": "a778e70c32dad35c50c854980f0ace84df2b9c07",
+  "elapsed_seconds": 259.1926691532135,
+  "archived_model": "models/il_ball_dagger_clipped_65536.pt",
+  "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94",
+  "fresh_samples": 65536,
+  "teacher_samples": 36864000,
+  "total_training_samples": 36929536,
+  "note": "Final-round best validation checkpoint, not task-score selection. Per-round logger time is not total run time. Raw/clipped DAgger policies visit different states."
+}

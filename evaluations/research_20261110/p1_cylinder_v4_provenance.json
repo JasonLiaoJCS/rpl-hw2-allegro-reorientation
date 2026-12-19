@@ -1,0 +1,112 @@
+{
+  "model": "models/p1_cylinder_v4.pt",
+  "model_sha256": "d22bed2ff474029fde34e4dda5cdea55a7dffb14e3cefcc9c503bf3244759366",
+  "config": "configs/selected/p1_cylinder_v4.yaml",
+  "config_sha256": "ba2a2f044f5c0767bea3bc5008c851b53353339d9efb9f6758f1587bca4c5ca4",
+  "source_checkpoint": "runs/research/p1c_cyl_v3_cpuft2_ent005/model_3897.pt",
+  "source_job": {
+    "name": "p1c_cyl_v3_cpuft2_ent005",
+    "args": [
+      "train",
+      "so3_absolute/cylinder",
+      "--config",
+      "configs/selected/p1_cylinder_v3.yaml",
+      "algo.resume=true",
+      "algo.load_run=models/p1_cylinder_v3.pt",
+      "algo.num_envs=256",
+      "algo.max_iterations=1200",
+      "algo.save_interval=100",
+      "algo.algorithm.learning_rate=0.0001",
+      "algo.algorithm.entropy_coef=0.005",
+      "training.device=cpu",
+      "training.log_dir=runs/research/p1c_cyl_v3_cpuft2_ent005"
+    ],
+    "run_args": [
+      "train",
+      "so3_absolute/cylinder",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v3_cpuft2_ent005/config_0_p1_cylinder_v3.yaml",
+      "algo.resume=true",
+      "algo.load_run=models/p1_cylinder_v3.pt",
+      "algo.num_envs=256",
+      "algo.max_iterations=1200",
+      "algo.save_interval=100",
+      "algo.algorithm.learning_rate=0.0001",
+      "algo.algorithm.entropy_coef=0.005",
+      "training.device=cpu",
+      "training.log_dir=runs/research/p1c_cyl_v3_cpuft2_ent005"
+    ],
+    "configs": [
+      {
+        "source": "configs/selected/p1_cylinder_v3.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v3_cpuft2_ent005/config_0_p1_cylinder_v3.yaml",
+        "sha256": "bff4b820e3d357575353d3137ebe885e15dd9c8f62f12c90a566b21c9c4ca40e"
+      }
+    ],
+    "snapshot": "0e751be9d48ffe60",
+    "git_head": "854d27d3392f8e5299a5066e00c08044b35943e0",
+    "created": 1794333771.6843548,
+    "state": "finished",
+    "supervisor_pid": 199672,
+    "supervisor_started": "4635729",
+    "child_pid": 199673,
+    "child_started": "4635737",
+    "started": 1794333771.7767096,
+    "exit_code": 0,
+    "ended": 1794337297.8154151
+  },
+  "parent": "models/p1_cylinder_v3.pt",
+  "parent_sha256": "c2a50bcb7f195daf14cfd796cc5ea2611014aebaef8ceb726569790b0c90a9a4",
+  "saved_iter": 3897,
+  "actual_total_interactions": 162201600,
+  "new_interactions_this_stage": 7372800,
+  "ancestry": "GPU v2 147456000 -> CPU v3 154828800 -> CPU v4 162201600",
+  "baked_training_overrides": [
+    "algo.resume=true",
+    "algo.load_run=models/p1_cylinder_v3.pt",
+    "algo.num_envs=256",
+    "algo.max_iterations=1200",
+    "algo.save_interval=100",
+    "algo.algorithm.learning_rate=0.0001",
+    "algo.algorithm.entropy_coef=0.005",
+    "training.device=cpu"
+  ],
+  "source_pinned_config_sha256": "bff4b820e3d357575353d3137ebe885e15dd9c8f62f12c90a566b21c9c4ca40e",
+  "selection_state": "validated_not_selected",
+  "decision": "Claude240, main mean/minimum slightly higher; all validation evidence must be reported without a robustness guarantee.",
+  "manifest_sha256": "01fbdfe5f3532fb6be7b2bf8184e2a264a0555e56750e00fa4a8f0555411a72c",
+  "rollback_directory": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/records/research_plan/before_cylinder_v4_240",
+  "video_review_sha256": "14ef1763dfc00189aa63e592c3882a7f0e44ccf2e2622b66875057cf173d25df",
+  "clean_seed0_metrics_equal": true,
+  "test_count": 70,
+  "test_log_sha256": "1a7f89dd8914c56726b52e03c966fe27bce53e73c3d573fa7dc6bcf13d3872de",
+  "full_grade": {
+    "path": "evaluations/research_20261110/grade_cylinder_v4_240/B11501015.json",
+    "sha256": "158feff0b0ad54791f95a84965a488fcf8a78bb243e97a7fb070eba4d2d1afa0",
+    "total_points": 15,
+    "max_points": 15
+  },
+  "unchanged_four_cell_metrics_equal_previous_grade": {
+    "so3_absolute/ball": true,
+    "so3_absolute/cube": true,
+    "multi/yaw_absolute": true,
+    "adapt/yaw_absolute/ball": true
+  },
+  "selected_for_submission": false,
+  "final_decision": "Claude244: keep v3; small main-grid gain did not reproduce on the predeclared supplemental grid.",
+  "restored_manifest_sha256": "c584349cbfe7394839714c9be48deb9f3a3130df7719158f5772b9b09b7596ea",
+  "candidate_grade_note": "full_grade validates the temporary v4 manifest, not the final restored v3 manifest",
+  "restored_grade": {
+    "path": "evaluations/research_20261110/grade_cylinder_v3_restored_240/B11501015.json",
+    "sha256": "6c3793180110f745f5c53519d5c8723adef5079457064b5c48d2bce192a3c497",
+    "total_points": 15,
+    "cylinder_seed0_goals": 6.625,
+    "all_five_metrics_equal_to_previous_grade": true
+  },
+  "restored_tests": {
+    "path": "evaluations/research_20261110/tests_240_restored.txt",
+    "sha256": "652ec6cef78d063ce66ce47132222963f87174d35037eb09448068296dff7fc5",
+    "passed": 70
+  },
+  "final_manifest_sha256": "c584349cbfe7394839714c9be48deb9f3a3130df7719158f5772b9b09b7596ea"
+}

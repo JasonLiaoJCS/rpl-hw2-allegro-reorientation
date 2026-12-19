@@ -1,0 +1,32 @@
+{
+ "rule": "replay-verified AND deepest hand-ball overlap <= 3 mm; cache = official x3 + demo (25%)",
+ "source": "../human_video_il/h1v3b_prepared",
+ "source_verified_sha256": "bfe5f7501a56173536f82a67d9896fb0b79a1959e0222a39e0ade48121ae352d",
+ "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+ "seed": 1,
+ "verified": 3480,
+ "kept": 3281,
+ "kept_fraction": 0.9428,
+ "overlap_mm_p5_25_50_75_95_all": [
+  0.54,
+  0.59,
+  0.83,
+  1.79,
+  3.08
+ ],
+ "overlap_mm_p5_25_50_75_95_kept": [
+  0.53,
+  0.59,
+  0.77,
+  1.62,
+  2.67
+ ],
+ "frac_overlap_gt_1mm": 0.4434,
+ "cache_rows": 40000,
+ "demo_rows": 10000,
+ "artifacts": {
+  "verified_states_le3mm.npy": "ff832c70931499a7cd875cdab2cd7f7fea7d6c2cb1379b2ff755dc270d08a6c2",
+  "reset_cache.npy": "90274a0488c89ff0f886236db0aed5b06bc0d44e97e7934f780fc524fa3263e8",
+  "overlap_mm.npy": "fbe5c9db099c55848d66261d369b295362b33a726e8fbf3650e16357777d2d51"
+ }
+}

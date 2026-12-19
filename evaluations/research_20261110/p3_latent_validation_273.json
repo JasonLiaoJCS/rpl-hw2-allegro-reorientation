@@ -1,0 +1,29 @@
+{
+  "roles": {
+    "yaw": {
+      "validation_records": 3109,
+      "train_records": 15323,
+      "latent_dims": 8,
+      "latent_mse": 0.5792906284332275,
+      "constant_train_fold_latent_mse": 0.5742276310920715,
+      "action_mse": 55.544700622558594,
+      "constant_context_action_mse": 57.306217193603516,
+      "final_round_data_sha256": "e03f8a82dc0fc64478717f2dbccc70f2451ea33690eab45b5cc40248021add50",
+      "student_artifact": "models/p3_rma_v2.pt",
+      "student_sha256": "df3d0d5c94c814836788d44a6a26fa5139744aebc1e47ec88d9108935ee47c66"
+    },
+    "so3": {
+      "validation_records": 2327,
+      "train_records": 16105,
+      "latent_dims": 8,
+      "latent_mse": 0.11602293699979782,
+      "constant_train_fold_latent_mse": 0.17913462221622467,
+      "action_mse": 6.217461109161377,
+      "constant_context_action_mse": 10.43990421295166,
+      "final_round_data_sha256": "cb5ae727e697105b46da386b921a60c88604b1216dcba6a45e78ab9fb01ca76f",
+      "student_artifact": "models/p3_so3_rma_seed1.pt",
+      "student_sha256": "12a905c0ba62f448a497f81eced158ffc15947f2e5e67f20685a779cb1178867"
+    }
+  },
+  "limits": "Existing final-round episode-separated validation, also used for checkpoint selection. No new collection, fitting, physics identification, or held-out policy performance inference."
+}

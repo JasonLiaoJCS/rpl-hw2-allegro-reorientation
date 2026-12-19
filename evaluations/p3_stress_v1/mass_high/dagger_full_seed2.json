@@ -1,0 +1,688 @@
+{
+  "role": "dagger_full_seed2",
+  "identity": {
+    "checkpoint": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/runs/research/p3g_dagger_full_seed2/adaptation/round_007/best.pt",
+    "checkpoint_sha256": "9295d8f58bd040a27fd6027c0dbe7ca664442c7143e96c559f6570aa51461bf4",
+    "config": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/evaluations/p3_stress_v1/configs/dagger_full_seed2.yaml",
+    "config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+    "allow_privileged": false
+  },
+  "seed": 1100,
+  "scenario_sha256": "5bfda8ee7c94c126c619d986b0da7b29577168198a042d3595b1ee47895fcc48",
+  "result": {
+    "cell": "adapt/yaw_absolute/ball @mass_high",
+    "checkpoint": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/runs/research/p3g_dagger_full_seed2/adaptation/round_007/best.pt",
+    "config": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/evaluations/p3_stress_v1/configs/dagger_full_seed2.yaml",
+    "metrics": {
+      "summary": {
+        "num_episodes": 64,
+        "goals_per_episode": 8.0625,
+        "goals_per_episode_std": 8.446291715895207,
+        "success_rate": 0.78125,
+        "drop_rate": 0.75,
+        "mean_episode_seconds": 10.0328125,
+        "mean_error_rad": 1.4575058090439201,
+        "goals_per_minute": 48.21678866220215,
+        "max_steps": 400,
+        "success_tolerance_rad": 0.4
+      },
+      "episodes": [
+        {
+          "round_index": 0,
+          "env_index": 0,
+          "goals_reached": 26,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 33,
+          "mean_error_rad": 1.4422749337553977,
+          "final_error_rad": 3.029214382171631
+        },
+        {
+          "round_index": 0,
+          "env_index": 1,
+          "goals_reached": 7,
+          "length": 206,
+          "dropped": true,
+          "first_goal_step": 46,
+          "mean_error_rad": 1.2494267952962987,
+          "final_error_rad": 3.135883331298828
+        },
+        {
+          "round_index": 0,
+          "env_index": 2,
+          "goals_reached": 0,
+          "length": 118,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 1.184053799863589,
+          "final_error_rad": 1.4952775239944458
+        },
+        {
+          "round_index": 0,
+          "env_index": 3,
+          "goals_reached": 22,
+          "length": 304,
+          "dropped": true,
+          "first_goal_step": 26,
+          "mean_error_rad": 1.5134162217084515,
+          "final_error_rad": 0.4802030920982361
+        },
+        {
+          "round_index": 0,
+          "env_index": 4,
+          "goals_reached": 2,
+          "length": 49,
+          "dropped": true,
+          "first_goal_step": 23,
+          "mean_error_rad": 1.314646662498007,
+          "final_error_rad": 0.6077874898910522
+        },
+        {
+          "round_index": 0,
+          "env_index": 5,
+          "goals_reached": 5,
+          "length": 337,
+          "dropped": true,
+          "first_goal_step": 22,
+          "mean_error_rad": 0.7618013738878403,
+          "final_error_rad": 0.6915542483329773
+        },
+        {
+          "round_index": 0,
+          "env_index": 6,
+          "goals_reached": 2,
+          "length": 45,
+          "dropped": true,
+          "first_goal_step": 17,
+          "mean_error_rad": 1.4248795078860388,
+          "final_error_rad": 2.2746682167053223
+        },
+        {
+          "round_index": 0,
+          "env_index": 7,
+          "goals_reached": 10,
+          "length": 244,
+          "dropped": true,
+          "first_goal_step": 25,
+          "mean_error_rad": 1.6859400914829286,
+          "final_error_rad": 2.075190544128418
+        },
+        {
+          "round_index": 0,
+          "env_index": 8,
+          "goals_reached": 27,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 29,
+          "mean_error_rad": 1.6492284924164415,
+          "final_error_rad": 2.258467674255371
+        },
+        {
+          "round_index": 0,
+          "env_index": 9,
+          "goals_reached": 21,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 14,
+          "mean_error_rad": 1.4947150601446628,
+          "final_error_rad": 1.4731236696243286
+        },
+        {
+          "round_index": 0,
+          "env_index": 10,
+          "goals_reached": 1,
+          "length": 55,
+          "dropped": true,
+          "first_goal_step": 28,
+          "mean_error_rad": 1.6419247296723452,
+          "final_error_rad": 2.3849592208862305
+        },
+        {
+          "round_index": 0,
+          "env_index": 11,
+          "goals_reached": 5,
+          "length": 199,
+          "dropped": true,
+          "first_goal_step": 27,
+          "mean_error_rad": 1.7750976609824292,
+          "final_error_rad": 0.9183607697486877
+        },
+        {
+          "round_index": 0,
+          "env_index": 12,
+          "goals_reached": 8,
+          "length": 123,
+          "dropped": true,
+          "first_goal_step": 24,
+          "mean_error_rad": 1.3104096973330024,
+          "final_error_rad": 0.5572754144668579
+        },
+        {
+          "round_index": 0,
+          "env_index": 13,
+          "goals_reached": 16,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 21,
+          "mean_error_rad": 0.8947732364013791,
+          "final_error_rad": 0.4167243540287018
+        },
+        {
+          "round_index": 0,
+          "env_index": 14,
+          "goals_reached": 2,
+          "length": 72,
+          "dropped": true,
+          "first_goal_step": 14,
+          "mean_error_rad": 1.668144470287694,
+          "final_error_rad": 0.538338303565979
+        },
+        {
+          "round_index": 0,
+          "env_index": 15,
+          "goals_reached": 8,
+          "length": 155,
+          "dropped": true,
+          "first_goal_step": 5,
+          "mean_error_rad": 1.650841722469176,
+          "final_error_rad": 0.7453000545501709
+        },
+        {
+          "round_index": 1,
+          "env_index": 0,
+          "goals_reached": 0,
+          "length": 44,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 1.7870189168236472,
+          "final_error_rad": 1.5660282373428345
+        },
+        {
+          "round_index": 1,
+          "env_index": 1,
+          "goals_reached": 1,
+          "length": 2,
+          "dropped": true,
+          "first_goal_step": 0,
+          "mean_error_rad": 0.7320478558540344,
+          "final_error_rad": 1.4640957117080688
+        },
+        {
+          "round_index": 1,
+          "env_index": 2,
+          "goals_reached": 7,
+          "length": 125,
+          "dropped": true,
+          "first_goal_step": 3,
+          "mean_error_rad": 1.665987478017807,
+          "final_error_rad": 1.0660425424575806
+        },
+        {
+          "round_index": 1,
+          "env_index": 3,
+          "goals_reached": 9,
+          "length": 194,
+          "dropped": true,
+          "first_goal_step": 7,
+          "mean_error_rad": 1.1202935620988768,
+          "final_error_rad": 0.47217869758605957
+        },
+        {
+          "round_index": 1,
+          "env_index": 4,
+          "goals_reached": 2,
+          "length": 91,
+          "dropped": true,
+          "first_goal_step": 0,
+          "mean_error_rad": 1.8065989525108548,
+          "final_error_rad": 0.7151156663894653
+        },
+        {
+          "round_index": 1,
+          "env_index": 5,
+          "goals_reached": 16,
+          "length": 304,
+          "dropped": true,
+          "first_goal_step": 35,
+          "mean_error_rad": 1.433373841211984,
+          "final_error_rad": 0.48478755354881287
+        },
+        {
+          "round_index": 1,
+          "env_index": 6,
+          "goals_reached": 0,
+          "length": 26,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 2.207726056759174,
+          "final_error_rad": 1.0876271724700928
+        },
+        {
+          "round_index": 1,
+          "env_index": 7,
+          "goals_reached": 16,
+          "length": 365,
+          "dropped": true,
+          "first_goal_step": 30,
+          "mean_error_rad": 1.5239917186025072,
+          "final_error_rad": 0.8308582305908203
+        },
+        {
+          "round_index": 1,
+          "env_index": 8,
+          "goals_reached": 8,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 2,
+          "mean_error_rad": 1.016601383537054,
+          "final_error_rad": 0.5620567798614502
+        },
+        {
+          "round_index": 1,
+          "env_index": 9,
+          "goals_reached": 6,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 31,
+          "mean_error_rad": 0.910238608494401,
+          "final_error_rad": 0.4131820499897003
+        },
+        {
+          "round_index": 1,
+          "env_index": 10,
+          "goals_reached": 1,
+          "length": 196,
+          "dropped": true,
+          "first_goal_step": 182,
+          "mean_error_rad": 1.0481114846711257,
+          "final_error_rad": 2.588649034500122
+        },
+        {
+          "round_index": 1,
+          "env_index": 11,
+          "goals_reached": 10,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 0,
+          "mean_error_rad": 1.0754341657087207,
+          "final_error_rad": 0.4170699715614319
+        },
+        {
+          "round_index": 1,
+          "env_index": 12,
+          "goals_reached": 1,
+          "length": 19,
+          "dropped": true,
+          "first_goal_step": 16,
+          "mean_error_rad": 1.1504547329325425,
+          "final_error_rad": 1.9650986194610596
+        },
+        {
+          "round_index": 1,
+          "env_index": 13,
+          "goals_reached": 19,
+          "length": 367,
+          "dropped": true,
+          "first_goal_step": 31,
+          "mean_error_rad": 1.3929365653270596,
+          "final_error_rad": 2.4254045486450195
+        },
+        {
+          "round_index": 1,
+          "env_index": 14,
+          "goals_reached": 21,
+          "length": 357,
+          "dropped": true,
+          "first_goal_step": 40,
+          "mean_error_rad": 1.639842903747612,
+          "final_error_rad": 3.090211868286133
+        },
+        {
+          "round_index": 1,
+          "env_index": 15,
+          "goals_reached": 0,
+          "length": 11,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 2.657690395008434,
+          "final_error_rad": 2.5709457397460938
+        },
+        {
+          "round_index": 2,
+          "env_index": 0,
+          "goals_reached": 25,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 0,
+          "mean_error_rad": 1.5826878269761802,
+          "final_error_rad": 2.0117788314819336
+        },
+        {
+          "round_index": 2,
+          "env_index": 1,
+          "goals_reached": 18,
+          "length": 291,
+          "dropped": true,
+          "first_goal_step": 9,
+          "mean_error_rad": 1.6270621430218424,
+          "final_error_rad": 3.103516101837158
+        },
+        {
+          "round_index": 2,
+          "env_index": 2,
+          "goals_reached": 9,
+          "length": 128,
+          "dropped": true,
+          "first_goal_step": 0,
+          "mean_error_rad": 1.461340687063057,
+          "final_error_rad": 0.9307612180709839
+        },
+        {
+          "round_index": 2,
+          "env_index": 3,
+          "goals_reached": 14,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 19,
+          "mean_error_rad": 1.522038680538535,
+          "final_error_rad": 0.5307928919792175
+        },
+        {
+          "round_index": 2,
+          "env_index": 4,
+          "goals_reached": 31,
+          "length": 356,
+          "dropped": true,
+          "first_goal_step": 0,
+          "mean_error_rad": 1.422524797384826,
+          "final_error_rad": 0.48546749353408813
+        },
+        {
+          "round_index": 2,
+          "env_index": 5,
+          "goals_reached": 13,
+          "length": 372,
+          "dropped": true,
+          "first_goal_step": 11,
+          "mean_error_rad": 1.440959297841595,
+          "final_error_rad": 2.262315273284912
+        },
+        {
+          "round_index": 2,
+          "env_index": 6,
+          "goals_reached": 0,
+          "length": 6,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 0.8414714137713114,
+          "final_error_rad": 1.0351735353469849
+        },
+        {
+          "round_index": 2,
+          "env_index": 7,
+          "goals_reached": 25,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 13,
+          "mean_error_rad": 1.3433289016783236,
+          "final_error_rad": 2.7292351722717285
+        },
+        {
+          "round_index": 2,
+          "env_index": 8,
+          "goals_reached": 2,
+          "length": 46,
+          "dropped": true,
+          "first_goal_step": 37,
+          "mean_error_rad": 2.0150587260723114,
+          "final_error_rad": 2.9070513248443604
+        },
+        {
+          "round_index": 2,
+          "env_index": 9,
+          "goals_reached": 0,
+          "length": 48,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 1.83758613653481,
+          "final_error_rad": 3.032001256942749
+        },
+        {
+          "round_index": 2,
+          "env_index": 10,
+          "goals_reached": 0,
+          "length": 75,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 2.5525237719217935,
+          "final_error_rad": 2.995208978652954
+        },
+        {
+          "round_index": 2,
+          "env_index": 11,
+          "goals_reached": 0,
+          "length": 3,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 1.6856860319773357,
+          "final_error_rad": 2.5559728145599365
+        },
+        {
+          "round_index": 2,
+          "env_index": 12,
+          "goals_reached": 12,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 79,
+          "mean_error_rad": 1.5484709540009498,
+          "final_error_rad": 0.5771661400794983
+        },
+        {
+          "round_index": 2,
+          "env_index": 13,
+          "goals_reached": 0,
+          "length": 32,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 0.870974182151258,
+          "final_error_rad": 0.6645652055740356
+        },
+        {
+          "round_index": 2,
+          "env_index": 14,
+          "goals_reached": 4,
+          "length": 62,
+          "dropped": true,
+          "first_goal_step": 0,
+          "mean_error_rad": 1.64490469184614,
+          "final_error_rad": 2.807915449142456
+        },
+        {
+          "round_index": 2,
+          "env_index": 15,
+          "goals_reached": 7,
+          "length": 181,
+          "dropped": true,
+          "first_goal_step": 0,
+          "mean_error_rad": 1.5653701327453002,
+          "final_error_rad": 2.534754753112793
+        },
+        {
+          "round_index": 3,
+          "env_index": 0,
+          "goals_reached": 1,
+          "length": 64,
+          "dropped": true,
+          "first_goal_step": 39,
+          "mean_error_rad": 1.765525912400335,
+          "final_error_rad": 2.0100362300872803
+        },
+        {
+          "round_index": 3,
+          "env_index": 1,
+          "goals_reached": 7,
+          "length": 120,
+          "dropped": true,
+          "first_goal_step": 7,
+          "mean_error_rad": 1.5188387592633565,
+          "final_error_rad": 1.967177391052246
+        },
+        {
+          "round_index": 3,
+          "env_index": 2,
+          "goals_reached": 0,
+          "length": 2,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 1.099357008934021,
+          "final_error_rad": 2.198714017868042
+        },
+        {
+          "round_index": 3,
+          "env_index": 3,
+          "goals_reached": 13,
+          "length": 330,
+          "dropped": true,
+          "first_goal_step": 48,
+          "mean_error_rad": 1.5606003635308958,
+          "final_error_rad": 0.43495985865592957
+        },
+        {
+          "round_index": 3,
+          "env_index": 4,
+          "goals_reached": 11,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 55,
+          "mean_error_rad": 1.237349112778902,
+          "final_error_rad": 0.45761391520500183
+        },
+        {
+          "round_index": 3,
+          "env_index": 5,
+          "goals_reached": 1,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 0,
+          "mean_error_rad": 0.5152049151808024,
+          "final_error_rad": 0.6893582344055176
+        },
+        {
+          "round_index": 3,
+          "env_index": 6,
+          "goals_reached": 0,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": null,
+          "mean_error_rad": 1.0238196408748628,
+          "final_error_rad": 0.6387139558792114
+        },
+        {
+          "round_index": 3,
+          "env_index": 7,
+          "goals_reached": 8,
+          "length": 100,
+          "dropped": true,
+          "first_goal_step": 24,
+          "mean_error_rad": 1.3337235260009765,
+          "final_error_rad": 1.388361930847168
+        },
+        {
+          "round_index": 3,
+          "env_index": 8,
+          "goals_reached": 1,
+          "length": 16,
+          "dropped": true,
+          "first_goal_step": 14,
+          "mean_error_rad": 1.0087197460234165,
+          "final_error_rad": 0.3669480085372925
+        },
+        {
+          "round_index": 3,
+          "env_index": 9,
+          "goals_reached": 0,
+          "length": 7,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 2.5690387657710483,
+          "final_error_rad": 3.0235562324523926
+        },
+        {
+          "round_index": 3,
+          "env_index": 10,
+          "goals_reached": 6,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 7,
+          "mean_error_rad": 0.7586563095450402,
+          "final_error_rad": 0.6370906233787537
+        },
+        {
+          "round_index": 3,
+          "env_index": 11,
+          "goals_reached": 0,
+          "length": 23,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 2.1912238027738487,
+          "final_error_rad": 0.50336754322052
+        },
+        {
+          "round_index": 3,
+          "env_index": 12,
+          "goals_reached": 2,
+          "length": 54,
+          "dropped": true,
+          "first_goal_step": 29,
+          "mean_error_rad": 1.5635664065678914,
+          "final_error_rad": 2.087825059890747
+        },
+        {
+          "round_index": 3,
+          "env_index": 13,
+          "goals_reached": 5,
+          "length": 114,
+          "dropped": true,
+          "first_goal_step": 28,
+          "mean_error_rad": 1.8753962327252354,
+          "final_error_rad": 2.068215847015381
+        },
+        {
+          "round_index": 3,
+          "env_index": 14,
+          "goals_reached": 22,
+          "length": 400,
+          "dropped": false,
+          "first_goal_step": 35,
+          "mean_error_rad": 1.544424229040742,
+          "final_error_rad": 2.553645372390747
+        },
+        {
+          "round_index": 3,
+          "env_index": 15,
+          "goals_reached": 0,
+          "length": 4,
+          "dropped": true,
+          "first_goal_step": null,
+          "mean_error_rad": 0.9230155944824219,
+          "final_error_rad": 1.170587420463562
+        }
+      ]
+    },
+    "score": {
+      "metric": "goals_per_episode",
+      "value": 8.0625,
+      "tier": 3,
+      "points": 3.0,
+      "max_points": 3.0,
+      "thresholds": [
+        5.0,
+        6.5,
+        8.0
+      ]
+    },
+    "warnings": [],
+    "error": null,
+    "seconds": 9.542029148999063
+  }
+}

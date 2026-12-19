@@ -1,0 +1,45 @@
+{
+  "complete_policy_grids": 15,
+  "official_source_files_checked": 75,
+  "independent_raw_episode_recalculation": true,
+  "matched_scratch_PPO": [
+    {
+      "training_seed": 1,
+      "checkpoint": "runs/research/ilv2_ppo_s1_262k/model_0.pt",
+      "sha256": "b89b230362a04344bc79e31f8a18b46c20b80a9187515ae1bc5d13a6bd949492",
+      "saved_iteration": 0,
+      "actual_interactions": 65536,
+      "five_finished_official_evals": true,
+      "actor_finite": true
+    },
+    {
+      "training_seed": 1,
+      "checkpoint": "runs/research/ilv2_ppo_s1_262k/model_3.pt",
+      "sha256": "ee2d009277c5045e771f124831c0414aff6f22d1a6418e44919c1b799b800388",
+      "saved_iteration": 3,
+      "actual_interactions": 262144,
+      "five_finished_official_evals": true,
+      "actor_finite": true
+    },
+    {
+      "training_seed": 2,
+      "checkpoint": "runs/research/ilv2_ppo_s2_262k/model_0.pt",
+      "sha256": "5873a3678bad7427ce36a1f26a4f4264834527003d4ad294b5543121a768af04",
+      "saved_iteration": 0,
+      "actual_interactions": 65536,
+      "five_finished_official_evals": true,
+      "actor_finite": true
+    },
+    {
+      "training_seed": 2,
+      "checkpoint": "runs/research/ilv2_ppo_s2_262k/model_3.pt",
+      "sha256": "a581b3c44ce7ca22ceafffa249c6319e1e59374906d33a839d3719fbc62c339f",
+      "saved_iteration": 3,
+      "actual_interactions": 262144,
+      "five_finished_official_evals": true,
+      "actor_finite": true
+    }
+  ],
+  "submission_sha256": "c584349cbfe7394839714c9be48deb9f3a3130df7719158f5772b9b09b7596ea",
+  "limits": "Read-only audit of finished data and local checkpoints. No new training or evaluation; no grade rerun. Two scratch training seeds and a single shared IL expert do not establish a broad algorithm ranking."
+}

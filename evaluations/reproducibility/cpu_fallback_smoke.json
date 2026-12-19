@@ -1,0 +1,27 @@
+{
+  "job": "cpu_fallback_p2_smoke_20261110",
+  "backend": "mujoco",
+  "learner": "cpu",
+  "source_checkpoint": "models/p2_v3.pt",
+  "source_sha256": "865a63b6a08a6c25a3467a1da0f58b04429112b8c7ab4ee2db64e327b2ff7481",
+  "output_checkpoint": "runs/research/cpu_fallback_p2_smoke_20261110/model_3000.pt",
+  "output_sha256": "96fd796acee5ab73b9aecc08bd1714e87693b69c1dc5a55e6c9f78e89fe467cb",
+  "added_steps": 768,
+  "normalizers": {
+    "actor_state_dict": {
+      "count_before": 147505152,
+      "count_after": 147505920,
+      "preserved_not_reset": true
+    },
+    "critic_state_dict": {
+      "count_before": 147505152,
+      "count_after": 147505920,
+      "preserved_not_reset": true
+    }
+  },
+  "official_source_noslip_iterations": 5,
+  "robot_asset_sha256": "612cabdbca68350514070a7e8f1a0c148cae05b0a22bb4ae5ee4aa836bdb0ec6",
+  "wall_time_sec": 9.124478977000763,
+  "training_loop_wall_time_sec": 1.3478097915649414,
+  "limits": "Only 2 iterations / 768 new steps: resume/save/finite checks, not a performance benchmark, score or proof of compliance if all GPU pretraining were disallowed."
+}

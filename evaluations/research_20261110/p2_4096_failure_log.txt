@@ -1,0 +1,3254 @@
+[train-gpu] mjwarp physics, assets /opt/hw2/mjwarp_assets/57b6933c084775e6
+/opt/hw2/UniLab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:713: UserWarning: MULTICCD is enabled, but the scene contains CCD pairs without multicontact support: [('CAPSULE', 'CYLINDER'), ('CYLINDER', 'BOX')]. At most 1 contact will be generated for these pairs.
+  warnings.warn(
+Warp 1.16.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.5
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4090" (24 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /home/user/.cache/warp/1.16.0
+[rank 0/1] Using device: cuda:0
+[experiment_tracking] Device resolution: learner cuda -> cuda:0
+Module mujoco_warp._src.smooth c4020f1 load on device 'cuda:0' took 17.06 ms  (cached)
+Module _nxn_broadphase__locals__kernel_83cd7aff 83cd7af load on device 'cuda:0' took 2.63 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_66f1113b 66f1113 load on device 'cuda:0' took 38.35 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_66f1113b 5dcce03 load on device 'cuda:0' took 6.95 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_087b1b27 087b1b2 load on device 'cuda:0' took 3.61 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_087b1b27 d9e69cb load on device 'cuda:0' took 3.44 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_4a6d3e6c 4a6d3e6 load on device 'cuda:0' took 6.72 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_4a6d3e6c 2dbc57f load on device 'cuda:0' took 15.30 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_0c5b67c1 0c5b67c load on device 'cuda:0' took 4.35 ms  (cached)
+Module mujoco_warp._src.constraint 36c8060 load on device 'cuda:0' took 1.12 ms  (cached)
+Module _friction_dof__locals__kernel_7cd24d9b 7cd24d9 load on device 'cuda:0' took 2.40 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_f0b85ba4 f0b85ba load on device 'cuda:0' took 1.39 ms  (cached)
+Module _efc_contact_init__locals__kernel_ea5f690f ea5f690 load on device 'cuda:0' took 1.08 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_87e96989 87e9698 load on device 'cuda:0' took 1.11 ms  (cached)
+Module _efc_contact_update__locals__kernel_56019adc 56019ad load on device 'cuda:0' took 1.09 ms  (cached)
+Module mujoco_warp._src.sensor de892d8 load on device 'cuda:0' took 6.89 ms  (cached)
+Module mujoco_warp._src.forward bfd9fb5 load on device 'cuda:0' took 3.45 ms  (cached)
+Module mujoco_warp._src.passive d8c18c6 load on device 'cuda:0' took 4.46 ms  (cached)
+Module mujoco_warp._src.forward b068ad6 load on device 'cuda:0' took 3.42 ms  (cached)
+Module _qfrc_smooth__locals__kernel_b98573a2 b98573a load on device 'cuda:0' took 1.37 ms  (cached)
+Module mujoco_warp._src.support ca784c5 load on device 'cuda:0' took 3.09 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_2671e245 5db8194 load on device 'cuda:0' took 1.67 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_2b75aeaa 964bbb9 load on device 'cuda:0' took 1.90 ms  (cached)
+Module _solve_init_dof__locals__kernel_43b50934 43b5093 load on device 'cuda:0' took 1.52 ms  (cached)
+Module mujoco_warp._src.solver 3a105a0 load on device 'cuda:0' took 6.97 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_2010c8e3 2010c8e load on device 'cuda:0' took 1.85 ms  (cached)
+Module mul_m_kernel__locals___mul_m_dc7994af dc7994a load on device 'cuda:0' took 1.69 ms  (cached)
+Module _update_constraint_efc__locals__kernel_64b75440 64b7544 load on device 'cuda:0' took 2.28 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_9de65e8f 9de65e8 load on device 'cuda:0' took 1.58 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_817148e6 817148e load on device 'cuda:0' took 1.47 ms  (cached)
+Module _update_gradient_grad__locals__kernel_00c9ca8d 00c9ca8 load on device 'cuda:0' took 1.24 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_474f4a87 474f4a8 load on device 'cuda:0' took 1.24 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_317c6322 317c632 load on device 'cuda:0' took 1.61 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_317c6322 79f35ed load on device 'cuda:0' took 1.26 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_e68d15ce 6b42c54 load on device 'cuda:0' took 266.07 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_1c8045ea 1c8045e load on device 'cuda:0' took 7.38 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_f6b17429 6ea5538 load on device 'cuda:0' took 2.73 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_fe5fcb03 fe5fcb0 load on device 'cuda:0' took 1.06 ms  (cached)
+Module reset_data__locals__reset_M_e5e6cdd0 e5e6cdd load on device 'cuda:0' took 0.83 ms  (cached)
+Module reset_data__locals__reset_mocap_9faa71ef 9faa71e load on device 'cuda:0' took 0.90 ms  (cached)
+Module reset_data__locals__reset_contact_7aad0792 7aad079 load on device 'cuda:0' took 1.03 ms  (cached)
+Module reset_data__locals__reset_sleep_4dc3e6fb 4dc3e6f load on device 'cuda:0' took 0.98 ms  (cached)
+Module reset_data__locals__reset_nworld_bb6e9693 bb6e969 load on device 'cuda:0' took 0.93 ms  (cached)
+Module _next_time_builder__locals___next_time_a67f49d6 a67f49d load on device 'cuda:0' took 1.28 ms  (cached)
+term: place_active_object set to None, skipping...
+term: alive set to None, skipping...
+term: action_rate set to None, skipping...
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=109, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=16, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=109, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Storing git diff for 'UniLab' in: runs/research/p2g_base_4096_long/git/UniLab.diff
+################################################################################
+[1m                           Learning iteration 0/1500                            [0m 
+
+                            Total steps: 98304 
+                       Steps per second: 20901 
+                        Collection time: 4.204s 
+                          Learning time: 0.499s 
+                        Mean value loss: 3.8242
+                    Mean surrogate loss: 0.0079
+                      Mean entropy loss: 22.7549
+                            Mean reward: 1.86
+                    Mean episode length: 9.64
+                        Mean action std: 1.00
+             Metrics/goal/goals_reached: 0.1449
+         Metrics/goal/orientation_error: 1.7805
+                   Metrics/goal/success: 0.0149
+           Episode_Termination/time_out: 6.3333
+     Episode_Termination/object_dropped: 209.1250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 4.70s
+                           Time elapsed: 00:00:04
+                                    ETA: 01:57:30
+
+################################################################################
+[1m                           Learning iteration 1/1500                            [0m 
+
+                            Total steps: 196608 
+                       Steps per second: 26907 
+                        Collection time: 3.328s 
+                          Learning time: 0.326s 
+                        Mean value loss: 2.2042
+                    Mean surrogate loss: -0.0015
+                      Mean entropy loss: 22.7833
+                            Mean reward: 1.48
+                    Mean episode length: 16.70
+                        Mean action std: 1.01
+             Metrics/goal/goals_reached: 0.1337
+         Metrics/goal/orientation_error: 1.8037
+                   Metrics/goal/success: 0.0058
+           Episode_Termination/time_out: 4.0833
+     Episode_Termination/object_dropped: 168.9167
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.65s
+                           Time elapsed: 00:00:08
+                                    ETA: 01:44:19
+
+################################################################################
+[1m                           Learning iteration 2/1500                            [0m 
+
+                            Total steps: 294912 
+                       Steps per second: 27936 
+                        Collection time: 3.271s 
+                          Learning time: 0.248s 
+                        Mean value loss: 2.1014
+                    Mean surrogate loss: -0.0014
+                      Mean entropy loss: 22.9358
+                            Mean reward: 2.10
+                    Mean episode length: 21.71
+                        Mean action std: 1.02
+             Metrics/goal/goals_reached: 0.1508
+         Metrics/goal/orientation_error: 1.7951
+                   Metrics/goal/success: 0.0080
+           Episode_Termination/time_out: 2.4583
+     Episode_Termination/object_dropped: 153.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.52s
+                           Time elapsed: 00:00:11
+                                    ETA: 01:38:45
+
+################################################################################
+[1m                           Learning iteration 3/1500                            [0m 
+
+                            Total steps: 393216 
+                       Steps per second: 28974 
+                        Collection time: 3.159s 
+                          Learning time: 0.234s 
+                        Mean value loss: 2.3260
+                    Mean surrogate loss: -0.0016
+                      Mean entropy loss: 23.1707
+                            Mean reward: 2.78
+                    Mean episode length: 26.33
+                        Mean action std: 1.04
+             Metrics/goal/goals_reached: 0.1600
+         Metrics/goal/orientation_error: 1.7759
+                   Metrics/goal/success: 0.0069
+           Episode_Termination/time_out: 1.7083
+     Episode_Termination/object_dropped: 137.8750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.39s
+                           Time elapsed: 00:00:15
+                                    ETA: 01:35:10
+
+################################################################################
+[1m                           Learning iteration 4/1500                            [0m 
+
+                            Total steps: 491520 
+                       Steps per second: 27809 
+                        Collection time: 3.217s 
+                          Learning time: 0.318s 
+                        Mean value loss: 2.3076
+                    Mean surrogate loss: -0.0012
+                      Mean entropy loss: 23.4283
+                            Mean reward: 2.84
+                    Mean episode length: 33.46
+                        Mean action std: 1.05
+             Metrics/goal/goals_reached: 0.1568
+         Metrics/goal/orientation_error: 1.8044
+                   Metrics/goal/success: 0.0070
+           Episode_Termination/time_out: 1.2500
+     Episode_Termination/object_dropped: 115.7917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.53s
+                           Time elapsed: 00:00:18
+                                    ETA: 01:33:42
+
+################################################################################
+[1m                           Learning iteration 5/1500                            [0m 
+
+                            Total steps: 589824 
+                       Steps per second: 28023 
+                        Collection time: 3.233s 
+                          Learning time: 0.274s 
+                        Mean value loss: 1.9761
+                    Mean surrogate loss: -0.0010
+                      Mean entropy loss: 23.6895
+                            Mean reward: 2.42
+                    Mean episode length: 28.75
+                        Mean action std: 1.07
+             Metrics/goal/goals_reached: 0.1582
+         Metrics/goal/orientation_error: 1.7443
+                   Metrics/goal/success: 0.0090
+           Episode_Termination/time_out: 0.6667
+     Episode_Termination/object_dropped: 109.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.51s
+                           Time elapsed: 00:00:22
+                                    ETA: 01:32:35
+
+################################################################################
+[1m                           Learning iteration 6/1500                            [0m 
+
+                            Total steps: 688128 
+                       Steps per second: 29036 
+                        Collection time: 3.091s 
+                          Learning time: 0.294s 
+                        Mean value loss: 2.1030
+                    Mean surrogate loss: -0.0002
+                      Mean entropy loss: 23.9732
+                            Mean reward: 4.21
+                    Mean episode length: 33.74
+                        Mean action std: 1.09
+             Metrics/goal/goals_reached: 0.1773
+         Metrics/goal/orientation_error: 1.7551
+                   Metrics/goal/success: 0.0113
+           Episode_Termination/time_out: 0.7917
+     Episode_Termination/object_dropped: 90.4583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.39s
+                           Time elapsed: 00:00:25
+                                    ETA: 01:31:20
+
+################################################################################
+[1m                           Learning iteration 7/1500                            [0m 
+
+                            Total steps: 786432 
+                       Steps per second: 26370 
+                        Collection time: 3.458s 
+                          Learning time: 0.270s 
+                        Mean value loss: 2.2585
+                    Mean surrogate loss: -0.0020
+                      Mean entropy loss: 24.1717
+                            Mean reward: 3.07
+                    Mean episode length: 35.34
+                        Mean action std: 1.10
+             Metrics/goal/goals_reached: 0.1751
+         Metrics/goal/orientation_error: 1.7369
+                   Metrics/goal/success: 0.0039
+           Episode_Termination/time_out: 0.5000
+     Episode_Termination/object_dropped: 68.6250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.73s
+                           Time elapsed: 00:00:29
+                                    ETA: 01:31:27
+
+################################################################################
+[1m                           Learning iteration 8/1500                            [0m 
+
+                            Total steps: 884736 
+                       Steps per second: 26892 
+                        Collection time: 3.422s 
+                          Learning time: 0.234s 
+                        Mean value loss: 1.8465
+                    Mean surrogate loss: -0.0018
+                      Mean entropy loss: 24.4042
+                            Mean reward: 3.36
+                    Mean episode length: 41.95
+                        Mean action std: 1.12
+             Metrics/goal/goals_reached: 0.1850
+         Metrics/goal/orientation_error: 1.7194
+                   Metrics/goal/success: 0.0053
+           Episode_Termination/time_out: 0.5000
+     Episode_Termination/object_dropped: 60.7917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.66s
+                           Time elapsed: 00:00:33
+                                    ETA: 01:31:20
+
+################################################################################
+[1m                           Learning iteration 9/1500                            [0m 
+
+                            Total steps: 983040 
+                       Steps per second: 26831 
+                        Collection time: 3.298s 
+                          Learning time: 0.366s 
+                        Mean value loss: 1.9117
+                    Mean surrogate loss: -0.0007
+                      Mean entropy loss: 24.6501
+                            Mean reward: 4.47
+                    Mean episode length: 52.97
+                        Mean action std: 1.14
+             Metrics/goal/goals_reached: 0.2174
+         Metrics/goal/orientation_error: 1.6871
+                   Metrics/goal/success: 0.0127
+           Episode_Termination/time_out: 0.2917
+     Episode_Termination/object_dropped: 44.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.66s
+                           Time elapsed: 00:00:36
+                                    ETA: 01:31:14
+
+################################################################################
+[1m                           Learning iteration 10/1500                           [0m 
+
+                            Total steps: 1081344 
+                       Steps per second: 27860 
+                        Collection time: 3.268s 
+                          Learning time: 0.260s 
+                        Mean value loss: 1.8425
+                    Mean surrogate loss: 0.0015
+                      Mean entropy loss: 24.9481
+                            Mean reward: 4.23
+                    Mean episode length: 62.42
+                        Mean action std: 1.16
+             Metrics/goal/goals_reached: 0.2003
+         Metrics/goal/orientation_error: 1.6432
+                   Metrics/goal/success: 0.0069
+           Episode_Termination/time_out: 0.4167
+     Episode_Termination/object_dropped: 39.0417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.53s
+                           Time elapsed: 00:00:40
+                                    ETA: 01:30:51
+
+################################################################################
+[1m                           Learning iteration 11/1500                           [0m 
+
+                            Total steps: 1179648 
+                       Steps per second: 27314 
+                        Collection time: 3.368s 
+                          Learning time: 0.231s 
+                        Mean value loss: 1.4344
+                    Mean surrogate loss: -0.0024
+                      Mean entropy loss: 25.1680
+                            Mean reward: 4.16
+                    Mean episode length: 72.32
+                        Mean action std: 1.18
+             Metrics/goal/goals_reached: 0.2449
+         Metrics/goal/orientation_error: 1.6531
+                   Metrics/goal/success: 0.0057
+           Episode_Termination/time_out: 0.2917
+     Episode_Termination/object_dropped: 33.0833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.60s
+                           Time elapsed: 00:00:43
+                                    ETA: 01:30:39
+
+################################################################################
+[1m                           Learning iteration 12/1500                           [0m 
+
+                            Total steps: 1277952 
+                       Steps per second: 27070 
+                        Collection time: 3.389s 
+                          Learning time: 0.242s 
+                        Mean value loss: 1.7388
+                    Mean surrogate loss: -0.0025
+                      Mean entropy loss: 25.4360
+                            Mean reward: 5.15
+                    Mean episode length: 85.57
+                        Mean action std: 1.19
+             Metrics/goal/goals_reached: 0.2682
+         Metrics/goal/orientation_error: 1.6414
+                   Metrics/goal/success: 0.0064
+           Episode_Termination/time_out: 0.2083
+     Episode_Termination/object_dropped: 25.0417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.63s
+                           Time elapsed: 00:00:47
+                                    ETA: 01:30:33
+
+################################################################################
+[1m                           Learning iteration 13/1500                           [0m 
+
+                            Total steps: 1376256 
+                       Steps per second: 26611 
+                        Collection time: 3.466s 
+                          Learning time: 0.228s 
+                        Mean value loss: 1.5881
+                    Mean surrogate loss: -0.0010
+                      Mean entropy loss: 25.7225
+                            Mean reward: 6.05
+                    Mean episode length: 91.20
+                        Mean action std: 1.22
+             Metrics/goal/goals_reached: 0.3117
+         Metrics/goal/orientation_error: 1.6505
+                   Metrics/goal/success: 0.0070
+           Episode_Termination/time_out: 0.2500
+     Episode_Termination/object_dropped: 21.6250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.69s
+                           Time elapsed: 00:00:51
+                                    ETA: 01:30:34
+
+################################################################################
+[1m                           Learning iteration 14/1500                           [0m 
+
+                            Total steps: 1474560 
+                       Steps per second: 24847 
+                        Collection time: 3.545s 
+                          Learning time: 0.411s 
+                        Mean value loss: 1.7299
+                    Mean surrogate loss: -0.0010
+                      Mean entropy loss: 25.9801
+                            Mean reward: 5.18
+                    Mean episode length: 107.23
+                        Mean action std: 1.24
+             Metrics/goal/goals_reached: 0.2976
+         Metrics/goal/orientation_error: 1.6586
+                   Metrics/goal/success: 0.0000
+           Episode_Termination/time_out: 0.2917
+     Episode_Termination/object_dropped: 19.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.96s
+                           Time elapsed: 00:00:55
+                                    ETA: 01:31:00
+
+################################################################################
+[1m                           Learning iteration 15/1500                           [0m 
+
+                            Total steps: 1572864 
+                       Steps per second: 25932 
+                        Collection time: 3.548s 
+                          Learning time: 0.243s 
+                        Mean value loss: 1.6554
+                    Mean surrogate loss: -0.0002
+                      Mean entropy loss: 26.3380
+                            Mean reward: 5.90
+                    Mean episode length: 131.60
+                        Mean action std: 1.27
+             Metrics/goal/goals_reached: 0.2857
+         Metrics/goal/orientation_error: 1.5993
+                   Metrics/goal/success: 0.0199
+           Episode_Termination/time_out: 0.1250
+     Episode_Termination/object_dropped: 15.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.79s
+                           Time elapsed: 00:00:58
+                                    ETA: 01:31:06
+
+################################################################################
+[1m                           Learning iteration 16/1500                           [0m 
+
+                            Total steps: 1671168 
+                       Steps per second: 26607 
+                        Collection time: 3.462s 
+                          Learning time: 0.233s 
+                        Mean value loss: 1.2011
+                    Mean surrogate loss: -0.0012
+                      Mean entropy loss: 26.6325
+                            Mean reward: 7.41
+                    Mean episode length: 143.19
+                        Mean action std: 1.29
+             Metrics/goal/goals_reached: 0.3218
+         Metrics/goal/orientation_error: 1.6707
+                   Metrics/goal/success: 0.0099
+           Episode_Termination/time_out: 0.6250
+     Episode_Termination/object_dropped: 15.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.69s
+                           Time elapsed: 00:01:02
+                                    ETA: 01:31:04
+
+################################################################################
+[1m                           Learning iteration 17/1500                           [0m 
+
+                            Total steps: 1769472 
+                       Steps per second: 25694 
+                        Collection time: 3.579s 
+                          Learning time: 0.246s 
+                        Mean value loss: 1.4678
+                    Mean surrogate loss: -0.0012
+                      Mean entropy loss: 26.9258
+                            Mean reward: 5.43
+                    Mean episode length: 131.48
+                        Mean action std: 1.31
+             Metrics/goal/goals_reached: 0.4152
+         Metrics/goal/orientation_error: 1.6540
+                   Metrics/goal/success: 0.0097
+           Episode_Termination/time_out: 2.0833
+     Episode_Termination/object_dropped: 15.0000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.83s
+                           Time elapsed: 00:01:06
+                                    ETA: 01:31:12
+
+################################################################################
+[1m                           Learning iteration 18/1500                           [0m 
+
+                            Total steps: 1867776 
+                       Steps per second: 25810 
+                        Collection time: 3.511s 
+                          Learning time: 0.298s 
+                        Mean value loss: 1.3128
+                    Mean surrogate loss: -0.0006
+                      Mean entropy loss: 27.2448
+                            Mean reward: 6.29
+                    Mean episode length: 168.03
+                        Mean action std: 1.34
+             Metrics/goal/goals_reached: 0.2857
+         Metrics/goal/orientation_error: 1.6981
+                   Metrics/goal/success: 0.0067
+           Episode_Termination/time_out: 2.8750
+     Episode_Termination/object_dropped: 14.6250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.81s
+                           Time elapsed: 00:01:10
+                                    ETA: 01:31:17
+
+################################################################################
+[1m                           Learning iteration 19/1500                           [0m 
+
+                            Total steps: 1966080 
+                       Steps per second: 26414 
+                        Collection time: 3.443s 
+                          Learning time: 0.278s 
+                        Mean value loss: 1.3764
+                    Mean surrogate loss: -0.0007
+                      Mean entropy loss: 27.5358
+                            Mean reward: 5.69
+                    Mean episode length: 187.87
+                        Mean action std: 1.36
+             Metrics/goal/goals_reached: 0.3234
+         Metrics/goal/orientation_error: 1.6462
+                   Metrics/goal/success: 0.0069
+           Episode_Termination/time_out: 4.4583
+     Episode_Termination/object_dropped: 14.2917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.72s
+                           Time elapsed: 00:01:13
+                                    ETA: 01:31:15
+
+################################################################################
+[1m                           Learning iteration 20/1500                           [0m 
+
+                            Total steps: 2064384 
+                       Steps per second: 25557 
+                        Collection time: 3.586s 
+                          Learning time: 0.260s 
+                        Mean value loss: 1.3893
+                    Mean surrogate loss: -0.0015
+                      Mean entropy loss: 27.8137
+                            Mean reward: 6.81
+                    Mean episode length: 172.41
+                        Mean action std: 1.39
+             Metrics/goal/goals_reached: 0.4256
+         Metrics/goal/orientation_error: 1.6881
+                   Metrics/goal/success: 0.0085
+           Episode_Termination/time_out: 6.2917
+     Episode_Termination/object_dropped: 15.2917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.85s
+                           Time elapsed: 00:01:17
+                                    ETA: 01:31:22
+
+################################################################################
+[1m                           Learning iteration 21/1500                           [0m 
+
+                            Total steps: 2162688 
+                       Steps per second: 26357 
+                        Collection time: 3.435s 
+                          Learning time: 0.294s 
+                        Mean value loss: 1.3899
+                    Mean surrogate loss: -0.0021
+                      Mean entropy loss: 28.1032
+                            Mean reward: 5.92
+                    Mean episode length: 217.56
+                        Mean action std: 1.41
+             Metrics/goal/goals_reached: 0.2831
+         Metrics/goal/orientation_error: 1.7094
+                   Metrics/goal/success: 0.0089
+           Episode_Termination/time_out: 8.0000
+     Episode_Termination/object_dropped: 14.6250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.73s
+                           Time elapsed: 00:01:21
+                                    ETA: 01:31:20
+
+################################################################################
+[1m                           Learning iteration 22/1500                           [0m 
+
+                            Total steps: 2260992 
+                       Steps per second: 26932 
+                        Collection time: 3.381s 
+                          Learning time: 0.269s 
+                        Mean value loss: 1.9157
+                    Mean surrogate loss: -0.0007
+                      Mean entropy loss: 28.3820
+                            Mean reward: 7.94
+                    Mean episode length: 233.99
+                        Mean action std: 1.44
+             Metrics/goal/goals_reached: 0.3507
+         Metrics/goal/orientation_error: 1.6392
+                   Metrics/goal/success: 0.0060
+           Episode_Termination/time_out: 10.0417
+     Episode_Termination/object_dropped: 17.0833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.65s
+                           Time elapsed: 00:01:25
+                                    ETA: 01:31:12
+
+################################################################################
+[1m                           Learning iteration 23/1500                           [0m 
+
+                            Total steps: 2359296 
+                       Steps per second: 25292 
+                        Collection time: 3.640s 
+                          Learning time: 0.247s 
+                        Mean value loss: 2.0408
+                    Mean surrogate loss: -0.0008
+                      Mean entropy loss: 28.6492
+                            Mean reward: 6.75
+                    Mean episode length: 171.74
+                        Mean action std: 1.46
+             Metrics/goal/goals_reached: 0.3574
+         Metrics/goal/orientation_error: 1.6304
+                   Metrics/goal/success: 0.0099
+           Episode_Termination/time_out: 9.4583
+     Episode_Termination/object_dropped: 16.4583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.89s
+                           Time elapsed: 00:01:29
+                                    ETA: 01:31:20
+
+################################################################################
+[1m                           Learning iteration 24/1500                           [0m 
+
+                            Total steps: 2457600 
+                       Steps per second: 26073 
+                        Collection time: 3.545s 
+                          Learning time: 0.225s 
+                        Mean value loss: 2.6636
+                    Mean surrogate loss: -0.0016
+                      Mean entropy loss: 28.9007
+                            Mean reward: 7.19
+                    Mean episode length: 204.08
+                        Mean action std: 1.49
+             Metrics/goal/goals_reached: 0.4179
+         Metrics/goal/orientation_error: 1.6356
+                   Metrics/goal/success: 0.0056
+           Episode_Termination/time_out: 9.4167
+     Episode_Termination/object_dropped: 17.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.77s
+                           Time elapsed: 00:01:32
+                                    ETA: 01:31:19
+
+################################################################################
+[1m                           Learning iteration 25/1500                           [0m 
+
+                            Total steps: 2555904 
+                       Steps per second: 26206 
+                        Collection time: 3.489s 
+                          Learning time: 0.262s 
+                        Mean value loss: 2.4805
+                    Mean surrogate loss: -0.0010
+                      Mean entropy loss: 29.1698
+                            Mean reward: 8.53
+                    Mean episode length: 177.06
+                        Mean action std: 1.51
+             Metrics/goal/goals_reached: 0.4622
+         Metrics/goal/orientation_error: 1.6167
+                   Metrics/goal/success: 0.0081
+           Episode_Termination/time_out: 9.3333
+     Episode_Termination/object_dropped: 18.7917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.75s
+                           Time elapsed: 00:01:36
+                                    ETA: 01:31:18
+
+################################################################################
+[1m                           Learning iteration 26/1500                           [0m 
+
+                            Total steps: 2654208 
+                       Steps per second: 26126 
+                        Collection time: 3.405s 
+                          Learning time: 0.358s 
+                        Mean value loss: 2.8920
+                    Mean surrogate loss: -0.0012
+                      Mean entropy loss: 29.3720
+                            Mean reward: 7.99
+                    Mean episode length: 176.52
+                        Mean action std: 1.53
+             Metrics/goal/goals_reached: 0.5031
+         Metrics/goal/orientation_error: 1.5384
+                   Metrics/goal/success: 0.0111
+           Episode_Termination/time_out: 8.4583
+     Episode_Termination/object_dropped: 21.0000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.76s
+                           Time elapsed: 00:01:40
+                                    ETA: 01:31:16
+
+################################################################################
+[1m                           Learning iteration 27/1500                           [0m 
+
+                            Total steps: 2752512 
+                       Steps per second: 27002 
+                        Collection time: 3.358s 
+                          Learning time: 0.282s 
+                        Mean value loss: 2.7452
+                    Mean surrogate loss: -0.0010
+                      Mean entropy loss: 29.6364
+                            Mean reward: 6.48
+                    Mean episode length: 141.18
+                        Mean action std: 1.55
+             Metrics/goal/goals_reached: 0.4762
+         Metrics/goal/orientation_error: 1.4812
+                   Metrics/goal/success: 0.0175
+           Episode_Termination/time_out: 7.2917
+     Episode_Termination/object_dropped: 21.3750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.64s
+                           Time elapsed: 00:01:44
+                                    ETA: 01:31:09
+
+################################################################################
+[1m                           Learning iteration 28/1500                           [0m 
+
+                            Total steps: 2850816 
+                       Steps per second: 26807 
+                        Collection time: 3.438s 
+                          Learning time: 0.229s 
+                        Mean value loss: 2.7979
+                    Mean surrogate loss: -0.0009
+                      Mean entropy loss: 29.8335
+                            Mean reward: 8.99
+                    Mean episode length: 135.86
+                        Mean action std: 1.57
+             Metrics/goal/goals_reached: 0.4632
+         Metrics/goal/orientation_error: 1.5099
+                   Metrics/goal/success: 0.0159
+           Episode_Termination/time_out: 6.9167
+     Episode_Termination/object_dropped: 25.4583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.67s
+                           Time elapsed: 00:01:47
+                                    ETA: 01:31:02
+
+################################################################################
+[1m                           Learning iteration 29/1500                           [0m 
+
+                            Total steps: 2949120 
+                       Steps per second: 27249 
+                        Collection time: 3.330s 
+                          Learning time: 0.278s 
+                        Mean value loss: 2.9264
+                    Mean surrogate loss: -0.0029
+                      Mean entropy loss: 30.0427
+                            Mean reward: 9.19
+                    Mean episode length: 135.79
+                        Mean action std: 1.59
+             Metrics/goal/goals_reached: 0.5448
+         Metrics/goal/orientation_error: 1.5147
+                   Metrics/goal/success: 0.0222
+           Episode_Termination/time_out: 4.8750
+     Episode_Termination/object_dropped: 22.0417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.61s
+                           Time elapsed: 00:01:51
+                                    ETA: 01:30:53
+
+################################################################################
+[1m                           Learning iteration 30/1500                           [0m 
+
+                            Total steps: 3047424 
+                       Steps per second: 26175 
+                        Collection time: 3.446s 
+                          Learning time: 0.310s 
+                        Mean value loss: 2.6140
+                    Mean surrogate loss: -0.0032
+                      Mean entropy loss: 30.2757
+                            Mean reward: 8.88
+                    Mean episode length: 138.81
+                        Mean action std: 1.61
+             Metrics/goal/goals_reached: 0.4853
+         Metrics/goal/orientation_error: 1.5465
+                   Metrics/goal/success: 0.0182
+           Episode_Termination/time_out: 4.8750
+     Episode_Termination/object_dropped: 21.8333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.76s
+                           Time elapsed: 00:01:55
+                                    ETA: 01:30:52
+
+################################################################################
+[1m                           Learning iteration 31/1500                           [0m 
+
+                            Total steps: 3145728 
+                       Steps per second: 25168 
+                        Collection time: 3.653s 
+                          Learning time: 0.253s 
+                        Mean value loss: 2.5118
+                    Mean surrogate loss: -0.0038
+                      Mean entropy loss: 30.4770
+                            Mean reward: 11.07
+                    Mean episode length: 145.97
+                        Mean action std: 1.63
+             Metrics/goal/goals_reached: 0.6146
+         Metrics/goal/orientation_error: 1.5683
+                   Metrics/goal/success: 0.0232
+           Episode_Termination/time_out: 3.5833
+     Episode_Termination/object_dropped: 21.0417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.91s
+                           Time elapsed: 00:01:58
+                                    ETA: 01:30:57
+
+################################################################################
+[1m                           Learning iteration 32/1500                           [0m 
+
+                            Total steps: 3244032 
+                       Steps per second: 24778 
+                        Collection time: 3.661s 
+                          Learning time: 0.306s 
+                        Mean value loss: 2.9098
+                    Mean surrogate loss: -0.0043
+                      Mean entropy loss: 30.6734
+                            Mean reward: 8.93
+                    Mean episode length: 106.50
+                        Mean action std: 1.66
+             Metrics/goal/goals_reached: 0.5679
+         Metrics/goal/orientation_error: 1.4674
+                   Metrics/goal/success: 0.0297
+           Episode_Termination/time_out: 3.3750
+     Episode_Termination/object_dropped: 21.6250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.97s
+                           Time elapsed: 00:02:02
+                                    ETA: 01:31:05
+
+################################################################################
+[1m                           Learning iteration 33/1500                           [0m 
+
+                            Total steps: 3342336 
+                       Steps per second: 25346 
+                        Collection time: 3.572s 
+                          Learning time: 0.306s 
+                        Mean value loss: 2.6125
+                    Mean surrogate loss: -0.0049
+                      Mean entropy loss: 30.8865
+                            Mean reward: 11.26
+                    Mean episode length: 156.27
+                        Mean action std: 1.68
+             Metrics/goal/goals_reached: 0.6334
+         Metrics/goal/orientation_error: 1.5028
+                   Metrics/goal/success: 0.0171
+           Episode_Termination/time_out: 4.0417
+     Episode_Termination/object_dropped: 20.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.88s
+                           Time elapsed: 00:02:06
+                                    ETA: 01:31:07
+
+################################################################################
+[1m                           Learning iteration 34/1500                           [0m 
+
+                            Total steps: 3440640 
+                       Steps per second: 24807 
+                        Collection time: 3.714s 
+                          Learning time: 0.249s 
+                        Mean value loss: 2.4078
+                    Mean surrogate loss: -0.0038
+                      Mean entropy loss: 31.0858
+                            Mean reward: 8.01
+                    Mean episode length: 147.55
+                        Mean action std: 1.70
+             Metrics/goal/goals_reached: 0.6125
+         Metrics/goal/orientation_error: 1.5309
+                   Metrics/goal/success: 0.0291
+           Episode_Termination/time_out: 3.8333
+     Episode_Termination/object_dropped: 18.4167
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.96s
+                           Time elapsed: 00:02:10
+                                    ETA: 01:31:13
+
+################################################################################
+[1m                           Learning iteration 35/1500                           [0m 
+
+                            Total steps: 3538944 
+                       Steps per second: 24883 
+                        Collection time: 3.692s 
+                          Learning time: 0.258s 
+                        Mean value loss: 2.3120
+                    Mean surrogate loss: -0.0050
+                      Mean entropy loss: 31.2609
+                            Mean reward: 8.73
+                    Mean episode length: 150.02
+                        Mean action std: 1.72
+             Metrics/goal/goals_reached: 0.6141
+         Metrics/goal/orientation_error: 1.5111
+                   Metrics/goal/success: 0.0166
+           Episode_Termination/time_out: 4.0000
+     Episode_Termination/object_dropped: 18.9167
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.95s
+                           Time elapsed: 00:02:14
+                                    ETA: 01:31:18
+
+################################################################################
+[1m                           Learning iteration 36/1500                           [0m 
+
+                            Total steps: 3637248 
+                       Steps per second: 24958 
+                        Collection time: 3.598s 
+                          Learning time: 0.341s 
+                        Mean value loss: 2.3692
+                    Mean surrogate loss: -0.0066
+                      Mean entropy loss: 31.4570
+                            Mean reward: 5.68
+                    Mean episode length: 169.40
+                        Mean action std: 1.74
+             Metrics/goal/goals_reached: 0.5347
+         Metrics/goal/orientation_error: 1.4823
+                   Metrics/goal/success: 0.0118
+           Episode_Termination/time_out: 5.4583
+     Episode_Termination/object_dropped: 18.7083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.94s
+                           Time elapsed: 00:02:18
+                                    ETA: 01:31:22
+
+################################################################################
+[1m                           Learning iteration 37/1500                           [0m 
+
+                            Total steps: 3735552 
+                       Steps per second: 24478 
+                        Collection time: 3.729s 
+                          Learning time: 0.287s 
+                        Mean value loss: 2.1817
+                    Mean surrogate loss: -0.0057
+                      Mean entropy loss: 31.6801
+                            Mean reward: 12.20
+                    Mean episode length: 192.56
+                        Mean action std: 1.76
+             Metrics/goal/goals_reached: 0.6380
+         Metrics/goal/orientation_error: 1.5315
+                   Metrics/goal/success: 0.0071
+           Episode_Termination/time_out: 5.8750
+     Episode_Termination/object_dropped: 18.2083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 4.02s
+                           Time elapsed: 00:02:22
+                                    ETA: 01:31:29
+
+################################################################################
+[1m                           Learning iteration 38/1500                           [0m 
+
+                            Total steps: 3833856 
+                       Steps per second: 24983 
+                        Collection time: 3.668s 
+                          Learning time: 0.267s 
+                        Mean value loss: 2.3666
+                    Mean surrogate loss: -0.0061
+                      Mean entropy loss: 31.8895
+                            Mean reward: 12.80
+                    Mean episode length: 182.18
+                        Mean action std: 1.79
+             Metrics/goal/goals_reached: 0.6354
+         Metrics/goal/orientation_error: 1.4522
+                   Metrics/goal/success: 0.0255
+           Episode_Termination/time_out: 6.2500
+     Episode_Termination/object_dropped: 19.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.93s
+                           Time elapsed: 00:02:26
+                                    ETA: 01:31:32
+
+################################################################################
+[1m                           Learning iteration 39/1500                           [0m 
+
+                            Total steps: 3932160 
+                       Steps per second: 25900 
+                        Collection time: 3.541s 
+                          Learning time: 0.254s 
+                        Mean value loss: 2.3969
+                    Mean surrogate loss: -0.0068
+                      Mean entropy loss: 32.0754
+                            Mean reward: 11.00
+                    Mean episode length: 176.17
+                        Mean action std: 1.81
+             Metrics/goal/goals_reached: 0.6645
+         Metrics/goal/orientation_error: 1.4605
+                   Metrics/goal/success: 0.0094
+           Episode_Termination/time_out: 6.8333
+     Episode_Termination/object_dropped: 19.0833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.80s
+                           Time elapsed: 00:02:30
+                                    ETA: 01:31:30
+
+################################################################################
+[1m                           Learning iteration 40/1500                           [0m 
+
+                            Total steps: 4030464 
+                       Steps per second: 25483 
+                        Collection time: 3.595s 
+                          Learning time: 0.262s 
+                        Mean value loss: 2.3061
+                    Mean surrogate loss: -0.0062
+                      Mean entropy loss: 32.2541
+                            Mean reward: 10.35
+                    Mean episode length: 178.13
+                        Mean action std: 1.83
+             Metrics/goal/goals_reached: 0.7013
+         Metrics/goal/orientation_error: 1.4575
+                   Metrics/goal/success: 0.0301
+           Episode_Termination/time_out: 5.4167
+     Episode_Termination/object_dropped: 17.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.86s
+                           Time elapsed: 00:02:34
+                                    ETA: 01:31:29
+
+################################################################################
+[1m                           Learning iteration 41/1500                           [0m 
+
+                            Total steps: 4128768 
+                       Steps per second: 26247 
+                        Collection time: 3.507s 
+                          Learning time: 0.239s 
+                        Mean value loss: 2.4954
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 32.4470
+                            Mean reward: 13.32
+                    Mean episode length: 216.85
+                        Mean action std: 1.85
+             Metrics/goal/goals_reached: 0.7088
+         Metrics/goal/orientation_error: 1.4733
+                   Metrics/goal/success: 0.0204
+           Episode_Termination/time_out: 7.0000
+     Episode_Termination/object_dropped: 19.8333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.75s
+                           Time elapsed: 00:02:38
+                                    ETA: 01:31:25
+
+################################################################################
+[1m                           Learning iteration 42/1500                           [0m 
+
+                            Total steps: 4227072 
+                       Steps per second: 25796 
+                        Collection time: 3.587s 
+                          Learning time: 0.224s 
+                        Mean value loss: 2.4095
+                    Mean surrogate loss: -0.0078
+                      Mean entropy loss: 32.6215
+                            Mean reward: 13.50
+                    Mean episode length: 191.42
+                        Mean action std: 1.87
+             Metrics/goal/goals_reached: 0.7560
+         Metrics/goal/orientation_error: 1.4670
+                   Metrics/goal/success: 0.0114
+           Episode_Termination/time_out: 4.9167
+     Episode_Termination/object_dropped: 18.7500
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.81s
+                           Time elapsed: 00:02:41
+                                    ETA: 01:31:23
+
+################################################################################
+[1m                           Learning iteration 43/1500                           [0m 
+
+                            Total steps: 4325376 
+                       Steps per second: 26476 
+                        Collection time: 3.454s 
+                          Learning time: 0.259s 
+                        Mean value loss: 2.6912
+                    Mean surrogate loss: -0.0076
+                      Mean entropy loss: 32.7903
+                            Mean reward: 10.65
+                    Mean episode length: 188.44
+                        Mean action std: 1.89
+             Metrics/goal/goals_reached: 0.7414
+         Metrics/goal/orientation_error: 1.4520
+                   Metrics/goal/success: 0.0211
+           Episode_Termination/time_out: 5.6667
+     Episode_Termination/object_dropped: 17.1250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.71s
+                           Time elapsed: 00:02:45
+                                    ETA: 01:31:17
+Warning: EPA horizon = 24 isn't large enough.
+
+################################################################################
+[1m                           Learning iteration 44/1500                           [0m 
+
+                            Total steps: 4423680 
+                       Steps per second: 33607 
+                        Collection time: 2.803s 
+                          Learning time: 0.122s 
+                        Mean value loss: 2.6678
+                    Mean surrogate loss: -0.0076
+                      Mean entropy loss: 32.9530
+                            Mean reward: 10.02
+                    Mean episode length: 184.62
+                        Mean action std: 1.91
+             Metrics/goal/goals_reached: 0.7281
+         Metrics/goal/orientation_error: 1.4994
+                   Metrics/goal/success: 0.0351
+           Episode_Termination/time_out: 5.4583
+     Episode_Termination/object_dropped: 18.2917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.93s
+                           Time elapsed: 00:02:48
+                                    ETA: 01:30:46
+
+################################################################################
+[1m                           Learning iteration 45/1500                           [0m 
+
+                            Total steps: 4521984 
+                       Steps per second: 42234 
+                        Collection time: 2.214s 
+                          Learning time: 0.114s 
+                        Mean value loss: 2.5337
+                    Mean surrogate loss: -0.0084
+                      Mean entropy loss: 33.1296
+                            Mean reward: 13.85
+                    Mean episode length: 161.20
+                        Mean action std: 1.93
+             Metrics/goal/goals_reached: 0.7366
+         Metrics/goal/orientation_error: 1.4832
+                   Metrics/goal/success: 0.0173
+           Episode_Termination/time_out: 5.2500
+     Episode_Termination/object_dropped: 16.2500
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.33s
+                           Time elapsed: 00:02:50
+                                    ETA: 01:29:58
+
+################################################################################
+[1m                           Learning iteration 46/1500                           [0m 
+
+                            Total steps: 4620288 
+                       Steps per second: 39826 
+                        Collection time: 2.295s 
+                          Learning time: 0.173s 
+                        Mean value loss: 2.7259
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: 33.2612
+                            Mean reward: 12.42
+                    Mean episode length: 191.17
+                        Mean action std: 1.94
+             Metrics/goal/goals_reached: 0.8515
+         Metrics/goal/orientation_error: 1.4410
+                   Metrics/goal/success: 0.0243
+           Episode_Termination/time_out: 5.2917
+     Episode_Termination/object_dropped: 15.0417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.47s
+                           Time elapsed: 00:02:53
+                                    ETA: 01:29:16
+
+################################################################################
+[1m                           Learning iteration 47/1500                           [0m 
+
+                            Total steps: 4718592 
+                       Steps per second: 36910 
+                        Collection time: 2.503s 
+                          Learning time: 0.161s 
+                        Mean value loss: 2.6687
+                    Mean surrogate loss: -0.0068
+                      Mean entropy loss: 33.4447
+                            Mean reward: 12.95
+                    Mean episode length: 184.01
+                        Mean action std: 1.97
+             Metrics/goal/goals_reached: 0.8058
+         Metrics/goal/orientation_error: 1.4578
+                   Metrics/goal/success: 0.0348
+           Episode_Termination/time_out: 4.5417
+     Episode_Termination/object_dropped: 15.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.66s
+                           Time elapsed: 00:02:55
+                                    ETA: 01:28:41
+
+################################################################################
+[1m                           Learning iteration 48/1500                           [0m 
+
+                            Total steps: 4816896 
+                       Steps per second: 33528 
+                        Collection time: 2.740s 
+                          Learning time: 0.192s 
+                        Mean value loss: 2.8852
+                    Mean surrogate loss: -0.0088
+                      Mean entropy loss: 33.6087
+                            Mean reward: 11.77
+                    Mean episode length: 200.05
+                        Mean action std: 1.98
+             Metrics/goal/goals_reached: 0.8841
+         Metrics/goal/orientation_error: 1.4909
+                   Metrics/goal/success: 0.0337
+           Episode_Termination/time_out: 4.7917
+     Episode_Termination/object_dropped: 14.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.93s
+                           Time elapsed: 00:02:58
+                                    ETA: 01:28:16
+
+################################################################################
+[1m                           Learning iteration 49/1500                           [0m 
+
+                            Total steps: 4915200 
+                       Steps per second: 34640 
+                        Collection time: 2.647s 
+                          Learning time: 0.190s 
+                        Mean value loss: 2.9507
+                    Mean surrogate loss: -0.0076
+                      Mean entropy loss: 33.7580
+                            Mean reward: 13.23
+                    Mean episode length: 190.10
+                        Mean action std: 2.01
+             Metrics/goal/goals_reached: 0.9437
+         Metrics/goal/orientation_error: 1.5163
+                   Metrics/goal/success: 0.0193
+           Episode_Termination/time_out: 4.7500
+     Episode_Termination/object_dropped: 12.6667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.84s
+                           Time elapsed: 00:03:01
+                                    ETA: 01:27:49
+
+################################################################################
+[1m                           Learning iteration 50/1500                           [0m 
+
+                            Total steps: 5013504 
+                       Steps per second: 33437 
+                        Collection time: 2.725s 
+                          Learning time: 0.215s 
+                        Mean value loss: 2.5652
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: 33.9345
+                            Mean reward: 14.06
+                    Mean episode length: 204.41
+                        Mean action std: 2.02
+             Metrics/goal/goals_reached: 0.9634
+         Metrics/goal/orientation_error: 1.5180
+                   Metrics/goal/success: 0.0139
+           Episode_Termination/time_out: 4.9167
+     Episode_Termination/object_dropped: 12.7500
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.94s
+                           Time elapsed: 00:03:04
+                                    ETA: 01:27:25
+
+################################################################################
+[1m                           Learning iteration 51/1500                           [0m 
+
+                            Total steps: 5111808 
+                       Steps per second: 33922 
+                        Collection time: 2.666s 
+                          Learning time: 0.232s 
+                        Mean value loss: 2.3859
+                    Mean surrogate loss: -0.0108
+                      Mean entropy loss: 34.0372
+                            Mean reward: 10.71
+                    Mean episode length: 190.40
+                        Mean action std: 2.04
+             Metrics/goal/goals_reached: 0.8087
+         Metrics/goal/orientation_error: 1.4600
+                   Metrics/goal/success: 0.0136
+           Episode_Termination/time_out: 4.4583
+     Episode_Termination/object_dropped: 12.6667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.90s
+                           Time elapsed: 00:03:07
+                                    ETA: 01:27:01
+
+################################################################################
+[1m                           Learning iteration 52/1500                           [0m 
+
+                            Total steps: 5210112 
+                       Steps per second: 32015 
+                        Collection time: 2.835s 
+                          Learning time: 0.236s 
+                        Mean value loss: 2.5146
+                    Mean surrogate loss: -0.0085
+                      Mean entropy loss: 34.2090
+                            Mean reward: 13.26
+                    Mean episode length: 220.18
+                        Mean action std: 2.06
+             Metrics/goal/goals_reached: 0.8495
+         Metrics/goal/orientation_error: 1.5247
+                   Metrics/goal/success: 0.0210
+           Episode_Termination/time_out: 5.8750
+     Episode_Termination/object_dropped: 12.8750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.07s
+                           Time elapsed: 00:03:10
+                                    ETA: 01:26:43
+
+################################################################################
+[1m                           Learning iteration 53/1500                           [0m 
+
+                            Total steps: 5308416 
+                       Steps per second: 30721 
+                        Collection time: 2.937s 
+                          Learning time: 0.262s 
+                        Mean value loss: 2.1886
+                    Mean surrogate loss: -0.0104
+                      Mean entropy loss: 34.3464
+                            Mean reward: 13.34
+                    Mean episode length: 215.27
+                        Mean action std: 2.08
+             Metrics/goal/goals_reached: 0.8792
+         Metrics/goal/orientation_error: 1.5409
+                   Metrics/goal/success: 0.0115
+           Episode_Termination/time_out: 5.7500
+     Episode_Termination/object_dropped: 12.7500
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.20s
+                           Time elapsed: 00:03:13
+                                    ETA: 01:26:29
+
+################################################################################
+[1m                           Learning iteration 54/1500                           [0m 
+
+                            Total steps: 5406720 
+                       Steps per second: 32650 
+                        Collection time: 2.838s 
+                          Learning time: 0.172s 
+                        Mean value loss: 2.2875
+                    Mean surrogate loss: -0.0072
+                      Mean entropy loss: 34.5564
+                            Mean reward: 15.61
+                    Mean episode length: 243.45
+                        Mean action std: 2.11
+             Metrics/goal/goals_reached: 0.9940
+         Metrics/goal/orientation_error: 1.5207
+                   Metrics/goal/success: 0.0207
+           Episode_Termination/time_out: 5.7917
+     Episode_Termination/object_dropped: 11.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.01s
+                           Time elapsed: 00:03:16
+                                    ETA: 01:26:10
+
+################################################################################
+[1m                           Learning iteration 55/1500                           [0m 
+
+                            Total steps: 5505024 
+                       Steps per second: 35976 
+                        Collection time: 2.579s 
+                          Learning time: 0.153s 
+                        Mean value loss: 2.6031
+                    Mean surrogate loss: -0.0079
+                      Mean entropy loss: 34.7464
+                            Mean reward: 13.54
+                    Mean episode length: 228.65
+                        Mean action std: 2.13
+             Metrics/goal/goals_reached: 0.8771
+         Metrics/goal/orientation_error: 1.6088
+                   Metrics/goal/success: 0.0168
+           Episode_Termination/time_out: 6.5833
+     Episode_Termination/object_dropped: 10.3750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.73s
+                           Time elapsed: 00:03:19
+                                    ETA: 01:25:45
+
+################################################################################
+[1m                           Learning iteration 56/1500                           [0m 
+
+                            Total steps: 5603328 
+                       Steps per second: 31287 
+                        Collection time: 3.030s 
+                          Learning time: 0.112s 
+                        Mean value loss: 2.1518
+                    Mean surrogate loss: -0.0095
+                      Mean entropy loss: 34.8915
+                            Mean reward: 18.37
+                    Mean episode length: 253.11
+                        Mean action std: 2.15
+             Metrics/goal/goals_reached: 0.9537
+         Metrics/goal/orientation_error: 1.5692
+                   Metrics/goal/success: 0.0116
+           Episode_Termination/time_out: 7.5000
+     Episode_Termination/object_dropped: 9.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.14s
+                           Time elapsed: 00:03:22
+                                    ETA: 01:25:31
+
+################################################################################
+[1m                           Learning iteration 57/1500                           [0m 
+
+                            Total steps: 5701632 
+                       Steps per second: 32792 
+                        Collection time: 2.847s 
+                          Learning time: 0.151s 
+                        Mean value loss: 1.8752
+                    Mean surrogate loss: -0.0098
+                      Mean entropy loss: 35.0532
+                            Mean reward: 15.47
+                    Mean episode length: 272.57
+                        Mean action std: 2.17
+             Metrics/goal/goals_reached: 0.9873
+         Metrics/goal/orientation_error: 1.6161
+                   Metrics/goal/success: 0.0167
+           Episode_Termination/time_out: 7.4167
+     Episode_Termination/object_dropped: 9.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.00s
+                           Time elapsed: 00:03:25
+                                    ETA: 01:25:13
+
+################################################################################
+[1m                           Learning iteration 58/1500                           [0m 
+
+                            Total steps: 5799936 
+                       Steps per second: 31631 
+                        Collection time: 2.952s 
+                          Learning time: 0.156s 
+                        Mean value loss: 2.2313
+                    Mean surrogate loss: -0.0082
+                      Mean entropy loss: 35.2149
+                            Mean reward: 13.43
+                    Mean episode length: 230.65
+                        Mean action std: 2.20
+             Metrics/goal/goals_reached: 0.9525
+         Metrics/goal/orientation_error: 1.5480
+                   Metrics/goal/success: 0.0138
+           Episode_Termination/time_out: 8.6667
+     Episode_Termination/object_dropped: 11.3333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.11s
+                           Time elapsed: 00:03:28
+                                    ETA: 01:24:59
+
+################################################################################
+[1m                           Learning iteration 59/1500                           [0m 
+
+                            Total steps: 5898240 
+                       Steps per second: 33872 
+                        Collection time: 2.734s 
+                          Learning time: 0.169s 
+                        Mean value loss: 2.7122
+                    Mean surrogate loss: -0.0084
+                      Mean entropy loss: 35.3742
+                            Mean reward: 19.28
+                    Mean episode length: 218.15
+                        Mean action std: 2.22
+             Metrics/goal/goals_reached: 0.9067
+         Metrics/goal/orientation_error: 1.5323
+                   Metrics/goal/success: 0.0162
+           Episode_Termination/time_out: 6.8750
+     Episode_Termination/object_dropped: 10.3333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.90s
+                           Time elapsed: 00:03:31
+                                    ETA: 01:24:40
+
+################################################################################
+[1m                           Learning iteration 60/1500                           [0m 
+
+                            Total steps: 5996544 
+                       Steps per second: 31750 
+                        Collection time: 2.933s 
+                          Learning time: 0.163s 
+                        Mean value loss: 2.5812
+                    Mean surrogate loss: -0.0085
+                      Mean entropy loss: 35.5237
+                            Mean reward: 16.32
+                    Mean episode length: 256.09
+                        Mean action std: 2.24
+             Metrics/goal/goals_reached: 0.9216
+         Metrics/goal/orientation_error: 1.5724
+                   Metrics/goal/success: 0.0144
+           Episode_Termination/time_out: 9.0417
+     Episode_Termination/object_dropped: 10.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.10s
+                           Time elapsed: 00:03:34
+                                    ETA: 01:24:26
+
+################################################################################
+[1m                           Learning iteration 61/1500                           [0m 
+
+                            Total steps: 6094848 
+                       Steps per second: 30728 
+                        Collection time: 3.032s 
+                          Learning time: 0.167s 
+                        Mean value loss: 2.4708
+                    Mean surrogate loss: -0.0087
+                      Mean entropy loss: 35.6618
+                            Mean reward: 15.35
+                    Mean episode length: 246.42
+                        Mean action std: 2.26
+             Metrics/goal/goals_reached: 0.9753
+         Metrics/goal/orientation_error: 1.5115
+                   Metrics/goal/success: 0.0091
+           Episode_Termination/time_out: 7.6250
+     Episode_Termination/object_dropped: 10.7917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.20s
+                           Time elapsed: 00:03:37
+                                    ETA: 01:24:15
+
+################################################################################
+[1m                           Learning iteration 62/1500                           [0m 
+
+                            Total steps: 6193152 
+                       Steps per second: 32601 
+                        Collection time: 2.886s 
+                          Learning time: 0.129s 
+                        Mean value loss: 2.9592
+                    Mean surrogate loss: -0.0079
+                      Mean entropy loss: 35.7977
+                            Mean reward: 18.05
+                    Mean episode length: 253.13
+                        Mean action std: 2.28
+             Metrics/goal/goals_reached: 1.0199
+         Metrics/goal/orientation_error: 1.4947
+                   Metrics/goal/success: 0.0127
+           Episode_Termination/time_out: 7.4167
+     Episode_Termination/object_dropped: 9.7917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.02s
+                           Time elapsed: 00:03:41
+                                    ETA: 01:24:00
+
+################################################################################
+[1m                           Learning iteration 63/1500                           [0m 
+
+                            Total steps: 6291456 
+                       Steps per second: 32901 
+                        Collection time: 2.819s 
+                          Learning time: 0.168s 
+                        Mean value loss: 3.1242
+                    Mean surrogate loss: -0.0078
+                      Mean entropy loss: 35.9489
+                            Mean reward: 16.14
+                    Mean episode length: 228.48
+                        Mean action std: 2.30
+             Metrics/goal/goals_reached: 0.8446
+         Metrics/goal/orientation_error: 1.4274
+                   Metrics/goal/success: 0.0152
+           Episode_Termination/time_out: 6.3333
+     Episode_Termination/object_dropped: 11.8750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.99s
+                           Time elapsed: 00:03:43
+                                    ETA: 01:23:45
+
+################################################################################
+[1m                           Learning iteration 64/1500                           [0m 
+
+                            Total steps: 6389760 
+                       Steps per second: 33412 
+                        Collection time: 2.782s 
+                          Learning time: 0.161s 
+                        Mean value loss: 2.9825
+                    Mean surrogate loss: -0.0101
+                      Mean entropy loss: 36.0962
+                            Mean reward: 18.07
+                    Mean episode length: 241.94
+                        Mean action std: 2.32
+             Metrics/goal/goals_reached: 0.9932
+         Metrics/goal/orientation_error: 1.4343
+                   Metrics/goal/success: 0.0308
+           Episode_Termination/time_out: 6.7083
+     Episode_Termination/object_dropped: 11.0000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.94s
+                           Time elapsed: 00:03:46
+                                    ETA: 01:23:29
+
+################################################################################
+[1m                           Learning iteration 65/1500                           [0m 
+
+                            Total steps: 6488064 
+                       Steps per second: 31525 
+                        Collection time: 2.933s 
+                          Learning time: 0.186s 
+                        Mean value loss: 3.0054
+                    Mean surrogate loss: -0.0080
+                      Mean entropy loss: 36.2680
+                            Mean reward: 17.30
+                    Mean episode length: 234.58
+                        Mean action std: 2.34
+             Metrics/goal/goals_reached: 1.0143
+         Metrics/goal/orientation_error: 1.5214
+                   Metrics/goal/success: 0.0150
+           Episode_Termination/time_out: 6.6667
+     Episode_Termination/object_dropped: 12.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.12s
+                           Time elapsed: 00:03:50
+                                    ETA: 01:23:18
+
+################################################################################
+[1m                           Learning iteration 66/1500                           [0m 
+
+                            Total steps: 6586368 
+                       Steps per second: 35194 
+                        Collection time: 2.656s 
+                          Learning time: 0.137s 
+                        Mean value loss: 2.9572
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 36.3866
+                            Mean reward: 18.48
+                    Mean episode length: 225.14
+                        Mean action std: 2.36
+             Metrics/goal/goals_reached: 0.9485
+         Metrics/goal/orientation_error: 1.4327
+                   Metrics/goal/success: 0.0260
+           Episode_Termination/time_out: 4.9583
+     Episode_Termination/object_dropped: 12.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.79s
+                           Time elapsed: 00:03:52
+                                    ETA: 01:23:00
+
+################################################################################
+[1m                           Learning iteration 67/1500                           [0m 
+
+                            Total steps: 6684672 
+                       Steps per second: 29457 
+                        Collection time: 3.158s 
+                          Learning time: 0.179s 
+                        Mean value loss: 2.9036
+                    Mean surrogate loss: -0.0111
+                      Mean entropy loss: 36.5289
+                            Mean reward: 15.02
+                    Mean episode length: 204.63
+                        Mean action std: 2.39
+             Metrics/goal/goals_reached: 1.1101
+         Metrics/goal/orientation_error: 1.3876
+                   Metrics/goal/success: 0.0259
+           Episode_Termination/time_out: 6.7500
+     Episode_Termination/object_dropped: 11.2917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.34s
+                           Time elapsed: 00:03:56
+                                    ETA: 01:22:53
+
+################################################################################
+[1m                           Learning iteration 68/1500                           [0m 
+
+                            Total steps: 6782976 
+                       Steps per second: 32283 
+                        Collection time: 2.881s 
+                          Learning time: 0.165s 
+                        Mean value loss: 3.2665
+                    Mean surrogate loss: -0.0101
+                      Mean entropy loss: 36.6852
+                            Mean reward: 18.13
+                    Mean episode length: 212.72
+                        Mean action std: 2.41
+             Metrics/goal/goals_reached: 1.0884
+         Metrics/goal/orientation_error: 1.3431
+                   Metrics/goal/success: 0.0234
+           Episode_Termination/time_out: 5.2917
+     Episode_Termination/object_dropped: 12.0000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.05s
+                           Time elapsed: 00:03:59
+                                    ETA: 01:22:41
+
+################################################################################
+[1m                           Learning iteration 69/1500                           [0m 
+
+                            Total steps: 6881280 
+                       Steps per second: 30997 
+                        Collection time: 3.005s 
+                          Learning time: 0.167s 
+                        Mean value loss: 3.0891
+                    Mean surrogate loss: -0.0109
+                      Mean entropy loss: 36.8182
+                            Mean reward: 16.67
+                    Mean episode length: 231.62
+                        Mean action std: 2.43
+             Metrics/goal/goals_reached: 1.0033
+         Metrics/goal/orientation_error: 1.3999
+                   Metrics/goal/success: 0.0279
+           Episode_Termination/time_out: 7.1250
+     Episode_Termination/object_dropped: 12.7083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.17s
+                           Time elapsed: 00:04:02
+                                    ETA: 01:22:31
+
+################################################################################
+[1m                           Learning iteration 70/1500                           [0m 
+
+                            Total steps: 6979584 
+                       Steps per second: 34231 
+                        Collection time: 2.695s 
+                          Learning time: 0.177s 
+                        Mean value loss: 3.9230
+                    Mean surrogate loss: -0.0099
+                      Mean entropy loss: 36.9644
+                            Mean reward: 17.84
+                    Mean episode length: 216.53
+                        Mean action std: 2.45
+             Metrics/goal/goals_reached: 1.1477
+         Metrics/goal/orientation_error: 1.4414
+                   Metrics/goal/success: 0.0283
+           Episode_Termination/time_out: 7.0833
+     Episode_Termination/object_dropped: 13.3750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.87s
+                           Time elapsed: 00:04:05
+                                    ETA: 01:22:16
+
+################################################################################
+[1m                           Learning iteration 71/1500                           [0m 
+
+                            Total steps: 7077888 
+                       Steps per second: 30260 
+                        Collection time: 3.114s 
+                          Learning time: 0.135s 
+                        Mean value loss: 3.6434
+                    Mean surrogate loss: -0.0126
+                      Mean entropy loss: 37.0714
+                            Mean reward: 19.44
+                    Mean episode length: 208.06
+                        Mean action std: 2.46
+             Metrics/goal/goals_reached: 1.1145
+         Metrics/goal/orientation_error: 1.4074
+                   Metrics/goal/success: 0.0159
+           Episode_Termination/time_out: 6.4583
+     Episode_Termination/object_dropped: 12.0833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.25s
+                           Time elapsed: 00:04:08
+                                    ETA: 01:22:08
+
+################################################################################
+[1m                           Learning iteration 72/1500                           [0m 
+
+                            Total steps: 7176192 
+                       Steps per second: 32029 
+                        Collection time: 2.886s 
+                          Learning time: 0.184s 
+                        Mean value loss: 3.1917
+                    Mean surrogate loss: -0.0128
+                      Mean entropy loss: 37.1959
+                            Mean reward: 17.86
+                    Mean episode length: 221.09
+                        Mean action std: 2.48
+             Metrics/goal/goals_reached: 1.0992
+         Metrics/goal/orientation_error: 1.4101
+                   Metrics/goal/success: 0.0163
+           Episode_Termination/time_out: 6.5417
+     Episode_Termination/object_dropped: 13.1250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.07s
+                           Time elapsed: 00:04:11
+                                    ETA: 01:21:58
+
+################################################################################
+[1m                           Learning iteration 73/1500                           [0m 
+
+                            Total steps: 7274496 
+                       Steps per second: 32564 
+                        Collection time: 2.865s 
+                          Learning time: 0.154s 
+                        Mean value loss: 3.5537
+                    Mean surrogate loss: -0.0113
+                      Mean entropy loss: 37.3128
+                            Mean reward: 20.81
+                    Mean episode length: 217.19
+                        Mean action std: 2.50
+             Metrics/goal/goals_reached: 1.0928
+         Metrics/goal/orientation_error: 1.4309
+                   Metrics/goal/success: 0.0281
+           Episode_Termination/time_out: 6.6667
+     Episode_Termination/object_dropped: 13.6667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.02s
+                           Time elapsed: 00:04:14
+                                    ETA: 01:21:46
+
+################################################################################
+[1m                           Learning iteration 74/1500                           [0m 
+
+                            Total steps: 7372800 
+                       Steps per second: 34721 
+                        Collection time: 2.657s 
+                          Learning time: 0.175s 
+                        Mean value loss: 3.5249
+                    Mean surrogate loss: -0.0117
+                      Mean entropy loss: 37.4516
+                            Mean reward: 16.88
+                    Mean episode length: 241.38
+                        Mean action std: 2.53
+             Metrics/goal/goals_reached: 1.0912
+         Metrics/goal/orientation_error: 1.4402
+                   Metrics/goal/success: 0.0195
+           Episode_Termination/time_out: 6.9167
+     Episode_Termination/object_dropped: 11.4167
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.83s
+                           Time elapsed: 00:04:17
+                                    ETA: 01:21:31
+
+################################################################################
+[1m                           Learning iteration 75/1500                           [0m 
+
+                            Total steps: 7471104 
+                       Steps per second: 31662 
+                        Collection time: 2.940s 
+                          Learning time: 0.165s 
+                        Mean value loss: 3.4082
+                    Mean surrogate loss: -0.0107
+                      Mean entropy loss: 37.5959
+                            Mean reward: 16.43
+                    Mean episode length: 209.89
+                        Mean action std: 2.55
+             Metrics/goal/goals_reached: 1.0217
+         Metrics/goal/orientation_error: 1.4526
+                   Metrics/goal/success: 0.0217
+           Episode_Termination/time_out: 5.9583
+     Episode_Termination/object_dropped: 12.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.10s
+                           Time elapsed: 00:04:20
+                                    ETA: 01:21:21
+
+################################################################################
+[1m                           Learning iteration 76/1500                           [0m 
+
+                            Total steps: 7569408 
+                       Steps per second: 31628 
+                        Collection time: 2.932s 
+                          Learning time: 0.177s 
+                        Mean value loss: 3.2054
+                    Mean surrogate loss: -0.0125
+                      Mean entropy loss: 37.7372
+                            Mean reward: 16.24
+                    Mean episode length: 213.09
+                        Mean action std: 2.57
+             Metrics/goal/goals_reached: 1.0576
+         Metrics/goal/orientation_error: 1.4294
+                   Metrics/goal/success: 0.0142
+           Episode_Termination/time_out: 6.9167
+     Episode_Termination/object_dropped: 12.5417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.11s
+                           Time elapsed: 00:04:23
+                                    ETA: 01:21:12
+
+################################################################################
+[1m                           Learning iteration 77/1500                           [0m 
+
+                            Total steps: 7667712 
+                       Steps per second: 32539 
+                        Collection time: 2.856s 
+                          Learning time: 0.165s 
+                        Mean value loss: 3.8117
+                    Mean surrogate loss: -0.0132
+                      Mean entropy loss: 37.8444
+                            Mean reward: 19.52
+                    Mean episode length: 231.47
+                        Mean action std: 2.59
+             Metrics/goal/goals_reached: 0.9867
+         Metrics/goal/orientation_error: 1.4082
+                   Metrics/goal/success: 0.0153
+           Episode_Termination/time_out: 7.4167
+     Episode_Termination/object_dropped: 12.9583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.02s
+                           Time elapsed: 00:04:26
+                                    ETA: 01:21:01
+
+################################################################################
+[1m                           Learning iteration 78/1500                           [0m 
+
+                            Total steps: 7766016 
+                       Steps per second: 34452 
+                        Collection time: 2.683s 
+                          Learning time: 0.170s 
+                        Mean value loss: 3.8127
+                    Mean surrogate loss: -0.0122
+                      Mean entropy loss: 37.9733
+                            Mean reward: 18.72
+                    Mean episode length: 198.71
+                        Mean action std: 2.60
+             Metrics/goal/goals_reached: 1.2240
+         Metrics/goal/orientation_error: 1.4564
+                   Metrics/goal/success: 0.0131
+           Episode_Termination/time_out: 5.6250
+     Episode_Termination/object_dropped: 13.6250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.85s
+                           Time elapsed: 00:04:29
+                                    ETA: 01:20:48
+
+################################################################################
+[1m                           Learning iteration 79/1500                           [0m 
+
+                            Total steps: 7864320 
+                       Steps per second: 31924 
+                        Collection time: 2.918s 
+                          Learning time: 0.162s 
+                        Mean value loss: 4.0283
+                    Mean surrogate loss: -0.0115
+                      Mean entropy loss: 38.0762
+                            Mean reward: 18.06
+                    Mean episode length: 222.55
+                        Mean action std: 2.62
+             Metrics/goal/goals_reached: 1.1678
+         Metrics/goal/orientation_error: 1.4566
+                   Metrics/goal/success: 0.0158
+           Episode_Termination/time_out: 5.9583
+     Episode_Termination/object_dropped: 11.9167
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.08s
+                           Time elapsed: 00:04:32
+                                    ETA: 01:20:38
+
+################################################################################
+[1m                           Learning iteration 80/1500                           [0m 
+
+                            Total steps: 7962624 
+                       Steps per second: 32177 
+                        Collection time: 2.894s 
+                          Learning time: 0.161s 
+                        Mean value loss: 3.8186
+                    Mean surrogate loss: -0.0126
+                      Mean entropy loss: 38.1908
+                            Mean reward: 15.91
+                    Mean episode length: 192.58
+                        Mean action std: 2.64
+             Metrics/goal/goals_reached: 1.0245
+         Metrics/goal/orientation_error: 1.3951
+                   Metrics/goal/success: 0.0217
+           Episode_Termination/time_out: 5.2083
+     Episode_Termination/object_dropped: 13.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.06s
+                           Time elapsed: 00:04:35
+                                    ETA: 01:20:29
+
+################################################################################
+[1m                           Learning iteration 81/1500                           [0m 
+
+                            Total steps: 8060928 
+                       Steps per second: 34259 
+                        Collection time: 2.744s 
+                          Learning time: 0.126s 
+                        Mean value loss: 4.7109
+                    Mean surrogate loss: -0.0117
+                      Mean entropy loss: 38.3079
+                            Mean reward: 23.16
+                    Mean episode length: 206.36
+                        Mean action std: 2.66
+             Metrics/goal/goals_reached: 1.2854
+         Metrics/goal/orientation_error: 1.4258
+                   Metrics/goal/success: 0.0315
+           Episode_Termination/time_out: 5.6667
+     Episode_Termination/object_dropped: 12.6667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.87s
+                           Time elapsed: 00:04:38
+                                    ETA: 01:20:16
+
+################################################################################
+[1m                           Learning iteration 82/1500                           [0m 
+
+                            Total steps: 8159232 
+                       Steps per second: 30653 
+                        Collection time: 3.039s 
+                          Learning time: 0.168s 
+                        Mean value loss: 3.9560
+                    Mean surrogate loss: -0.0109
+                      Mean entropy loss: 38.4503
+                            Mean reward: 19.68
+                    Mean episode length: 209.26
+                        Mean action std: 2.69
+             Metrics/goal/goals_reached: 1.1570
+         Metrics/goal/orientation_error: 1.4366
+                   Metrics/goal/success: 0.0243
+           Episode_Termination/time_out: 5.7083
+     Episode_Termination/object_dropped: 12.8333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.21s
+                           Time elapsed: 00:04:41
+                                    ETA: 01:20:09
+
+################################################################################
+[1m                           Learning iteration 83/1500                           [0m 
+
+                            Total steps: 8257536 
+                       Steps per second: 37485 
+                        Collection time: 2.471s 
+                          Learning time: 0.152s 
+                        Mean value loss: 3.9756
+                    Mean surrogate loss: -0.0116
+                      Mean entropy loss: 38.5674
+                            Mean reward: 19.09
+                    Mean episode length: 215.64
+                        Mean action std: 2.70
+             Metrics/goal/goals_reached: 1.1789
+         Metrics/goal/orientation_error: 1.4440
+                   Metrics/goal/success: 0.0379
+           Episode_Termination/time_out: 5.3750
+     Episode_Termination/object_dropped: 13.0833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.62s
+                           Time elapsed: 00:04:44
+                                    ETA: 01:19:53
+
+################################################################################
+[1m                           Learning iteration 84/1500                           [0m 
+
+                            Total steps: 8355840 
+                       Steps per second: 38659 
+                        Collection time: 2.383s 
+                          Learning time: 0.159s 
+                        Mean value loss: 4.1214
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 38.6658
+                            Mean reward: 24.30
+                    Mean episode length: 218.77
+                        Mean action std: 2.72
+             Metrics/goal/goals_reached: 1.2546
+         Metrics/goal/orientation_error: 1.3907
+                   Metrics/goal/success: 0.0181
+           Episode_Termination/time_out: 6.3750
+     Episode_Termination/object_dropped: 11.3333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.54s
+                           Time elapsed: 00:04:46
+                                    ETA: 01:19:36
+
+################################################################################
+[1m                           Learning iteration 85/1500                           [0m 
+
+                            Total steps: 8454144 
+                       Steps per second: 38360 
+                        Collection time: 2.419s 
+                          Learning time: 0.144s 
+                        Mean value loss: 3.7894
+                    Mean surrogate loss: -0.0104
+                      Mean entropy loss: 38.7842
+                            Mean reward: 17.66
+                    Mean episode length: 202.26
+                        Mean action std: 2.74
+             Metrics/goal/goals_reached: 1.2245
+         Metrics/goal/orientation_error: 1.4606
+                   Metrics/goal/success: 0.0113
+           Episode_Termination/time_out: 5.6667
+     Episode_Termination/object_dropped: 12.2083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.56s
+                           Time elapsed: 00:04:49
+                                    ETA: 01:19:19
+
+################################################################################
+[1m                           Learning iteration 86/1500                           [0m 
+
+                            Total steps: 8552448 
+                       Steps per second: 40770 
+                        Collection time: 2.252s 
+                          Learning time: 0.159s 
+                        Mean value loss: 3.4250
+                    Mean surrogate loss: -0.0116
+                      Mean entropy loss: 38.8797
+                            Mean reward: 16.83
+                    Mean episode length: 225.02
+                        Mean action std: 2.76
+             Metrics/goal/goals_reached: 1.2868
+         Metrics/goal/orientation_error: 1.5160
+                   Metrics/goal/success: 0.0172
+           Episode_Termination/time_out: 6.2083
+     Episode_Termination/object_dropped: 11.0833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.41s
+                           Time elapsed: 00:04:51
+                                    ETA: 01:19:00
+
+################################################################################
+[1m                           Learning iteration 87/1500                           [0m 
+
+                            Total steps: 8650752 
+                       Steps per second: 39321 
+                        Collection time: 2.353s 
+                          Learning time: 0.147s 
+                        Mean value loss: 3.9552
+                    Mean surrogate loss: -0.0129
+                      Mean entropy loss: 38.9698
+                            Mean reward: 20.29
+                    Mean episode length: 192.34
+                        Mean action std: 2.77
+             Metrics/goal/goals_reached: 1.2182
+         Metrics/goal/orientation_error: 1.4212
+                   Metrics/goal/success: 0.0104
+           Episode_Termination/time_out: 5.8333
+     Episode_Termination/object_dropped: 13.0417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.50s
+                           Time elapsed: 00:04:54
+                                    ETA: 01:18:43
+
+################################################################################
+[1m                           Learning iteration 88/1500                           [0m 
+
+                            Total steps: 8749056 
+                       Steps per second: 37894 
+                        Collection time: 2.439s 
+                          Learning time: 0.155s 
+                        Mean value loss: 4.1851
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 39.1060
+                            Mean reward: 24.28
+                    Mean episode length: 251.03
+                        Mean action std: 2.80
+             Metrics/goal/goals_reached: 1.4137
+         Metrics/goal/orientation_error: 1.4651
+                   Metrics/goal/success: 0.0219
+           Episode_Termination/time_out: 6.4167
+     Episode_Termination/object_dropped: 11.0417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.59s
+                           Time elapsed: 00:04:56
+                                    ETA: 01:18:28
+
+################################################################################
+[1m                           Learning iteration 89/1500                           [0m 
+
+                            Total steps: 8847360 
+                       Steps per second: 38835 
+                        Collection time: 2.377s 
+                          Learning time: 0.154s 
+                        Mean value loss: 4.9141
+                    Mean surrogate loss: -0.0104
+                      Mean entropy loss: 39.2362
+                            Mean reward: 23.88
+                    Mean episode length: 237.21
+                        Mean action std: 2.82
+             Metrics/goal/goals_reached: 1.3802
+         Metrics/goal/orientation_error: 1.4583
+                   Metrics/goal/success: 0.0104
+           Episode_Termination/time_out: 6.6667
+     Episode_Termination/object_dropped: 11.1250
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.53s
+                           Time elapsed: 00:04:59
+                                    ETA: 01:18:12
+
+################################################################################
+[1m                           Learning iteration 90/1500                           [0m 
+
+                            Total steps: 8945664 
+                       Steps per second: 39040 
+                        Collection time: 2.338s 
+                          Learning time: 0.180s 
+                        Mean value loss: 5.7180
+                    Mean surrogate loss: -0.0115
+                      Mean entropy loss: 39.3676
+                            Mean reward: 21.37
+                    Mean episode length: 211.22
+                        Mean action std: 2.84
+             Metrics/goal/goals_reached: 1.4667
+         Metrics/goal/orientation_error: 1.4662
+                   Metrics/goal/success: 0.0128
+           Episode_Termination/time_out: 6.2500
+     Episode_Termination/object_dropped: 11.7083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.52s
+                           Time elapsed: 00:05:02
+                                    ETA: 01:17:56
+
+################################################################################
+[1m                           Learning iteration 91/1500                           [0m 
+
+                            Total steps: 9043968 
+                       Steps per second: 38912 
+                        Collection time: 2.377s 
+                          Learning time: 0.150s 
+                        Mean value loss: 3.8291
+                    Mean surrogate loss: -0.0142
+                      Mean entropy loss: 39.4815
+                            Mean reward: 23.37
+                    Mean episode length: 240.29
+                        Mean action std: 2.86
+             Metrics/goal/goals_reached: 1.3310
+         Metrics/goal/orientation_error: 1.4506
+                   Metrics/goal/success: 0.0087
+           Episode_Termination/time_out: 7.3750
+     Episode_Termination/object_dropped: 10.5417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.53s
+                           Time elapsed: 00:05:04
+                                    ETA: 01:17:40
+
+################################################################################
+[1m                           Learning iteration 92/1500                           [0m 
+
+                            Total steps: 9142272 
+                       Steps per second: 38531 
+                        Collection time: 2.407s 
+                          Learning time: 0.144s 
+                        Mean value loss: 4.5189
+                    Mean surrogate loss: -0.0145
+                      Mean entropy loss: 39.5867
+                            Mean reward: 19.21
+                    Mean episode length: 231.32
+                        Mean action std: 2.88
+             Metrics/goal/goals_reached: 1.1499
+         Metrics/goal/orientation_error: 1.4921
+                   Metrics/goal/success: 0.0171
+           Episode_Termination/time_out: 6.0000
+     Episode_Termination/object_dropped: 11.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.55s
+                           Time elapsed: 00:05:07
+                                    ETA: 01:17:26
+
+################################################################################
+[1m                           Learning iteration 93/1500                           [0m 
+
+                            Total steps: 9240576 
+                       Steps per second: 39519 
+                        Collection time: 2.336s 
+                          Learning time: 0.151s 
+                        Mean value loss: 4.4352
+                    Mean surrogate loss: -0.0112
+                      Mean entropy loss: 39.7080
+                            Mean reward: 20.98
+                    Mean episode length: 235.71
+                        Mean action std: 2.90
+             Metrics/goal/goals_reached: 1.3593
+         Metrics/goal/orientation_error: 1.4318
+                   Metrics/goal/success: 0.0308
+           Episode_Termination/time_out: 6.1667
+     Episode_Termination/object_dropped: 11.3750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.49s
+                           Time elapsed: 00:05:09
+                                    ETA: 01:17:10
+
+################################################################################
+[1m                           Learning iteration 94/1500                           [0m 
+
+                            Total steps: 9338880 
+                       Steps per second: 37910 
+                        Collection time: 2.422s 
+                          Learning time: 0.171s 
+                        Mean value loss: 4.4754
+                    Mean surrogate loss: -0.0151
+                      Mean entropy loss: 39.7938
+                            Mean reward: 22.14
+                    Mean episode length: 243.39
+                        Mean action std: 2.92
+             Metrics/goal/goals_reached: 1.4226
+         Metrics/goal/orientation_error: 1.5695
+                   Metrics/goal/success: 0.0200
+           Episode_Termination/time_out: 6.6667
+     Episode_Termination/object_dropped: 9.8750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.59s
+                           Time elapsed: 00:05:12
+                                    ETA: 01:16:56
+
+################################################################################
+[1m                           Learning iteration 95/1500                           [0m 
+
+                            Total steps: 9437184 
+                       Steps per second: 38808 
+                        Collection time: 2.384s 
+                          Learning time: 0.149s 
+                        Mean value loss: 4.6540
+                    Mean surrogate loss: -0.0106
+                      Mean entropy loss: 39.9069
+                            Mean reward: 22.99
+                    Mean episode length: 230.42
+                        Mean action std: 2.94
+             Metrics/goal/goals_reached: 1.3150
+         Metrics/goal/orientation_error: 1.4475
+                   Metrics/goal/success: 0.0285
+           Episode_Termination/time_out: 5.6667
+     Episode_Termination/object_dropped: 10.2083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.53s
+                           Time elapsed: 00:05:14
+                                    ETA: 01:16:42
+
+################################################################################
+[1m                           Learning iteration 96/1500                           [0m 
+
+                            Total steps: 9535488 
+                       Steps per second: 39207 
+                        Collection time: 2.357s 
+                          Learning time: 0.150s 
+                        Mean value loss: 4.6996
+                    Mean surrogate loss: -0.0143
+                      Mean entropy loss: 39.9712
+                            Mean reward: 23.12
+                    Mean episode length: 222.35
+                        Mean action std: 2.95
+             Metrics/goal/goals_reached: 1.6198
+         Metrics/goal/orientation_error: 1.4576
+                   Metrics/goal/success: 0.0364
+           Episode_Termination/time_out: 6.2083
+     Episode_Termination/object_dropped: 10.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.51s
+                           Time elapsed: 00:05:17
+                                    ETA: 01:16:28
+
+################################################################################
+[1m                           Learning iteration 97/1500                           [0m 
+
+                            Total steps: 9633792 
+                       Steps per second: 40809 
+                        Collection time: 2.264s 
+                          Learning time: 0.145s 
+                        Mean value loss: 4.6785
+                    Mean surrogate loss: -0.0130
+                      Mean entropy loss: 40.0820
+                            Mean reward: 23.08
+                    Mean episode length: 228.56
+                        Mean action std: 2.97
+             Metrics/goal/goals_reached: 1.4331
+         Metrics/goal/orientation_error: 1.4720
+                   Metrics/goal/success: 0.0361
+           Episode_Termination/time_out: 5.8333
+     Episode_Termination/object_dropped: 10.3333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.41s
+                           Time elapsed: 00:05:19
+                                    ETA: 01:16:12
+
+################################################################################
+[1m                           Learning iteration 98/1500                           [0m 
+
+                            Total steps: 9732096 
+                       Steps per second: 38488 
+                        Collection time: 2.388s 
+                          Learning time: 0.166s 
+                        Mean value loss: 5.0873
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: 40.1742
+                            Mean reward: 22.36
+                    Mean episode length: 216.12
+                        Mean action std: 2.99
+             Metrics/goal/goals_reached: 1.3834
+         Metrics/goal/orientation_error: 1.4371
+                   Metrics/goal/success: 0.0199
+           Episode_Termination/time_out: 5.7500
+     Episode_Termination/object_dropped: 10.4583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.55s
+                           Time elapsed: 00:05:22
+                                    ETA: 01:15:59
+
+################################################################################
+[1m                           Learning iteration 99/1500                           [0m 
+
+                            Total steps: 9830400 
+                       Steps per second: 38519 
+                        Collection time: 2.395s 
+                          Learning time: 0.157s 
+                        Mean value loss: 4.8636
+                    Mean surrogate loss: -0.0129
+                      Mean entropy loss: 40.2644
+                            Mean reward: 23.08
+                    Mean episode length: 224.95
+                        Mean action std: 3.00
+             Metrics/goal/goals_reached: 1.5978
+         Metrics/goal/orientation_error: 1.5119
+                   Metrics/goal/success: 0.0271
+           Episode_Termination/time_out: 7.3750
+     Episode_Termination/object_dropped: 10.7500
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.55s
+                           Time elapsed: 00:05:24
+                                    ETA: 01:15:46
+
+################################################################################
+[1m                          Learning iteration 100/1500                           [0m 
+
+                            Total steps: 9928704 
+                       Steps per second: 38650 
+                        Collection time: 2.381s 
+                          Learning time: 0.163s 
+                        Mean value loss: 5.1082
+                    Mean surrogate loss: -0.0140
+                      Mean entropy loss: 40.3556
+                            Mean reward: 25.52
+                    Mean episode length: 252.54
+                        Mean action std: 3.02
+             Metrics/goal/goals_reached: 1.4298
+         Metrics/goal/orientation_error: 1.5190
+                   Metrics/goal/success: 0.0231
+           Episode_Termination/time_out: 6.5417
+     Episode_Termination/object_dropped: 11.0000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.54s
+                           Time elapsed: 00:05:27
+                                    ETA: 01:15:33
+
+################################################################################
+[1m                          Learning iteration 101/1500                           [0m 
+
+                            Total steps: 10027008 
+                       Steps per second: 37766 
+                        Collection time: 2.454s 
+                          Learning time: 0.149s 
+                        Mean value loss: 4.9914
+                    Mean surrogate loss: -0.0138
+                      Mean entropy loss: 40.4470
+                            Mean reward: 22.18
+                    Mean episode length: 238.30
+                        Mean action std: 3.04
+             Metrics/goal/goals_reached: 1.5137
+         Metrics/goal/orientation_error: 1.5135
+                   Metrics/goal/success: 0.0322
+           Episode_Termination/time_out: 6.5833
+     Episode_Termination/object_dropped: 12.5417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.60s
+                           Time elapsed: 00:05:29
+                                    ETA: 01:15:21
+
+################################################################################
+[1m                          Learning iteration 102/1500                           [0m 
+
+                            Total steps: 10125312 
+                       Steps per second: 38423 
+                        Collection time: 2.398s 
+                          Learning time: 0.161s 
+                        Mean value loss: 5.8862
+                    Mean surrogate loss: -0.0146
+                      Mean entropy loss: 40.5433
+                            Mean reward: 22.72
+                    Mean episode length: 227.20
+                        Mean action std: 3.06
+             Metrics/goal/goals_reached: 1.3856
+         Metrics/goal/orientation_error: 1.5445
+                   Metrics/goal/success: 0.0190
+           Episode_Termination/time_out: 6.0000
+     Episode_Termination/object_dropped: 13.7917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.56s
+                           Time elapsed: 00:05:32
+                                    ETA: 01:15:08
+
+################################################################################
+[1m                          Learning iteration 103/1500                           [0m 
+
+                            Total steps: 10223616 
+                       Steps per second: 38924 
+                        Collection time: 2.402s 
+                          Learning time: 0.124s 
+                        Mean value loss: 5.7458
+                    Mean surrogate loss: -0.0133
+                      Mean entropy loss: 40.6354
+                            Mean reward: 24.89
+                    Mean episode length: 219.95
+                        Mean action std: 3.08
+             Metrics/goal/goals_reached: 1.5645
+         Metrics/goal/orientation_error: 1.4620
+                   Metrics/goal/success: 0.0202
+           Episode_Termination/time_out: 6.5833
+     Episode_Termination/object_dropped: 12.9583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.53s
+                           Time elapsed: 00:05:34
+                                    ETA: 01:14:56
+
+################################################################################
+[1m                          Learning iteration 104/1500                           [0m 
+
+                            Total steps: 10321920 
+                       Steps per second: 37323 
+                        Collection time: 2.480s 
+                          Learning time: 0.154s 
+                        Mean value loss: 6.0832
+                    Mean surrogate loss: -0.0137
+                      Mean entropy loss: 40.7284
+                            Mean reward: 26.83
+                    Mean episode length: 226.56
+                        Mean action std: 3.09
+             Metrics/goal/goals_reached: 1.6899
+         Metrics/goal/orientation_error: 1.5699
+                   Metrics/goal/success: 0.0455
+           Episode_Termination/time_out: 7.1667
+     Episode_Termination/object_dropped: 12.5417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.63s
+                           Time elapsed: 00:05:37
+                                    ETA: 01:14:45
+
+################################################################################
+[1m                          Learning iteration 105/1500                           [0m 
+
+                            Total steps: 10420224 
+                       Steps per second: 39165 
+                        Collection time: 2.350s 
+                          Learning time: 0.160s 
+                        Mean value loss: 5.7864
+                    Mean surrogate loss: -0.0149
+                      Mean entropy loss: 40.8206
+                            Mean reward: 21.77
+                    Mean episode length: 193.29
+                        Mean action std: 3.11
+             Metrics/goal/goals_reached: 1.3771
+         Metrics/goal/orientation_error: 1.3895
+                   Metrics/goal/success: 0.0257
+           Episode_Termination/time_out: 6.5000
+     Episode_Termination/object_dropped: 13.2083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.51s
+                           Time elapsed: 00:05:40
+                                    ETA: 01:14:32
+
+################################################################################
+[1m                          Learning iteration 106/1500                           [0m 
+
+                            Total steps: 10518528 
+                       Steps per second: 38193 
+                        Collection time: 2.397s 
+                          Learning time: 0.177s 
+                        Mean value loss: 6.1183
+                    Mean surrogate loss: -0.0149
+                      Mean entropy loss: 40.9020
+                            Mean reward: 26.35
+                    Mean episode length: 221.54
+                        Mean action std: 3.13
+             Metrics/goal/goals_reached: 1.5313
+         Metrics/goal/orientation_error: 1.4022
+                   Metrics/goal/success: 0.0123
+           Episode_Termination/time_out: 6.9167
+     Episode_Termination/object_dropped: 12.7083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.57s
+                           Time elapsed: 00:05:42
+                                    ETA: 01:14:21
+
+################################################################################
+[1m                          Learning iteration 107/1500                           [0m 
+
+                            Total steps: 10616832 
+                       Steps per second: 37935 
+                        Collection time: 2.432s 
+                          Learning time: 0.159s 
+                        Mean value loss: 6.0004
+                    Mean surrogate loss: -0.0123
+                      Mean entropy loss: 41.0068
+                            Mean reward: 24.80
+                    Mean episode length: 225.91
+                        Mean action std: 3.15
+             Metrics/goal/goals_reached: 1.6186
+         Metrics/goal/orientation_error: 1.4697
+                   Metrics/goal/success: 0.0243
+           Episode_Termination/time_out: 6.5417
+     Episode_Termination/object_dropped: 12.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.59s
+                           Time elapsed: 00:05:45
+                                    ETA: 01:14:10
+
+################################################################################
+[1m                          Learning iteration 108/1500                           [0m 
+
+                            Total steps: 10715136 
+                       Steps per second: 38297 
+                        Collection time: 2.410s 
+                          Learning time: 0.157s 
+                        Mean value loss: 6.1737
+                    Mean surrogate loss: -0.0146
+                      Mean entropy loss: 41.0858
+                            Mean reward: 24.13
+                    Mean episode length: 220.19
+                        Mean action std: 3.16
+             Metrics/goal/goals_reached: 1.4910
+         Metrics/goal/orientation_error: 1.4655
+                   Metrics/goal/success: 0.0331
+           Episode_Termination/time_out: 6.6250
+     Episode_Termination/object_dropped: 12.8750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.57s
+                           Time elapsed: 00:05:47
+                                    ETA: 01:13:58
+
+################################################################################
+[1m                          Learning iteration 109/1500                           [0m 
+
+                            Total steps: 10813440 
+                       Steps per second: 37790 
+                        Collection time: 2.441s 
+                          Learning time: 0.160s 
+                        Mean value loss: 6.0168
+                    Mean surrogate loss: -0.0119
+                      Mean entropy loss: 41.1789
+                            Mean reward: 25.66
+                    Mean episode length: 194.28
+                        Mean action std: 3.18
+             Metrics/goal/goals_reached: 1.5443
+         Metrics/goal/orientation_error: 1.4527
+                   Metrics/goal/success: 0.0254
+           Episode_Termination/time_out: 5.5833
+     Episode_Termination/object_dropped: 12.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.60s
+                           Time elapsed: 00:05:50
+                                    ETA: 01:13:48
+
+################################################################################
+[1m                          Learning iteration 110/1500                           [0m 
+
+                            Total steps: 10911744 
+                       Steps per second: 40022 
+                        Collection time: 2.306s 
+                          Learning time: 0.150s 
+                        Mean value loss: 5.7312
+                    Mean surrogate loss: -0.0157
+                      Mean entropy loss: 41.2361
+                            Mean reward: 26.81
+                    Mean episode length: 241.34
+                        Mean action std: 3.19
+             Metrics/goal/goals_reached: 1.5269
+         Metrics/goal/orientation_error: 1.4574
+                   Metrics/goal/success: 0.0274
+           Episode_Termination/time_out: 6.2083
+     Episode_Termination/object_dropped: 12.7083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.46s
+                           Time elapsed: 00:05:52
+                                    ETA: 01:13:35
+
+################################################################################
+[1m                          Learning iteration 111/1500                           [0m 
+
+                            Total steps: 11010048 
+                       Steps per second: 37284 
+                        Collection time: 2.455s 
+                          Learning time: 0.182s 
+                        Mean value loss: 6.6740
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: 41.3385
+                            Mean reward: 25.14
+                    Mean episode length: 219.29
+                        Mean action std: 3.21
+             Metrics/goal/goals_reached: 1.5680
+         Metrics/goal/orientation_error: 1.4106
+                   Metrics/goal/success: 0.0370
+           Episode_Termination/time_out: 5.4583
+     Episode_Termination/object_dropped: 11.9167
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.64s
+                           Time elapsed: 00:05:55
+                                    ETA: 01:13:26
+
+################################################################################
+[1m                          Learning iteration 112/1500                           [0m 
+
+                            Total steps: 11108352 
+                       Steps per second: 37351 
+                        Collection time: 2.468s 
+                          Learning time: 0.164s 
+                        Mean value loss: 6.0559
+                    Mean surrogate loss: -0.0154
+                      Mean entropy loss: 41.3985
+                            Mean reward: 26.02
+                    Mean episode length: 211.53
+                        Mean action std: 3.23
+             Metrics/goal/goals_reached: 1.6040
+         Metrics/goal/orientation_error: 1.3628
+                   Metrics/goal/success: 0.0237
+           Episode_Termination/time_out: 5.4167
+     Episode_Termination/object_dropped: 12.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.63s
+                           Time elapsed: 00:05:58
+                                    ETA: 01:13:16
+
+################################################################################
+[1m                          Learning iteration 113/1500                           [0m 
+
+                            Total steps: 11206656 
+                       Steps per second: 39224 
+                        Collection time: 2.360s 
+                          Learning time: 0.146s 
+                        Mean value loss: 6.4781
+                    Mean surrogate loss: -0.0134
+                      Mean entropy loss: 41.4934
+                            Mean reward: 26.89
+                    Mean episode length: 203.98
+                        Mean action std: 3.24
+             Metrics/goal/goals_reached: 1.6651
+         Metrics/goal/orientation_error: 1.4699
+                   Metrics/goal/success: 0.0209
+           Episode_Termination/time_out: 5.8333
+     Episode_Termination/object_dropped: 13.1667
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.51s
+                           Time elapsed: 00:06:00
+                                    ETA: 01:13:04
+
+################################################################################
+[1m                          Learning iteration 114/1500                           [0m 
+
+                            Total steps: 11304960 
+                       Steps per second: 47430 
+                        Collection time: 1.967s 
+                          Learning time: 0.106s 
+                        Mean value loss: 5.8069
+                    Mean surrogate loss: -0.0170
+                      Mean entropy loss: 41.5735
+                            Mean reward: 22.77
+                    Mean episode length: 202.98
+                        Mean action std: 3.26
+             Metrics/goal/goals_reached: 1.5192
+         Metrics/goal/orientation_error: 1.4435
+                   Metrics/goal/success: 0.0212
+           Episode_Termination/time_out: 5.6250
+     Episode_Termination/object_dropped: 14.0833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.07s
+                           Time elapsed: 00:06:02
+                                    ETA: 01:12:48
+
+################################################################################
+[1m                          Learning iteration 115/1500                           [0m 
+
+                            Total steps: 11403264 
+                       Steps per second: 45910 
+                        Collection time: 2.031s 
+                          Learning time: 0.110s 
+                        Mean value loss: 5.7696
+                    Mean surrogate loss: -0.0145
+                      Mean entropy loss: 41.6822
+                            Mean reward: 27.66
+                    Mean episode length: 217.55
+                        Mean action std: 3.28
+             Metrics/goal/goals_reached: 1.6677
+         Metrics/goal/orientation_error: 1.4598
+                   Metrics/goal/success: 0.0229
+           Episode_Termination/time_out: 4.7083
+     Episode_Termination/object_dropped: 12.5000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:06:04
+                                    ETA: 01:12:33
+
+################################################################################
+[1m                          Learning iteration 116/1500                           [0m 
+
+                            Total steps: 11501568 
+                       Steps per second: 45934 
+                        Collection time: 2.031s 
+                          Learning time: 0.109s 
+                        Mean value loss: 5.8705
+                    Mean surrogate loss: -0.0163
+                      Mean entropy loss: 41.7493
+                            Mean reward: 24.97
+                    Mean episode length: 224.61
+                        Mean action std: 3.30
+             Metrics/goal/goals_reached: 1.6558
+         Metrics/goal/orientation_error: 1.4825
+                   Metrics/goal/success: 0.0156
+           Episode_Termination/time_out: 6.0417
+     Episode_Termination/object_dropped: 11.5417
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:06:07
+                                    ETA: 01:12:18
+
+################################################################################
+[1m                          Learning iteration 117/1500                           [0m 
+
+                            Total steps: 11599872 
+                       Steps per second: 46614 
+                        Collection time: 2.000s 
+                          Learning time: 0.109s 
+                        Mean value loss: 5.5663
+                    Mean surrogate loss: -0.0131
+                      Mean entropy loss: 41.8537
+                            Mean reward: 29.05
+                    Mean episode length: 247.76
+                        Mean action std: 3.32
+             Metrics/goal/goals_reached: 1.7696
+         Metrics/goal/orientation_error: 1.4105
+                   Metrics/goal/success: 0.0204
+           Episode_Termination/time_out: 6.0417
+     Episode_Termination/object_dropped: 13.4583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:06:09
+                                    ETA: 01:12:03
+
+################################################################################
+[1m                          Learning iteration 118/1500                           [0m 
+
+                            Total steps: 11698176 
+                       Steps per second: 47054 
+                        Collection time: 1.980s 
+                          Learning time: 0.109s 
+                        Mean value loss: 5.9886
+                    Mean surrogate loss: -0.0163
+                      Mean entropy loss: 41.9113
+                            Mean reward: 23.41
+                    Mean episode length: 204.63
+                        Mean action std: 3.33
+             Metrics/goal/goals_reached: 1.5802
+         Metrics/goal/orientation_error: 1.4334
+                   Metrics/goal/success: 0.0229
+           Episode_Termination/time_out: 5.7500
+     Episode_Termination/object_dropped: 13.9167
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.09s
+                           Time elapsed: 00:06:11
+                                    ETA: 01:11:48
+
+################################################################################
+[1m                          Learning iteration 119/1500                           [0m 
+
+                            Total steps: 11796480 
+                       Steps per second: 46530 
+                        Collection time: 2.003s 
+                          Learning time: 0.110s 
+                        Mean value loss: 5.8277
+                    Mean surrogate loss: -0.0143
+                      Mean entropy loss: 42.0140
+                            Mean reward: 28.18
+                    Mean episode length: 234.78
+                        Mean action std: 3.35
+             Metrics/goal/goals_reached: 1.7287
+         Metrics/goal/orientation_error: 1.4572
+                   Metrics/goal/success: 0.0324
+           Episode_Termination/time_out: 5.6250
+     Episode_Termination/object_dropped: 12.8333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:06:13
+                                    ETA: 01:11:33
+
+################################################################################
+[1m                          Learning iteration 120/1500                           [0m 
+
+                            Total steps: 11894784 
+                       Steps per second: 44928 
+                        Collection time: 2.077s 
+                          Learning time: 0.111s 
+                        Mean value loss: 6.1426
+                    Mean surrogate loss: -0.0152
+                      Mean entropy loss: 42.1018
+                            Mean reward: 28.20
+                    Mean episode length: 242.53
+                        Mean action std: 3.37
+             Metrics/goal/goals_reached: 1.8109
+         Metrics/goal/orientation_error: 1.5073
+                   Metrics/goal/success: 0.0270
+           Episode_Termination/time_out: 6.2917
+     Episode_Termination/object_dropped: 11.7917
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.19s
+                           Time elapsed: 00:06:15
+                                    ETA: 01:11:19
+
+################################################################################
+[1m                          Learning iteration 121/1500                           [0m 
+
+                            Total steps: 11993088 
+                       Steps per second: 45418 
+                        Collection time: 2.050s 
+                          Learning time: 0.114s 
+                        Mean value loss: 6.3561
+                    Mean surrogate loss: -0.0154
+                      Mean entropy loss: 42.1843
+                            Mean reward: 26.08
+                    Mean episode length: 250.96
+                        Mean action std: 3.39
+             Metrics/goal/goals_reached: 1.6594
+         Metrics/goal/orientation_error: 1.4975
+                   Metrics/goal/success: 0.0380
+           Episode_Termination/time_out: 6.6250
+     Episode_Termination/object_dropped: 11.0000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:06:17
+                                    ETA: 01:11:06
+
+################################################################################
+[1m                          Learning iteration 122/1500                           [0m 
+
+                            Total steps: 12091392 
+                       Steps per second: 45273 
+                        Collection time: 2.061s 
+                          Learning time: 0.111s 
+                        Mean value loss: 6.2811
+                    Mean surrogate loss: -0.0162
+                      Mean entropy loss: 42.2713
+                            Mean reward: 26.38
+                    Mean episode length: 217.52
+                        Mean action std: 3.41
+             Metrics/goal/goals_reached: 1.7373
+         Metrics/goal/orientation_error: 1.4498
+                   Metrics/goal/success: 0.0241
+           Episode_Termination/time_out: 6.0417
+     Episode_Termination/object_dropped: 10.7083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.17s
+                           Time elapsed: 00:06:19
+                                    ETA: 01:10:52
+
+################################################################################
+[1m                          Learning iteration 123/1500                           [0m 
+
+                            Total steps: 12189696 
+                       Steps per second: 45920 
+                        Collection time: 2.031s 
+                          Learning time: 0.110s 
+                        Mean value loss: 6.5213
+                    Mean surrogate loss: -0.0163
+                      Mean entropy loss: 42.3406
+                            Mean reward: 29.24
+                    Mean episode length: 215.93
+                        Mean action std: 3.42
+             Metrics/goal/goals_reached: 1.9054
+         Metrics/goal/orientation_error: 1.4285
+                   Metrics/goal/success: 0.0296
+           Episode_Termination/time_out: 6.7917
+     Episode_Termination/object_dropped: 11.4583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:06:21
+                                    ETA: 01:10:38
+
+################################################################################
+[1m                          Learning iteration 124/1500                           [0m 
+
+                            Total steps: 12288000 
+                       Steps per second: 45781 
+                        Collection time: 2.037s 
+                          Learning time: 0.110s 
+                        Mean value loss: 6.9539
+                    Mean surrogate loss: -0.0145
+                      Mean entropy loss: 42.4234
+                            Mean reward: 24.24
+                    Mean episode length: 238.16
+                        Mean action std: 3.44
+             Metrics/goal/goals_reached: 1.7892
+         Metrics/goal/orientation_error: 1.4079
+                   Metrics/goal/success: 0.0272
+           Episode_Termination/time_out: 6.0833
+     Episode_Termination/object_dropped: 12.5833
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.15s
+                           Time elapsed: 00:06:24
+                                    ETA: 01:10:25
+
+################################################################################
+[1m                          Learning iteration 125/1500                           [0m 
+
+                            Total steps: 12386304 
+                       Steps per second: 45552 
+                        Collection time: 2.049s 
+                          Learning time: 0.109s 
+                        Mean value loss: 7.7910
+                    Mean surrogate loss: -0.0148
+                      Mean entropy loss: 42.5080
+                            Mean reward: 29.55
+                    Mean episode length: 217.99
+                        Mean action std: 3.46
+             Metrics/goal/goals_reached: 1.8015
+         Metrics/goal/orientation_error: 1.4284
+                   Metrics/goal/success: 0.0234
+           Episode_Termination/time_out: 6.0833
+     Episode_Termination/object_dropped: 12.3750
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:06:26
+                                    ETA: 01:10:12
+
+################################################################################
+[1m                          Learning iteration 126/1500                           [0m 
+
+                            Total steps: 12484608 
+                       Steps per second: 45717 
+                        Collection time: 2.035s 
+                          Learning time: 0.115s 
+                        Mean value loss: 6.8751
+                    Mean surrogate loss: -0.0156
+                      Mean entropy loss: 42.5838
+                            Mean reward: 28.79
+                    Mean episode length: 224.14
+                        Mean action std: 3.47
+             Metrics/goal/goals_reached: 1.7239
+         Metrics/goal/orientation_error: 1.3071
+                   Metrics/goal/success: 0.0114
+           Episode_Termination/time_out: 4.9167
+     Episode_Termination/object_dropped: 11.0000
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.15s
+                           Time elapsed: 00:06:28
+                                    ETA: 01:09:59
+
+################################################################################
+[1m                          Learning iteration 127/1500                           [0m 
+
+                            Total steps: 12582912 
+                       Steps per second: 45877 
+                        Collection time: 2.031s 
+                          Learning time: 0.111s 
+                        Mean value loss: 6.9573
+                    Mean surrogate loss: -0.0154
+                      Mean entropy loss: 42.6632
+                            Mean reward: 27.62
+                    Mean episode length: 212.56
+                        Mean action std: 3.49
+             Metrics/goal/goals_reached: 2.1418
+         Metrics/goal/orientation_error: 1.4190
+                   Metrics/goal/success: 0.0243
+           Episode_Termination/time_out: 6.8750
+     Episode_Termination/object_dropped: 12.2083
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:06:30
+                                    ETA: 01:09:46
+
+################################################################################
+[1m                          Learning iteration 128/1500                           [0m 
+
+                            Total steps: 12681216 
+                       Steps per second: 46135 
+                        Collection time: 2.019s 
+                          Learning time: 0.111s 
+                        Mean value loss: 7.3576
+                    Mean surrogate loss: -0.0177
+                      Mean entropy loss: 42.7344
+                            Mean reward: 27.32
+                    Mean episode length: 242.14
+                        Mean action std: 3.51
+             Metrics/goal/goals_reached: 1.8745
+         Metrics/goal/orientation_error: 1.4201
+                   Metrics/goal/success: 0.0353
+           Episode_Termination/time_out: 5.7500
+     Episode_Termination/object_dropped: 12.8333
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.13s
+                           Time elapsed: 00:06:32
+                                    ETA: 01:09:33
+
+################################################################################
+[1m                          Learning iteration 129/1500                           [0m 
+
+                            Total steps: 12779520 
+                       Steps per second: 45889 
+                        Collection time: 2.029s 
+                          Learning time: 0.113s 
+                        Mean value loss: 7.6976
+                    Mean surrogate loss: -0.0154
+                      Mean entropy loss: 42.8198
+                            Mean reward: 29.57
+                    Mean episode length: 233.09
+                        Mean action std: 3.52
+             Metrics/goal/goals_reached: 1.9117
+         Metrics/goal/orientation_error: 1.3565
+                   Metrics/goal/success: 0.0455
+           Episode_Termination/time_out: 5.7500
+     Episode_Termination/object_dropped: 12.9583
+ Episode_Termination/goal_count_reached: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:06:34
+                                    ETA: 01:09:21
+
+Traceback (most recent call last):
+  File "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/tools/wsl/train_mjwarp.py", line 81, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/tools/wsl/train_mjwarp.py", line 77, in main
+    return hw2_main([*args, "training.sim_backend=mjwarp"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/snapshots/57b6933c084775e6/hw2_dexhand/cli.py", line 271, in main
+    _run_training(cfg)
+  File "/opt/hw2/snapshots/57b6933c084775e6/hw2_dexhand/cli.py", line 85, in _run_training
+    train_rsl_rl.main(cfg)
+  File "/opt/hw2/UniLab/src/unilab/interruption.py", line 26, in wrapper
+    return entrypoint(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/.venv/lib/python3.12/site-packages/hydra/main.py", line 83, in decorated_main
+    return task_function(cfg_passthrough)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/scripts/train_rsl_rl.py", line 580, in main
+    runner.learn(
+  File "/opt/hw2/UniLab/.venv/lib/python3.12/site-packages/rsl_rl/runners/on_policy_runner.py", line 87, in learn
+    obs, rewards, dones, extras = self.env.step(actions.to(self.env.device))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/rl/adapters/rsl_rl/vec_env.py", line 125, in step
+    state = self.env.step(action_tensor)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/envs/manager_based_rl_env.py", line 1218, in step
+    state = super().step(actions)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/base/torch_env.py", line 295, in step
+    self._state = self.update_state(self._state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/envs/manager_based_rl_env.py", line 1253, in update_state
+    return self._update_state_in_read_phase(state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/envs/manager_based_rl_env.py", line 1286, in _update_state_in_read_phase
+    self.reward_buf = self._compute_rewards()
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/envs/manager_based_rl_env.py", line 1401, in _compute_rewards
+    return self.reward_manager.compute(dt=self.step_dt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hw2/UniLab/src/unilab/managers/reward_manager.py", line 237, in compute
+    raise ValueError(
+ValueError: RewardManager term 'obj_linvel' returned NaN for environments [2026].

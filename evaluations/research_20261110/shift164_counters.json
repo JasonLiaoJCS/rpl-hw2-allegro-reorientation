@@ -1,0 +1,85 @@
+[
+  {
+    "checkpoint": "models/p1_cylinder_v2.pt",
+    "sha256": "ad1e9cc0fd0711f1100e386ce770754686fab4a628d7ee7a086731cbbbb45927",
+    "iteration_or_epoch_index": 1499,
+    "unilab_logger_state": {
+      "tot_time": 4792.198566913605,
+      "tot_timesteps": 147456000
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": null,
+    "fit_contract": null,
+    "can_resume_ppo": "not determined by this inspection"
+  },
+  {
+    "checkpoint": "runs/research/p3_rma_s2/adaptation/round_007/best.pt",
+    "sha256": "990ec9b732553669ba6b2eacb51e089d0b016ca6d3a82c4c6004e564d46c4a69",
+    "iteration_or_epoch_index": 17,
+    "unilab_logger_state": {
+      "tot_time": 2.7111843029997544,
+      "tot_timesteps": 24723456
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": {
+      "cell": "adapt/yaw_absolute/ball",
+      "seed": 8,
+      "steps": 576,
+      "num_envs": 32,
+      "samples": 18432,
+      "teacher": "runs/research/p3_teacher_s2/model_999.pt",
+      "teacher_sha256": "c9b1f593eeea09586d010094b66e8840607e28cfcf1cb4426e76affb75df4166",
+      "teacher_config_sha256": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab",
+      "student_config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "student": "runs/research/p3_rma_s2/adaptation/round_006/best.pt",
+      "student_sha256": "a4156a2ff810f8333e2409339bf6cd90958b2a2aebef863eaee4353c3b0f4ffa",
+      "expert_probability": 0.0,
+      "physics_sampling": "official training range; no held-out challenge applied",
+      "collection_samples_cumulative": 147456,
+      "teacher_training_samples": 24576000,
+      "student_pretraining_samples": 0
+    },
+    "fit_contract": {
+      "dataset_sha256": "37a2f8bdc7ce74fe59cb586119ce26d20a76ba06a2245a6c9c4b963bdb8b36c5",
+      "config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "mode": "rma",
+      "split_scheme": "stable_episode_v1"
+    },
+    "can_resume_ppo": false
+  },
+  {
+    "checkpoint": "runs/research/p3_rma_s3/adaptation/round_007/best.pt",
+    "sha256": "9395540c4c8f0352977041966bff4a7d9866d2e98d9afcc1ee542b48aef27ec8",
+    "iteration_or_epoch_index": 6,
+    "unilab_logger_state": {
+      "tot_time": 1.4339577840000857,
+      "tot_timesteps": 24723456
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": {
+      "cell": "adapt/yaw_absolute/ball",
+      "seed": 8,
+      "steps": 576,
+      "num_envs": 32,
+      "samples": 18432,
+      "teacher": "runs/research/p3_teacher_s3/model_999.pt",
+      "teacher_sha256": "74d83e50618c7686d6c766ef6855ac3883f1213673fd0d04178e6d7444091d91",
+      "teacher_config_sha256": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab",
+      "student_config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "student": "runs/research/p3_rma_s3/adaptation/round_006/best.pt",
+      "student_sha256": "b031964677eb7fdcf445d3d520c1c5987e26bf622b6cd740e52eed7c3a5893fb",
+      "expert_probability": 0.0,
+      "physics_sampling": "official training range; no held-out challenge applied",
+      "collection_samples_cumulative": 147456,
+      "teacher_training_samples": 24576000,
+      "student_pretraining_samples": 0
+    },
+    "fit_contract": {
+      "dataset_sha256": "87067e3f63a48ed465d16a863dba4b4fd766bbaed8d12b4e3314bdb624912822",
+      "config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "mode": "rma",
+      "split_scheme": "stable_episode_v1"
+    },
+    "can_resume_ppo": false
+  }
+]

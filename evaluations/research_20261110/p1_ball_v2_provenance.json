@@ -1,0 +1,71 @@
+{
+  "model": "models/p1_ball_v2.pt",
+  "model_sha256": "11e20910213f53245afa41623bae22d07164c92fc882f9f92e3b23859ff0b533",
+  "config": "configs/selected/p1_ball_v2.yaml",
+  "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "source_checkpoint": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/runs/research/p1g_ball_all_long/model_1499.pt",
+  "source_job": {
+    "name": "p1g_ball_all_long",
+    "args": [
+      "train-gpu",
+      "so3_absolute/ball",
+      "--config",
+      "configs/research/t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_ball_all_long"
+    ],
+    "run_args": [
+      "train-gpu",
+      "so3_absolute/ball",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long/config_0_t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_ball_all_long"
+    ],
+    "configs": [
+      {
+        "source": "configs/research/t1_all.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long/config_0_t1_all.yaml",
+        "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+      }
+    ],
+    "snapshot": "b2448ea189ec6c97",
+    "git_head": "eb769597bb50e4e076a454aa1baa67727c614469",
+    "created": 1794293410.8558216,
+    "state": "finished",
+    "supervisor_pid": 21566,
+    "supervisor_started": "599691",
+    "child_pid": 21567,
+    "child_started": "599719",
+    "started": 1794293411.1607783,
+    "exit_code": 0,
+    "ended": 1794299417.4573624
+  },
+  "training_samples": 147456000,
+  "comparison": "evaluations/research_20261110/p1_ball_t1all_comparison.json",
+  "failure_video": "evaluations/research_20261110/p1_ball_t1all_failure_seed0/result.json",
+  "selection_decision": "Claude message193; clean seed0 and official five-cell grade completed successfully",
+  "limits": "Evaluation overlay equals pinned t1_all YAML; actual1500 iterations and sim_dt=.0025 are recorded in source_job arguments, not inferred from overlay defaults. Fourfold samples and changed recipe; no isolated causal attribution.",
+  "selection_state": "selected_and_verified",
+  "clean_seed0": {
+    "path": "evaluations/research_20261110/p1_ball_v2_selected_seed0.json",
+    "sha256": "7e8175ea7632bf434f237bbe41a8f570d01fa4b28cbf38bddb92899bd2adef18",
+    "mean_goals": 14.515625
+  },
+  "full_grade": {
+    "path": "evaluations/research_20261110/grade_ball_v2_1659/B11501015.json",
+    "sha256": "f99a33b4958cdc2f0ec9d11aab20fb4b867199c7b929e99a575ac0273002934c",
+    "total_points": 15,
+    "max_points": 15
+  },
+  "submission_sha256": "c920ad24cee18bb8e3dbd6752948979063e2fd48c42901581a2c5dd838a0b08b",
+  "clean_archive_verification": {
+    "commit": "7b3e2cb",
+    "proof": "evaluations/research_20261110/clean_archive_7b3e2cb_proof.json",
+    "grade": "evaluations/research_20261110/clean_archive_7b3e2cb_grade.json",
+    "total_points": 15,
+    "all_cell_metrics_equal_to_inplace": true
+  }
+}

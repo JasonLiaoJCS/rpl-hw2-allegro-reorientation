@@ -1,0 +1,2084 @@
+{
+ "convention": "delta_s = t_event in camX file - t_event in cam1 file (seconds, file presentation time). Use per-frame PTS (timebase.py, work/pts/<cam>_<stem>.npy): t_camX = PTS_camX[fX] = PTS_cam1[f1] + delta_s. delta_frames = delta_s * 59.94 is only valid near the start of a clip: frame intervals differ from nominal by up to ~540 ppm (cam1/cam3), i.e. 1-2 frames of drift over 60-95 s.",
+ "summary": {
+  "n_takes": 55,
+  "fallbacks": [
+   "09_A3_2:cam2 (xcorr peak ratio 1.16)"
+  ],
+  "no_click": [],
+  "closure_abs_ms": {
+   "median": 0.22863360845576608,
+   "p90": 1.5421007835635934,
+   "max": 1736.3260909284327,
+   "n": 53,
+   "over_8ms": [
+    "05_C3_1",
+    "09_A3_2"
+   ]
+  },
+  "click_window_minus_global_abs_ms": {
+   "median": 0.5104600238366857,
+   "p90": 1.6270823179766467,
+   "max": 39.64046591139959,
+   "over_8ms": [
+    "05_C3_1:cam2",
+    "05_C3_1:cam3",
+    "20_E3_1:cam2",
+    "24_C0b_1:cam2"
+   ]
+  },
+  "methods": {
+   "reference": 55,
+   "audio_xcorr": 107,
+   "audio_xcorr_via_cam3": 2,
+   "creation_time_fallback": 1
+  },
+  "cam2_audio_minus_creation_s": {
+   "min": -0.9160010968139873,
+   "max": 0.9030329988922121,
+   "mean": -0.04043628312085437
+  },
+  "cam3_audio_minus_creation_s": {
+   "min": -0.8020831289546051,
+   "max": 0.9238446541724152,
+   "mean": 0.02165624770215185
+  }
+ },
+ "takes": [
+  {
+   "take_id": "01_C0a_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": -1.5182860156977247,
+     "delta_frames": -91.0061547870764,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 2.2477094511388924,
+     "xcorr_score": 0.07690854615271572,
+     "coarse_delta_s": -1.5182860156977247,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.3035276217995033
+    },
+    "cam3": {
+     "delta_s": 1.1631645895642537,
+     "delta_frames": 69.72015521863659,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 2.501670452426185,
+     "xcorr_score": 0.09603888706070664,
+     "coarse_delta_s": 1.1631645895642537,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 3.712467951515009
+    }
+   },
+   "cam2_to_cam3_direct_s": 2.675887595565133,
+   "cam2_to_cam3_ratio": 1.3616524233430718,
+   "closure_ms": -5.5630096968448015,
+   "click_cam1_s": 6.271
+  },
+  {
+   "take_id": "02_C0b_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.3220394081533646,
+     "delta_frames": 79.24312136783404,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 1.611759230058697,
+     "xcorr_score": 0.04482788984533892,
+     "coarse_delta_s": 1.3220394081533646,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.09894465242587103
+    },
+    "cam3": {
+     "delta_s": -1.6149040369627186,
+     "delta_frames": -96.79744477299012,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 1.955467265089116,
+     "xcorr_score": 0.04814979886672814,
+     "coarse_delta_s": -1.6149040369627186,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.05182866529298735
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.9369206645029924,
+   "cam2_to_cam3_ratio": 1.818267190234972,
+   "closure_ms": 0.022780613091072155,
+   "click_cam1_s": 6.653
+  },
+  {
+   "take_id": "02_C0b_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.5239097598394091,
+     "delta_frames": 91.34324234801653,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 2.1559289417697918,
+     "xcorr_score": 0.05150593575145664,
+     "coarse_delta_s": 1.5239097598394091,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.867310017136333
+    },
+    "cam3": {
+     "delta_s": -1.753069523960668,
+     "delta_frames": -105.07909234529478,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 1.9111442323163081,
+     "xcorr_score": 0.05588915324265072,
+     "coarse_delta_s": -1.753069523960668,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.16896818775376232
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.276946957486132,
+   "cam2_to_cam3_ratio": 1.3258420965042021,
+   "closure_ms": 0.03232631394530472,
+   "click_cam1_s": 12.586
+  },
+  {
+   "take_id": "02_C0b_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 2.8757076183811,
+     "delta_frames": 172.37008701585015,
+     "method": "audio_xcorr_via_cam3",
+     "creation_delta_s": 3.0,
+     "xcorr_peak_ratio": 1.6361584008409884,
+     "xcorr_score": 0.028998183250992415,
+     "coarse_delta_s": 2.8757076183811,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.513309144525465
+    },
+    "cam3": {
+     "delta_s": -1.3401783618331577,
+     "delta_frames": -80.3303713386508,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 2.1284090745624087,
+     "xcorr_score": 0.07153862297632449,
+     "coarse_delta_s": -1.3401783618331577,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.010275341011492856
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.215885980214258,
+   "cam2_to_cam3_ratio": 1.6361584008409884,
+   "closure_ms": null,
+   "click_cam1_s": 7.657
+  },
+  {
+   "take_id": "02_C0b_4",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.5258173212986204,
+     "delta_frames": 91.457581696221,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 2.08771045996649,
+     "xcorr_score": 0.10041786204495974,
+     "coarse_delta_s": 1.5258173212986204,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.9117692036215885
+    },
+    "cam3": {
+     "delta_s": -1.462888153696764,
+     "delta_frames": -87.68560361818764,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 2.579734228157677,
+     "xcorr_score": 0.09837659426267684,
+     "coarse_delta_s": -1.462888153696764,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.8242928167385344
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.9889470385706334,
+   "cam2_to_cam3_ratio": 2.860216325146933,
+   "closure_ms": -0.2415635752495291,
+   "click_cam1_s": 13.038
+  },
+  {
+   "take_id": "03_C1_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.5390087435331884,
+     "delta_frames": 32.30821639559571,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 3.0357715526023075,
+     "xcorr_score": 0.1143861825964318,
+     "coarse_delta_s": 0.5390087435331884,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.8511653869459224
+    },
+    "cam3": {
+     "delta_s": -1.3558797460294099,
+     "delta_frames": -81.27151324851607,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 3.196572343163497,
+     "xcorr_score": 0.11755197377490528,
+     "coarse_delta_s": -1.3558797460294099,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.0214587956488685
+    }
+   },
+   "cam2_to_cam3_direct_s": -1.8949342832427918,
+   "cam2_to_cam3_ratio": 2.804760057571265,
+   "closure_ms": -0.04579368019335561,
+   "click_cam1_s": 8.55
+  },
+  {
+   "take_id": "04_C2_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.9720131385123117,
+     "delta_frames": 58.26252578495375,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 4.295691102068359,
+     "xcorr_score": 0.18170619705815433,
+     "coarse_delta_s": 0.9720131385123117,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.06860752932743708
+    },
+    "cam3": {
+     "delta_s": -1.2190510371523673,
+     "delta_frames": -73.06999223690514,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 3.3898564605023855,
+     "xcorr_score": 0.21291826308015682,
+     "coarse_delta_s": -1.2190510371523673,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.3223545846999514
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.1915734634786306,
+   "cam2_to_cam3_ratio": 1.9158573411870383,
+   "closure_ms": -0.5092878139512322,
+   "click_cam1_s": 3.905
+  },
+  {
+   "take_id": "05_C3_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.2252386040160943,
+     "delta_frames": 73.44087536560005,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 1.8156089117359226,
+     "xcorr_score": 0.05297145896419781,
+     "coarse_delta_s": 1.2252386040160943,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -8.141601358425532
+    },
+    "cam3": {
+     "delta_s": -1.2720577119445884,
+     "delta_frames": -76.24721550117413,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 2.9113016405759606,
+     "xcorr_score": 0.07562462396764136,
+     "coarse_delta_s": -1.2720577119445884,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -9.894225551126738
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.5097695708900094,
+   "cam2_to_cam3_ratio": 1.3143703781416862,
+   "closure_ms": -12.47325492932714,
+   "click_cam1_s": 3.565
+  },
+  {
+   "take_id": "06_C4_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 2.5527376264344235,
+     "delta_frames": 153.0112463397257,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 2.2278924716726722,
+     "xcorr_score": 0.08375379360590529,
+     "coarse_delta_s": 2.5527376264344235,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -2.550074999895969
+    },
+    "cam3": {
+     "delta_s": -1.9030610631522644,
+     "delta_frames": -114.06959419494092,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.368199973945393,
+     "xcorr_score": 0.13265272011894658,
+     "coarse_delta_s": -1.9030610631522644,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 1.0345935229574934
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.455945455007421,
+   "cam2_to_cam3_ratio": 1.3328047939874976,
+   "closure_ms": -0.1467654207326632,
+   "click_cam1_s": 3.379
+  },
+  {
+   "take_id": "07_A1_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.7395386563210442,
+     "delta_frames": 44.327991387874775,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 5.271935189998806,
+     "xcorr_score": 0.18578185648937667,
+     "coarse_delta_s": 0.7395386563210442,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.0985623106836329
+    },
+    "cam3": {
+     "delta_s": -1.281714988864854,
+     "delta_frames": -76.8260732586326,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 6.9438972772507235,
+     "xcorr_score": 0.20995572465463735,
+     "coarse_delta_s": -1.281714988864854,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.3163096715231859
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.0210766857928864,
+   "cam2_to_cam3_ratio": 5.286869558746114,
+   "closure_ms": 0.17695939301188446,
+   "click_cam1_s": 3.89
+  },
+  {
+   "take_id": "07_A1_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.8483090881926868,
+     "delta_frames": 50.84769759396724,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 4.508184191847188,
+     "xcorr_score": 0.11876084714553754,
+     "coarse_delta_s": 0.8483090881926868,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.6591769374384739
+    },
+    "cam3": {
+     "delta_s": -1.47109732860562,
+     "delta_frames": -88.1776620542829,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.62252045000431,
+     "xcorr_score": 0.12145777983000357,
+     "coarse_delta_s": -1.47109732860562,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.14641740105457757
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.3198104821371577,
+   "cam2_to_cam3_ratio": 3.2982076819128103,
+   "closure_ms": -0.4040653388510691,
+   "click_cam1_s": 7.605
+  },
+  {
+   "take_id": "07_A1_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.6738519086390364,
+     "delta_frames": 40.39072379454764,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 5.944154110885469,
+     "xcorr_score": 0.14188223200308606,
+     "coarse_delta_s": 0.6738519086390364,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.42592869893849183
+    },
+    "cam3": {
+     "delta_s": -1.3856538684812525,
+     "delta_frames": -83.05617593294221,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 4.608459525755443,
+     "xcorr_score": 0.11976094800089646,
+     "coarse_delta_s": -1.3856538684812525,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.5426113319251726
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.0592002716307487,
+   "cam2_to_cam3_ratio": 3.7654880476281014,
+   "closure_ms": 0.30550548953988255,
+   "click_cam1_s": 4.927
+  },
+  {
+   "take_id": "08_A2_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.7248262872739138,
+     "delta_frames": 43.4461311053295,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 2.953851200506159,
+     "xcorr_score": 0.1036463255445285,
+     "coarse_delta_s": 0.7248262872739138,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 1.278981177073888
+    },
+    "cam3": {
+     "delta_s": -1.7000543662465748,
+     "delta_frames": -101.9013606141803,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 5.0691548189691815,
+     "xcorr_score": 0.1401479022467498,
+     "coarse_delta_s": -1.7000543662465748,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.22493264939271285
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.4246942770420317,
+   "cam2_to_cam3_ratio": 2.596240141688486,
+   "closure_ms": 0.1863764784570776,
+   "click_cam1_s": 2.5
+  },
+  {
+   "take_id": "08_A2_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.9120556613586922,
+     "delta_frames": 54.66867101051102,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 5.879161906673944,
+     "xcorr_score": 0.232050475506015,
+     "coarse_delta_s": 0.9120556613586922,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.6938723922474992
+    },
+    "cam3": {
+     "delta_s": -1.1859952255517954,
+     "delta_frames": -71.08862490819952,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 4.976099571699134,
+     "xcorr_score": 0.200276452331549,
+     "coarse_delta_s": -1.1859952255517954,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.8094489825759865
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.104099720822129,
+   "cam2_to_cam3_ratio": 2.5689548559589013,
+   "closure_ms": -6.048833911641395,
+   "click_cam1_s": 5.715
+  },
+  {
+   "take_id": "08_A2_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.6959191402113735,
+     "delta_frames": 41.7134349777047,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 8.77616907811287,
+     "xcorr_score": 0.2946406993192037,
+     "coarse_delta_s": 0.6959191402113735,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.3735988738263814
+    },
+    "cam3": {
+     "delta_s": -1.342192216920717,
+     "delta_frames": -80.45108193330971,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 5.749706941009771,
+     "xcorr_score": 0.2275915528539352,
+     "coarse_delta_s": -1.342192216920717,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.5092848888205026
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.0381057673979104,
+   "cam2_to_cam3_ratio": 5.701655262506778,
+   "closure_ms": 0.005589734180148298,
+   "click_cam1_s": 2.754
+  },
+  {
+   "take_id": "09_A3_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.3399765688954338,
+     "delta_frames": 20.37821591780822,
+     "method": "audio_xcorr",
+     "creation_delta_s": -0.0,
+     "xcorr_peak_ratio": 4.041750675699395,
+     "xcorr_score": 0.15292234641185995,
+     "coarse_delta_s": 0.3399765688954338,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.937603140941178
+    },
+    "cam3": {
+     "delta_s": -1.176813032061937,
+     "delta_frames": -70.53824368003619,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.498703324141326,
+     "xcorr_score": 0.1495427619248863,
+     "coarse_delta_s": -1.176813032061937,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.7728953366608948
+    }
+   },
+   "cam2_to_cam3_direct_s": -1.5168396645923867,
+   "cam2_to_cam3_ratio": 4.003077156895279,
+   "closure_ms": -0.05006363501570377,
+   "click_cam1_s": 2.278
+  },
+  {
+   "take_id": "09_A3_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.0,
+     "delta_frames": 59.94005994005994,
+     "method": "creation_time_fallback",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 1.1604208398721336,
+     "xcorr_score": 0.029357981454525367,
+     "coarse_delta_s": 0.36111198944252826,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.9643090496629156
+    },
+    "cam3": {
+     "delta_s": -1.1252320265368516,
+     "delta_frames": -67.446475117094,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 2.0586839569541886,
+     "xcorr_score": 0.05283686453086315,
+     "coarse_delta_s": -1.1252320265368516,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.5888181471445932
+    }
+   },
+   "cam2_to_cam3_direct_s": 0.24998207494905278,
+   "cam2_to_cam3_ratio": 1.0035675440775036,
+   "closure_ms": 1736.3260909284327,
+   "click_cam1_s": 11.471
+  },
+  {
+   "take_id": "09_A3_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.6677696275093674,
+     "delta_frames": 40.02615149906298,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 2.4809625304599034,
+     "xcorr_score": 0.058244693947692466,
+     "coarse_delta_s": 0.6677696275093674,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.5465782548837979
+    },
+    "cam3": {
+     "delta_s": -1.3450453088107572,
+     "delta_frames": -80.62209643221323,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 2.5761659238318924,
+     "xcorr_score": 0.0726661382769937,
+     "coarse_delta_s": -1.3450453088107572,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.0154098347882154
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.0127784774676822,
+   "cam2_to_cam3_ratio": 1.7107261879623659,
+   "closure_ms": 0.03645885244236524,
+   "click_cam1_s": 8.973
+  },
+  {
+   "take_id": "10_A4_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.0839989031860127,
+     "delta_frames": 64.97495923192884,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 3.560499281041077,
+     "xcorr_score": 0.1258376016681773,
+     "coarse_delta_s": 1.0839989031860127,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.671367753508548
+    },
+    "cam3": {
+     "delta_s": -1.4246197584099805,
+     "delta_frames": -85.39179371088794,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 4.349743130992781,
+     "xcorr_score": 0.12242376216170661,
+     "coarse_delta_s": -1.4246197584099805,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.18613463347310244
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.507008442620158,
+   "cam2_to_cam3_ratio": 3.551913039119211,
+   "closure_ms": 1.6102189758348686,
+   "click_cam1_s": 9.294
+  },
+  {
+   "take_id": "10_A4_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.1658959668769517,
+     "delta_frames": 69.88387413847862,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 4.652847804960069,
+     "xcorr_score": 0.13056020890782039,
+     "coarse_delta_s": 1.1658959668769517,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.8610696845703387
+    },
+    "cam3": {
+     "delta_s": -1.6250305392291806,
+     "delta_frames": -97.404427925825,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 3.7645774051693532,
+     "xcorr_score": 0.10092315537813225,
+     "coarse_delta_s": -1.6250305392291806,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.07593547581336679
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.7901518829805108,
+   "cam2_to_cam3_ratio": 3.565541564586232,
+   "closure_ms": 0.7746231256214742,
+   "click_cam1_s": 3.428
+  },
+  {
+   "take_id": "10_A4_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.6157985306504269,
+     "delta_frames": 36.91100083818743,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 4.711047417103197,
+     "xcorr_score": 0.16912118954526661,
+     "coarse_delta_s": 0.6157985306504269,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.0579656706448759
+    },
+    "cam3": {
+     "delta_s": -1.2125742567778721,
+     "delta_frames": -72.68177363303928,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 4.185500520293068,
+     "xcorr_score": 0.14248452137572667,
+     "coarse_delta_s": -1.2125742567778721,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.48980371925472355
+    }
+   },
+   "cam2_to_cam3_direct_s": -1.8271031594138205,
+   "cam2_to_cam3_ratio": 2.3145519121970217,
+   "closure_ms": 1.269628014478485,
+   "click_cam1_s": 7.727
+  },
+  {
+   "take_id": "11_A5_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.476001925194457,
+     "delta_frames": 28.53158392773968,
+     "method": "audio_xcorr",
+     "creation_delta_s": -0.0,
+     "xcorr_peak_ratio": 4.678645834972345,
+     "xcorr_score": 0.17039099276975986,
+     "coarse_delta_s": 0.476001925194457,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.20574940068019032
+    },
+    "cam3": {
+     "delta_s": -1.1068740211857904,
+     "delta_frames": -66.34609517597146,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 4.998215644200045,
+     "xcorr_score": 0.1278054012689259,
+     "coarse_delta_s": -1.1068740211857904,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.08235407002666761
+    }
+   },
+   "cam2_to_cam3_direct_s": -1.5825464819091453,
+   "cam2_to_cam3_ratio": 2.5281131142015014,
+   "closure_ms": 0.32946447110202826,
+   "click_cam1_s": 5.996
+  },
+  {
+   "take_id": "11_A5_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.0810161353902417,
+     "delta_frames": 64.79617195146304,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 5.742477048963351,
+     "xcorr_score": 0.18218515870030388,
+     "coarse_delta_s": 1.0810161353902417,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.8767172969623971
+    },
+    "cam3": {
+     "delta_s": -1.7853889022483012,
+     "delta_frames": -107.01631781708099,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.6569717901597825,
+     "xcorr_score": 0.1271969820571218,
+     "coarse_delta_s": -1.7853889022483012,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.6947059321653342
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.8659623849407057,
+   "cam2_to_cam3_ratio": 1.957298217016651,
+   "closure_ms": 0.4426526978372749,
+   "click_cam1_s": 8.051
+  },
+  {
+   "take_id": "12_B1_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 0.42863733839415114,
+     "delta_frames": 25.692547755893173,
+     "method": "audio_xcorr",
+     "creation_delta_s": -0.0,
+     "xcorr_peak_ratio": 4.334974874630437,
+     "xcorr_score": 0.11972253484478831,
+     "coarse_delta_s": 0.42863733839415114,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.04501439186674361
+    },
+    "cam3": {
+     "delta_s": -1.5492209867676214,
+     "delta_frames": -92.86039880725004,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 3.936094593089198,
+     "xcorr_score": 0.10905640761353114,
+     "coarse_delta_s": -1.5492209867676214,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.5678777808102495
+    }
+   },
+   "cam2_to_cam3_direct_s": -1.977940569865139,
+   "cam2_to_cam3_ratio": 2.9175023026387836,
+   "closure_ms": -0.08224470336654122,
+   "click_cam1_s": 3.501
+  },
+  {
+   "take_id": "12_B1_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.354838688393319,
+     "delta_frames": 81.20911219140773,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 4.0543290328316575,
+     "xcorr_score": 0.11603195242042076,
+     "coarse_delta_s": 1.354838688393319,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.13368898861426715
+    },
+    "cam3": {
+     "delta_s": -1.8768507758319872,
+     "delta_frames": -112.49854800191731,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 3.9533341789489973,
+     "xcorr_score": 0.10269651760886708,
+     "coarse_delta_s": -1.8768507758319872,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.15788794492686975
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.2317725064191696,
+   "cam2_to_cam3_ratio": 3.064156739834917,
+   "closure_ms": -0.08304219386309342,
+   "click_cam1_s": 11.871
+  },
+  {
+   "take_id": "12_B1_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.3170324844500805,
+     "delta_frames": 78.94300606094389,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 10.358192742021213,
+     "xcorr_score": 0.2791539245833695,
+     "coarse_delta_s": 1.3170324844500805,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.09020249353079635
+    },
+    "cam3": {
+     "delta_s": -1.4446032389424646,
+     "delta_frames": -86.58960473181605,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 4.386841745338652,
+     "xcorr_score": 0.18103759512473316,
+     "coarse_delta_s": -1.4446032389424646,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.38440036273368605
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.761935202176971,
+   "cam2_to_cam3_ratio": 8.01295461423725,
+   "closure_ms": -0.2994787844259008,
+   "click_cam1_s": 13.753
+  },
+  {
+   "take_id": "13_B2_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.4988512106545226,
+     "delta_frames": 89.84123140786349,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 4.6707418416083675,
+     "xcorr_score": 0.18010045545745637,
+     "coarse_delta_s": 1.4988512106545226,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.44544505868043416
+    },
+    "cam3": {
+     "delta_s": -2.0510919175140563,
+     "delta_frames": -122.94257247836501,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 5.442497991879609,
+     "xcorr_score": 0.15852102873396265,
+     "coarse_delta_s": -2.0510919175140563,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.015649868040782167
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.549951666228085,
+   "cam2_to_cam3_ratio": 5.5993756380217095,
+   "closure_ms": -0.008538059506008722,
+   "click_cam1_s": 4.191
+  },
+  {
+   "take_id": "13_B2_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.655057640559711,
+     "delta_frames": 99.20425417940326,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 2.160356832366267,
+     "xcorr_score": 0.0556112785216568,
+     "coarse_delta_s": 1.655057640559711,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.5906090093501462
+    },
+    "cam3": {
+     "delta_s": -1.7950945903814848,
+     "delta_frames": -107.59807734554354,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 3.788881865368724,
+     "xcorr_score": 0.10761908179854249,
+     "coarse_delta_s": -1.7950945903814848,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.4537524504148678
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.4500320400195554,
+   "cam2_to_cam3_ratio": 1.296632964314595,
+   "closure_ms": 0.1201909216401873,
+   "click_cam1_s": 3.285
+  },
+  {
+   "take_id": "13_B2_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 2.413098890598088,
+     "delta_frames": 144.64129214374154,
+     "method": "audio_xcorr",
+     "creation_delta_s": 3.0,
+     "xcorr_peak_ratio": 9.470281614901092,
+     "xcorr_score": 0.3182716655010665,
+     "coarse_delta_s": 2.413098890598088,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.3360383096210171
+    },
+    "cam3": {
+     "delta_s": -1.755108824663234,
+     "delta_frames": -105.2013281516424,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 7.28447496678368,
+     "xcorr_score": 0.23793667378841898,
+     "coarse_delta_s": -1.755108824663234,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.3831229778922989
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.1683025591454586,
+   "cam2_to_cam3_ratio": 4.887205798271939,
+   "closure_ms": -0.09484388413693523,
+   "click_cam1_s": 13.802
+  },
+  {
+   "take_id": "13_B2_4",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.5381662857721972,
+     "delta_frames": 92.19777936696487,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 4.419166225991869,
+     "xcorr_score": 0.13237623482154243,
+     "coarse_delta_s": 1.5381662857721972,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.15292514272687185
+    },
+    "cam3": {
+     "delta_s": -1.9870100831704018,
+     "delta_frames": -119.10150348673737,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 5.4558247938490965,
+     "xcorr_score": 0.1565737348253484,
+     "coarse_delta_s": -1.9870100831704018,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.22072357098682005
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.525867181368389,
+   "cam2_to_cam3_ratio": 4.100457280183063,
+   "closure_ms": -0.6908124257902273,
+   "click_cam1_s": 8.348
+  },
+  {
+   "take_id": "14_D1_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.9030329988922121,
+     "delta_frames": 114.06791202151122,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 5.244937718151777,
+     "xcorr_score": 0.14213881417420665,
+     "coarse_delta_s": 1.9030329988922121,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.23761228210696572
+    },
+    "cam3": {
+     "delta_s": -2.0761553458275848,
+     "delta_frames": -124.4448758737813,
+     "method": "audio_xcorr",
+     "creation_delta_s": -3.0,
+     "xcorr_peak_ratio": 5.0552599127297935,
+     "xcorr_score": 0.1348254614497251,
+     "coarse_delta_s": -2.0761553458275848,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.3295023525452052
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.9795936867351536,
+   "cam2_to_cam3_ratio": 3.114981182525193,
+   "closure_ms": -0.40534201535638203,
+   "click_cam1_s": 6.802
+  },
+  {
+   "take_id": "14_D1_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.6199374767286625,
+     "delta_frames": 97.09914945426549,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 4.601945035092063,
+     "xcorr_score": 0.15560408849233284,
+     "coarse_delta_s": 1.6199374767286625,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.5116351588528687
+    },
+    "cam3": {
+     "delta_s": -1.597193868289121,
+     "delta_frames": -95.7358962011461,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.1210470615356565,
+     "xcorr_score": 0.12312455390927264,
+     "coarse_delta_s": -1.597193868289121,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.20957403975535271
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.217080822665689,
+   "cam2_to_cam3_ratio": 4.951475508069709,
+   "closure_ms": 0.05052235209404898,
+   "click_cam1_s": 5.333
+  },
+  {
+   "take_id": "15_D2_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.7146224601264695,
+     "delta_frames": 102.77457303455361,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 2.498509048799811,
+     "xcorr_score": 0.05982308894017703,
+     "coarse_delta_s": 1.7146224601264695,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.6268201890070486
+    },
+    "cam3": {
+     "delta_s": -3.1643977097197222,
+     "delta_frames": -189.67418839478853,
+     "method": "audio_xcorr",
+     "creation_delta_s": -4.0,
+     "xcorr_peak_ratio": 2.096632284626453,
+     "xcorr_score": 0.053702150868922736,
+     "coarse_delta_s": -3.1643977097197222,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.41479320056168945
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.877970806411037,
+   "cam2_to_cam3_ratio": 1.2347329595221377,
+   "closure_ms": 1.0493634351541914,
+   "click_cam1_s": 6.455
+  },
+  {
+   "take_id": "15_D2_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.9370065749730598,
+     "delta_frames": 116.10429020817541,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 4.4705065693209995,
+     "xcorr_score": 0.14258710462254273,
+     "coarse_delta_s": 1.9370065749730598,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.49780808104014795
+    },
+    "cam3": {
+     "delta_s": -2.0717677852499916,
+     "delta_frames": -124.18188522976972,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.9820655802649885,
+     "xcorr_score": 0.15749233207472693,
+     "coarse_delta_s": -2.0717677852499916,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.6918970257893307
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.008688693068007,
+   "cam2_to_cam3_ratio": 2.617576784025738,
+   "closure_ms": 0.08566715504457534,
+   "click_cam1_s": 5.913
+  },
+  {
+   "take_id": "16_D3_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.544179898272104,
+     "delta_frames": 92.55823566066557,
+     "method": "audio_xcorr_via_cam3",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 1.4467030749254157,
+     "xcorr_score": 0.05700487362736118,
+     "coarse_delta_s": 1.544179898272104,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -3.2948572669031364
+    },
+    "cam3": {
+     "delta_s": -1.8559061625899533,
+     "delta_frames": -111.24312662876844,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 1.89645667628174,
+     "xcorr_score": 0.046726725409566724,
+     "coarse_delta_s": -1.8559061625899533,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -3.371865449522147
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.4000860608620576,
+   "cam2_to_cam3_ratio": 1.4467030749254157,
+   "closure_ms": null,
+   "click_cam1_s": 6.237
+  },
+  {
+   "take_id": "16_D3_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.7268114394070018,
+     "delta_frames": 103.50518118323687,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 2.824416681112175,
+     "xcorr_score": 0.08054733401395567,
+     "coarse_delta_s": 1.7268114394070018,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.6624572603132037
+    },
+    "cam3": {
+     "delta_s": -2.5931163343516244,
+     "delta_frames": -155.43154851258487,
+     "method": "audio_xcorr",
+     "creation_delta_s": -3.0,
+     "xcorr_peak_ratio": 3.295585306604412,
+     "xcorr_score": 0.0931923425625929,
+     "coarse_delta_s": -2.5931163343516244,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.04838689726693701
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.319374416907729,
+   "cam2_to_cam3_ratio": 2.6010718591438917,
+   "closure_ms": 0.5533568508972166,
+   "click_cam1_s": 6.056
+  },
+  {
+   "take_id": "17_D4_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.7782979522416742,
+     "delta_frames": 106.5912858486518,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 1.7702861217714485,
+     "xcorr_score": 0.0415824178215461,
+     "coarse_delta_s": 1.7782979522416742,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.6192898824249369
+    },
+    "cam3": {
+     "delta_s": -1.802083128954605,
+     "delta_frames": -108.0169707665098,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 2.9649998860296165,
+     "xcorr_score": 0.07469224881181048,
+     "coarse_delta_s": -1.802083128954605,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.4091062696300014
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.5803089037660962,
+   "cam2_to_cam3_ratio": 1.1284646341380482,
+   "closure_ms": 0.07217743018327383,
+   "click_cam1_s": 2.63
+  },
+  {
+   "take_id": "17_D4_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.3509104155557883,
+     "delta_frames": 80.97365128206523,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 6.779151399323806,
+     "xcorr_score": 0.1872819324793912,
+     "coarse_delta_s": 1.3509104155557883,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.676940814694035
+    },
+    "cam3": {
+     "delta_s": -1.5269861496590977,
+     "delta_frames": -91.52764133820766,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 6.729873406687139,
+     "xcorr_score": 0.18398567517041972,
+     "coarse_delta_s": -1.5269861496590977,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.23738424126349855
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.8777090621302723,
+   "cam2_to_cam3_ratio": 4.710298555752245,
+   "closure_ms": 0.18750308461358145,
+   "click_cam1_s": 3.485
+  },
+  {
+   "take_id": "18_E1_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.5510518592676337,
+     "delta_frames": 92.97014141464338,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 5.556641558100134,
+     "xcorr_score": 0.137729360752166,
+     "coarse_delta_s": 1.5510518592676337,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.0530224759488647
+    },
+    "cam3": {
+     "delta_s": -3.360954512320507,
+     "delta_frames": -201.4558149243061,
+     "method": "audio_xcorr",
+     "creation_delta_s": -4.0,
+     "xcorr_peak_ratio": 6.166757521194655,
+     "xcorr_score": 0.18984360179182827,
+     "coarse_delta_s": -3.360954512320507,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.2316163195741865
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.9120315705519975,
+   "cam2_to_cam3_ratio": 4.388131367171059,
+   "closure_ms": -0.025198963857292256,
+   "click_cam1_s": 7.419
+  },
+  {
+   "take_id": "18_E1_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 2.102999459609536,
+     "delta_frames": 126.05391366290924,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 6.418856574732495,
+     "xcorr_score": 0.16199204852081858,
+     "coarse_delta_s": 2.102999459609536,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.9845299369271743
+    },
+    "cam3": {
+     "delta_s": -1.6319842293897175,
+     "delta_frames": -97.8212325308522,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.709994755465418,
+     "xcorr_score": 0.13594413186606466,
+     "coarse_delta_s": -1.6319842293897175,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.661118335173569
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.735022959816846,
+   "cam2_to_cam3_ratio": 2.2102980792233913,
+   "closure_ms": -0.03927081759275097,
+   "click_cam1_s": 9.848
+  },
+  {
+   "take_id": "18_E1_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.6358295356736543,
+     "delta_frames": 98.05172041999926,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 3.645606063425592,
+     "xcorr_score": 0.08421228672690804,
+     "coarse_delta_s": 1.6358295356736543,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.3501336658391665
+    },
+    "cam3": {
+     "delta_s": -1.835830413793338,
+     "delta_frames": -110.03978504255771,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 3.4636602406746873,
+     "xcorr_score": 0.10227544976270504,
+     "coarse_delta_s": -1.835830413793338,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.023425306530498347
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.47136662000154,
+   "cam2_to_cam3_ratio": 1.7231765265587917,
+   "closure_ms": 0.29332946545218874,
+   "click_cam1_s": 14.262
+  },
+  {
+   "take_id": "19_E2_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.4406161453078563,
+     "delta_frames": 86.35061810037101,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 3.044970400900609,
+     "xcorr_score": 0.07217240901346864,
+     "coarse_delta_s": 1.4406161453078563,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.1915316189367786
+    },
+    "cam3": {
+     "delta_s": -3.0148705671257665,
+     "delta_frames": -180.71152250504093,
+     "method": "audio_xcorr",
+     "creation_delta_s": -3.0,
+     "xcorr_peak_ratio": 3.7173154906555705,
+     "xcorr_score": 0.09103948471640098,
+     "coarse_delta_s": -3.0148705671257665,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.5988402551733998
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.4556980051186335,
+   "cam2_to_cam3_ratio": 1.5785183289219245,
+   "closure_ms": -0.21129268501044862,
+   "click_cam1_s": 6.238
+  },
+  {
+   "take_id": "19_E2_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.910105144678869,
+     "delta_frames": 114.49181686386827,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 4.907106079282577,
+     "xcorr_score": 0.176792422600097,
+     "coarse_delta_s": 1.910105144678869,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.023574595810942
+    },
+    "cam3": {
+     "delta_s": -1.9348322562888685,
+     "delta_frames": -115.9739614159162,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 5.927933108623198,
+     "xcorr_score": 0.15668004241221703,
+     "coarse_delta_s": -1.9348322562888685,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.7686622038813766
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.844988538390626,
+   "cam2_to_cam3_ratio": 4.688803095715855,
+   "closure_ms": -0.051137422888587025,
+   "click_cam1_s": 4.705
+  },
+  {
+   "take_id": "19_E2_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.5721987279954226,
+     "delta_frames": 94.23768599373162,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 3.9088537756156145,
+     "xcorr_score": 0.13934615861521985,
+     "coarse_delta_s": 1.5721987279954226,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.20789701686612716
+    },
+    "cam3": {
+     "delta_s": -2.021947180493482,
+     "delta_frames": -121.19563519441449,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 3.891074190457858,
+     "xcorr_score": 0.17720963011654636,
+     "coarse_delta_s": -2.021947180493482,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.39274407987772975
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.5939172748804484,
+   "cam2_to_cam3_ratio": 3.815666548915605,
+   "closure_ms": 0.22863360845576608,
+   "click_cam1_s": 14.017
+  },
+  {
+   "take_id": "20_E3_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.8073595340886004,
+     "delta_frames": 108.33323880650951,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 3.1939286602659505,
+     "xcorr_score": 0.08107164218779547,
+     "coarse_delta_s": 1.8073595340886004,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 39.64046591139959
+    },
+    "cam3": {
+     "delta_s": -1.8643483294256873,
+     "delta_frames": -111.74915061492631,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.068619390461817,
+     "xcorr_score": 0.0976496846111016,
+     "coarse_delta_s": -1.8643483294256873,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.00201661757068905
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.671997410622223,
+   "cam2_to_cam3_ratio": 2.341005943631883,
+   "closure_ms": -0.28954710793505,
+   "click_cam1_s": 4.648
+  },
+  {
+   "take_id": "20_E3_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 2.073846146420813,
+     "delta_frames": 124.30646232292584,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 6.076383965332716,
+     "xcorr_score": 0.1575096348868844,
+     "coarse_delta_s": 2.073846146420813,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.09638346378869755
+    },
+    "cam3": {
+     "delta_s": -1.61280471506223,
+     "delta_frames": -96.67161129244136,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.618073429127497,
+     "xcorr_score": 0.12412451562708768,
+     "coarse_delta_s": -1.61280471506223,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.10345133617533975
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.68676634287457,
+   "cam2_to_cam3_ratio": 3.390958035829186,
+   "closure_ms": -0.11548139152728254,
+   "click_cam1_s": 7.128
+  },
+  {
+   "take_id": "20_E3_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.6287210872870375,
+     "delta_frames": 97.62563959762463,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 2.455131875485541,
+     "xcorr_score": 0.08350317857471369,
+     "coarse_delta_s": 1.6287210872870375,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.8497866643476755
+    },
+    "cam3": {
+     "delta_s": -2.06194653421734,
+     "delta_frames": -123.59319885418621,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 4.670999920458547,
+     "xcorr_score": 0.1289357567127158,
+     "coarse_delta_s": -2.06194653421734,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.3575262564700097
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.690023925252872,
+   "cam2_to_cam3_ratio": 3.2508630020753775,
+   "closure_ms": 0.6436962515049345,
+   "click_cam1_s": 7.755
+  },
+  {
+   "take_id": "21_E4_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.570924246630876,
+     "delta_frames": 94.16129350434821,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 6.484791776850968,
+     "xcorr_score": 0.15125972511609811,
+     "coarse_delta_s": 1.570924246630876,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.0625800018578957
+    },
+    "cam3": {
+     "delta_s": -1.380015039955401,
+     "delta_frames": -82.71818421311094,
+     "method": "audio_xcorr",
+     "creation_delta_s": -1.0,
+     "xcorr_peak_ratio": 5.203120518494908,
+     "xcorr_score": 0.1455759799018298,
+     "coarse_delta_s": -1.380015039955401,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.446225762334052
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.9510040404493716,
+   "cam2_to_cam3_ratio": 4.0803943885661935,
+   "closure_ms": -0.06475386309466558,
+   "click_cam1_s": 8.927
+  },
+  {
+   "take_id": "21_E4_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.548339243268233,
+     "delta_frames": 92.80754704904493,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 2.527317597654533,
+     "xcorr_score": 0.07992264617148,
+     "coarse_delta_s": 1.548339243268233,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.0015638264894733
+    },
+    "cam3": {
+     "delta_s": -1.5965786186192021,
+     "delta_frames": -95.69901809905308,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 2.8041674108404533,
+     "xcorr_score": 0.10904683797906776,
+     "coarse_delta_s": -1.5965786186192021,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.10389641720666987
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.1455079278563294,
+   "cam2_to_cam3_ratio": 1.6187469153201748,
+   "closure_ms": -0.5900659688941232,
+   "click_cam1_s": 5.59
+  },
+  {
+   "take_id": "22_F1_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.4427113790003983,
+     "delta_frames": 86.4762065334904,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 1.9260740557695832,
+     "xcorr_score": 0.07178841786363453,
+     "coarse_delta_s": 1.4427113790003983,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.6294414787030291
+    },
+    "cam3": {
+     "delta_s": -3.070898563689178,
+     "delta_frames": -184.06984397737332,
+     "method": "audio_xcorr",
+     "creation_delta_s": -3.0,
+     "xcorr_peak_ratio": 3.0440514708167035,
+     "xcorr_score": 0.0993266142810815,
+     "coarse_delta_s": -3.070898563689178,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.24494356180866816
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.513019195970426,
+   "cam2_to_cam3_ratio": 1.010176977984182,
+   "closure_ms": 0.5907467191509568,
+   "click_cam1_s": 3.407
+  },
+  {
+   "take_id": "22_F1_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.5823383387652623,
+     "delta_frames": 94.8454548710447,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 2.4881957285419385,
+     "xcorr_score": 0.08831182796716101,
+     "coarse_delta_s": 1.5823383387652623,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.170510147136838
+    },
+    "cam3": {
+     "delta_s": -5.8199687458906855,
+     "delta_frames": -348.84927547796315,
+     "method": "audio_xcorr",
+     "creation_delta_s": -6.0,
+     "xcorr_peak_ratio": 4.931676470433843,
+     "xcorr_score": 0.1232939245896193,
+     "coarse_delta_s": -5.8199687458906855,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.031072209353624203
+    }
+   },
+   "cam2_to_cam3_direct_s": -7.402555209220186,
+   "cam2_to_cam3_ratio": 2.1489903408445463,
+   "closure_ms": -0.24812456423842377,
+   "click_cam1_s": 6.723
+  },
+  {
+   "take_id": "22_F1_3",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.6680393670608697,
+     "delta_frames": 99.98237964400818,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 2.4646624001851634,
+     "xcorr_score": 0.0945681256717259,
+     "coarse_delta_s": 1.6680393670608697,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -2.218373843602194
+    },
+    "cam3": {
+     "delta_s": -2.373321897813893,
+     "delta_frames": -142.25705681202155,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 2.3724953791115384,
+     "xcorr_score": 0.07838849956817998,
+     "coarse_delta_s": -2.373321897813893,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.3062044186967796
+    }
+   },
+   "cam2_to_cam3_direct_s": -4.035842902568872,
+   "cam2_to_cam3_ratio": 1.2728103156366612,
+   "closure_ms": 5.51836230589106,
+   "click_cam1_s": 5.418
+  },
+  {
+   "take_id": "24_C0b_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.6929881240125328,
+     "delta_frames": 101.47780963112085,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 3.8251538890398042,
+     "xcorr_score": 0.09416884125081343,
+     "coarse_delta_s": 1.6929881240125328,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -8.936412787877543
+    },
+    "cam3": {
+     "delta_s": -1.9379934089162212,
+     "delta_frames": -116.16344109387938,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 3.2858120964159983,
+     "xcorr_score": 0.080301404889605,
+     "coarse_delta_s": -1.9379934089162212,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.7650235133151
+    }
+   },
+   "cam2_to_cam3_direct_s": -3.6309657808409663,
+   "cam2_to_cam3_ratio": 1.5993480426896791,
+   "closure_ms": 0.01575208778740489,
+   "click_cam1_s": 5.702
+  },
+  {
+   "take_id": "24_C0b_2",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 1.3472671300972692,
+     "delta_frames": 80.75527253330284,
+     "method": "audio_xcorr",
+     "creation_delta_s": 1.0,
+     "xcorr_peak_ratio": 4.238207784623896,
+     "xcorr_score": 0.1083337186374642,
+     "coarse_delta_s": 1.3472671300972692,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -1.0544007580151629
+    },
+    "cam3": {
+     "delta_s": -1.4288837978547049,
+     "delta_frames": -85.6473804907915,
+     "method": "audio_xcorr",
+     "creation_delta_s": -2.0,
+     "xcorr_peak_ratio": 6.470180344822382,
+     "xcorr_score": 0.1540809268819945,
+     "coarse_delta_s": -1.4288837978547049,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 0.5406325752173871
+    }
+   },
+   "cam2_to_cam3_direct_s": -2.776240068066664,
+   "cam2_to_cam3_ratio": 3.04197456927236,
+   "closure_ms": -0.0891401146895987,
+   "click_cam1_s": 4.807
+  },
+  {
+   "take_id": "23_C0a_1",
+   "fps": 59.94005994005994,
+   "cams": {
+    "cam1": {
+     "delta_s": 0.0,
+     "delta_frames": 0.0,
+     "method": "reference"
+    },
+    "cam2": {
+     "delta_s": 2.3770425999986786,
+     "delta_frames": 142.4800759239967,
+     "method": "audio_xcorr",
+     "creation_delta_s": 2.0,
+     "xcorr_peak_ratio": 4.547894883015473,
+     "xcorr_score": 0.13887401970754837,
+     "coarse_delta_s": 2.3770425999986786,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": 1.1007195338711426
+    },
+    "cam3": {
+     "delta_s": -2.788929778513307,
+     "delta_frames": -167.1686180927057,
+     "method": "audio_xcorr",
+     "creation_delta_s": -3.0,
+     "xcorr_peak_ratio": 7.476567293677183,
+     "xcorr_score": 0.21690622336356527,
+     "coarse_delta_s": -2.788929778513307,
+     "audio_minus_video_start_s": 0.0,
+     "click_window_minus_global_ms": -0.16147137836878755
+    }
+   },
+   "cam2_to_cam3_direct_s": -5.165374125427893,
+   "cam2_to_cam3_ratio": 5.296109185748492,
+   "closure_ms": 0.598253084092903,
+   "click_cam1_s": 4.878
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "source_checkpoint": "runs/research/p1g_ball_all_long_s2/model_1499.pt",
+  "source_job": {
+    "name": "p1g_ball_all_long_s2",
+    "args": [
+      "train-gpu",
+      "so3_absolute/ball",
+      "--config",
+      "configs/research/t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_ball_all_long_s2",
+      "algo.seed=2"
+    ],
+    "run_args": [
+      "train-gpu",
+      "so3_absolute/ball",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long_s2/config_0_t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_ball_all_long_s2",
+      "algo.seed=2"
+    ],
+    "configs": [
+      {
+        "source": "configs/research/t1_all.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_ball_all_long_s2/config_0_t1_all.yaml",
+        "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+      }
+    ],
+    "snapshot": "b475cb3e4a92bd55",
+    "git_head": "e1e08ec022d2741f43b4157031762bcad25362a1",
+    "created": 1794343013.6631017,
+    "state": "finished",
+    "note": {
+      "gpu_admission": {
+        "guard_owned": true,
+        "time": 1794343006.6348183,
+        "profile": {
+          "num_envs": 4096,
+          "estimated_peak_mib": 12288,
+          "exclusive": false,
+          "large_network": true
+        },
+        "memory": {
+          "total_mib": 24564.0,
+          "used_mib": 5877.0,
+          "free_mib": 18687.0
+        },
+        "reason": "memory and warmup checks passed (estimate, not a reservation)"
+      }
+    },
+    "supervisor_pid": 205220,
+    "supervisor_started": "5559927",
+    "child_pid": 205221,
+    "child_started": "5559943",
+    "started": 1794343013.833068,
+    "exit_code": 0,
+    "ended": 1794349775.0916276
+  },
+  "training_seed": 2,
+  "checkpoint": "models/p1_ball_v3.pt",
+  "checkpoint_sha256": "5bd2f7c4d998d40bc867273bdfac6fe9d7485b1ccdc3c9b2984d094859c97b40",
+  "config": "configs/selected/p1_ball_v3.yaml",
+  "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "actual_interactions": 147456000,
+  "candidate_manifest": "evaluations/research_20261110/p1_ball_v3_candidate_253.yaml",
+  "candidate_manifest_sha256": "3eab30ecf8690bda2637a0df90bb9bef74cd3e756fca3583bd3f03d9963cccf5",
+  "previous_manifest_sha256": "c584349cbfe7394839714c9be48deb9f3a3130df7719158f5772b9b09b7596ea",
+  "previous_ball_sha256": "11e20910213f53245afa41623bae22d07164c92fc882f9f92e3b23859ff0b533",
+  "official_eval_config_equal": true,
+  "grade_input_manifest": "submission.ball-v3-candidate-253.yaml",
+  "selection_state": "prepared_not_selected"
+}

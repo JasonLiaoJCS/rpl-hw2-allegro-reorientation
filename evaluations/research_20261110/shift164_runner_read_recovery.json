@@ -1,0 +1,83 @@
+{
+  "event": "Runner exited on transient read_job FileNotFound during cmd_start; original evaluation finished successfully.",
+  "job": {
+    "name": "p3_cpu_teacher_s3_seed400",
+    "args": [
+      "eval",
+      "adapt/yaw_absolute/ball",
+      "runs/research/p3_rma_s3/adaptation/round_007/best.pt",
+      "--config",
+      "configs/selected/p3_rma_v1.yaml",
+      "--episodes",
+      "64",
+      "--num-envs",
+      "16",
+      "--seed",
+      "400",
+      "--out",
+      "evaluations/research_20261110/p3_cpu_teacher_s3_seed400.json"
+    ],
+    "run_args": [
+      "eval",
+      "adapt/yaw_absolute/ball",
+      "runs/research/p3_rma_s3/adaptation/round_007/best.pt",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p3_cpu_teacher_s3_seed400/config_0_p3_rma_v1.yaml",
+      "--episodes",
+      "64",
+      "--num-envs",
+      "16",
+      "--seed",
+      "400",
+      "--out",
+      "evaluations/research_20261110/p3_cpu_teacher_s3_seed400.json"
+    ],
+    "configs": [
+      {
+        "source": "configs/selected/p3_rma_v1.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p3_cpu_teacher_s3_seed400/config_0_p3_rma_v1.yaml",
+        "sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e"
+      }
+    ],
+    "snapshot": "287e5a6db2c76dc0",
+    "git_head": "f889191f93422fb74705feafa0b8c95d2461b2b4",
+    "created": 1794283894.707198,
+    "state": "finished",
+    "supervisor_pid": 41750,
+    "supervisor_started": "4555091",
+    "child_pid": 41751,
+    "child_started": "4555110",
+    "started": 1794283894.9153898,
+    "exit_code": 0,
+    "ended": 1794283955.116988
+  },
+  "queue_after": {
+    "name": "p3_cpu_teacher_s3_seed400",
+    "args": [
+      "eval",
+      "adapt/yaw_absolute/ball",
+      "runs/research/p3_rma_s3/adaptation/round_007/best.pt",
+      "--config",
+      "configs/selected/p3_rma_v1.yaml",
+      "--episodes",
+      "64",
+      "--num-envs",
+      "16",
+      "--seed",
+      "400",
+      "--out",
+      "evaluations/research_20261110/p3_cpu_teacher_s3_seed400.json"
+    ],
+    "state": "finished",
+    "added": 1794283387.7158346,
+    "after": [],
+    "started": 1794283894.9153898,
+    "ended": 1794283955.116988,
+    "recovery_note": "Original evaluation completed; queue launcher transient job.json read crashed, restart found existing successful job. Restored from job.json and64-row result, not rerun."
+  },
+  "result_sha256": "8dca8c284a41ef06fd15a5c91b084715238eeba759f81f02b13c4b57c87496bc",
+  "runner_log_sha256": "95e7716412dd7f25fedb838981e03eecafe6d3eee0dcdc7df557455dde05cd4b",
+  "fix": "read_job retries missing/malformed JSON up to5reads with4*50ms sleeps; persistent error propagates.",
+  "test_result": "Before:1pass,2fail,2error. After:5pass.",
+  "not_proven": "Underlying filesystem/atomic-replace mechanism has not been reproduced; this is bounded read resilience."
+}

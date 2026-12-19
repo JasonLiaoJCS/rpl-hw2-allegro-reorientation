@@ -1,0 +1,119 @@
+/opt/hw2/UniLab/src/unilab/base/entity.py:1356: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  else torch.from_numpy(np.ascontiguousarray(source)).to(
+{"z_threshold": 0.125, "control_dt_s": 0.05, "sim_dt_s": 0.005, "physics_steps_per_control": 10, "model": "<HW2>/github_repo/src/hw2_dexhand/assets/robots/allegro_hand/scene_ball.xml"}
+official_cache {
+ "n": 1000,
+ "initial_penetration_mm_p5_25_50_75_95": [
+  0.19,
+  0.32,
+  0.46,
+  0.58,
+  0.76
+ ],
+ "frac_initial_penetration_gt_1mm": 0.015,
+ "frac_initial_penetration_gt_3mm": 0.005,
+ "initial_hand_contacts_median": 3.0,
+ "survival_ball_above_drop_height": {
+  "0.05s": 0.993,
+  "0.15s": 0.711,
+  "0.5s": 0.486,
+  "1.0s": 0.483,
+  "2.0s": 0.481,
+  "3.0s": 0.48
+ },
+ "frac_held_3s_with_contact": 0.48,
+ "peak_ball_speed_first_0p15s_m_per_s_p5_25_50_75_95": [
+  0.01,
+  0.03,
+  0.05,
+  0.06,
+  0.1
+ ],
+ "ball_displacement_mm_median_at": {
+  "0.05s": 0.21,
+  "0.15s": 1.48,
+  "0.5s": 2.6,
+  "1.0s": 2.56,
+  "2.0s": 2.57,
+  "3.0s": 2.58
+ },
+ "ball_displacement_mm_p95_at_0p5s": 5.8,
+ "among_alive_0p5s": {
+  "frac": 0.486,
+  "max_joint_move_rad_p50_p95": [
+   0.02,
+   0.03
+  ],
+  "ball_rotation_deg_p50_p95": [
+   1.67,
+   4.54
+  ],
+  "ball_speed_m_per_s_p50_p95": [
+   0.0,
+   0.0
+  ],
+  "frac_ball_speed_lt_1cm_per_s": 0.9938
+ },
+ "max_joint_error_rad_p50_p95": [
+  0.02,
+  0.03
+ ]
+}
+human_verified_v3 {
+ "n": 1000,
+ "initial_penetration_mm_p5_25_50_75_95": [
+  0.53,
+  0.59,
+  0.84,
+  1.82,
+  3.03
+ ],
+ "frac_initial_penetration_gt_1mm": 0.447,
+ "frac_initial_penetration_gt_3mm": 0.056,
+ "initial_hand_contacts_median": 3.0,
+ "survival_ball_above_drop_height": {
+  "0.05s": 1.0,
+  "0.15s": 1.0,
+  "0.5s": 0.803,
+  "1.0s": 0.802,
+  "2.0s": 0.802,
+  "3.0s": 0.802
+ },
+ "frac_held_3s_with_contact": 0.802,
+ "peak_ball_speed_first_0p15s_m_per_s_p5_25_50_75_95": [
+  0.02,
+  0.03,
+  0.06,
+  0.11,
+  0.22
+ ],
+ "ball_displacement_mm_median_at": {
+  "0.05s": 0.96,
+  "0.15s": 2.48,
+  "0.5s": 2.99,
+  "1.0s": 2.94,
+  "2.0s": 2.98,
+  "3.0s": 3.0
+ },
+ "ball_displacement_mm_p95_at_0p5s": 9.22,
+ "among_alive_0p5s": {
+  "frac": 0.803,
+  "max_joint_move_rad_p50_p95": [
+   0.03,
+   0.06
+  ],
+  "ball_rotation_deg_p50_p95": [
+   3.23,
+   9.61
+  ],
+  "ball_speed_m_per_s_p50_p95": [
+   0.0,
+   0.0
+  ],
+  "frac_ball_speed_lt_1cm_per_s": 0.995
+ },
+ "max_joint_error_rad_p50_p95": [
+  0.03,
+  0.11
+ ]
+}

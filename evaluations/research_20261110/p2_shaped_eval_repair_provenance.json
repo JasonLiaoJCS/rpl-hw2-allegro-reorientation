@@ -1,0 +1,41 @@
+{
+  "source_job": "p2g_shaped_2048",
+  "training_snapshot": "1607a09e5e79b626",
+  "training_config_sha256": "b7259a4a82d35b738288d6ec298a4e8e351829d12d4a3e2d5c7a7cda2589d2b7",
+  "evaluation_config": "configs/evaluation/p2_shaped_2048.yaml",
+  "evaluation_config_sha256": "db6f1a4be923470c0fdf144069b3d9ac97b536d2de7e5b6329aa6ebde650dd4a",
+  "only_overlay_change": "Removed reward root, leaving the official default rewards in evaluation",
+  "offending_term": "reward.progress.params.entity_name=objects and multi-body tensor names",
+  "reason": "Official multi evaluator builds three separate scenes, each naming the object entity object",
+  "removed_reward_terms": [
+    "progress",
+    "drop",
+    "action_rate"
+  ],
+  "contracts": [
+    {
+      "object": "ball",
+      "actor_and_action_unchanged": true,
+      "actor_violations": [],
+      "contract_sha256": "42e112fbf526faa02bcfaff47706c07de89362ed84b62f2e9b4733a66ad9a230"
+    },
+    {
+      "object": "cube",
+      "actor_and_action_unchanged": true,
+      "actor_violations": [],
+      "contract_sha256": "42e112fbf526faa02bcfaff47706c07de89362ed84b62f2e9b4733a66ad9a230"
+    },
+    {
+      "object": "cylinder",
+      "actor_and_action_unchanged": true,
+      "actor_violations": [],
+      "contract_sha256": "42e112fbf526faa02bcfaff47706c07de89362ed84b62f2e9b4733a66ad9a230"
+    }
+  ],
+  "checkpoint": "runs/research/p2g_shaped_2048/model_2999.pt",
+  "checkpoint_sha256": "bf057a0265c238d40f5690030e4a9fa34bcbf62295b89e7c35332844fd2648b1",
+  "training_samples": 147456000,
+  "baseline_p2_v3_samples": 147505152,
+  "sample_difference_vs_p2_v3": -49152,
+  "limits": "Evaluation-only overlay repair. No source, actor observation, physical grading rule or checkpoint modification. Actual sample counts are stated; the resumed baseline has one extra PPO batch, so these runs are not exactly equal-cost."
+}

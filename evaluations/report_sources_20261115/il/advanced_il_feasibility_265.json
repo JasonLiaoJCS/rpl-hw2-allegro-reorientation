@@ -1,0 +1,219 @@
+{
+  "multi_experts": {
+    "ball": {
+      "expert_actor_layers": [
+        [
+          1024,
+          115
+        ],
+        [
+          512,
+          1024
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          16,
+          256
+        ]
+      ],
+      "multi_actor_layers": [
+        [
+          512,
+          109
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          128,
+          256
+        ],
+        [
+          16,
+          128
+        ]
+      ],
+      "expert_policy_terms": [
+        "joint_pos",
+        "joint_target",
+        "object_pos",
+        "goal_rel_quat",
+        "object_lin_vel",
+        "object_ang_vel"
+      ],
+      "multi_policy_terms": [
+        "joint_pos",
+        "joint_target",
+        "object_pos",
+        "goal_rel_quat"
+      ],
+      "expert_only_terms": [
+        "object_lin_vel",
+        "object_ang_vel"
+      ],
+      "same_order_and_definition_after_projection": true,
+      "same_actions": true
+    },
+    "cube": {
+      "expert_actor_layers": [
+        [
+          1024,
+          119
+        ],
+        [
+          512,
+          1024
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          16,
+          256
+        ]
+      ],
+      "multi_actor_layers": [
+        [
+          512,
+          109
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          128,
+          256
+        ],
+        [
+          16,
+          128
+        ]
+      ],
+      "expert_policy_terms": [
+        "joint_pos",
+        "joint_target",
+        "object_pos",
+        "goal_rel_quat",
+        "object_quat",
+        "object_lin_vel",
+        "object_ang_vel"
+      ],
+      "multi_policy_terms": [
+        "joint_pos",
+        "joint_target",
+        "object_pos",
+        "goal_rel_quat"
+      ],
+      "expert_only_terms": [
+        "object_quat",
+        "object_lin_vel",
+        "object_ang_vel"
+      ],
+      "same_order_and_definition_after_projection": true,
+      "same_actions": true
+    },
+    "cylinder": {
+      "expert_actor_layers": [
+        [
+          1024,
+          119
+        ],
+        [
+          512,
+          1024
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          16,
+          256
+        ]
+      ],
+      "multi_actor_layers": [
+        [
+          512,
+          109
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          128,
+          256
+        ],
+        [
+          16,
+          128
+        ]
+      ],
+      "expert_policy_terms": [
+        "joint_pos",
+        "joint_target",
+        "object_pos",
+        "goal_rel_quat",
+        "object_quat",
+        "object_lin_vel",
+        "object_ang_vel"
+      ],
+      "multi_policy_terms": [
+        "joint_pos",
+        "joint_target",
+        "object_pos",
+        "goal_rel_quat"
+      ],
+      "expert_only_terms": [
+        "object_quat",
+        "object_lin_vel",
+        "object_ang_vel"
+      ],
+      "same_order_and_definition_after_projection": true,
+      "same_actions": true
+    }
+  },
+  "il_warm_start": {
+    "model": "models/il_ball_v2_dagger_raw_s1.pt",
+    "checkpoint_keys": [
+      "actor_state_dict",
+      "distill_generator_state",
+      "distill_optimizer_state_dict",
+      "infos",
+      "iter",
+      "unilab_logger_state"
+    ],
+    "actor_layers": [
+      [
+        1024,
+        115
+      ],
+      [
+        512,
+        1024
+      ],
+      [
+        256,
+        512
+      ],
+      [
+        16,
+        256
+      ]
+    ],
+    "has_actor_normalizer": true,
+    "has_critic": false,
+    "has_optimizer": false,
+    "selective_ppo_actor_load_exact": true,
+    "stored_il_logger": {
+      "tot_time": 10.590528939999786,
+      "tot_timesteps": 147521536
+    }
+  }
+}

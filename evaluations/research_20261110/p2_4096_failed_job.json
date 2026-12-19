@@ -1,0 +1,39 @@
+{
+  "name": "p2g_base_4096_long",
+  "args": [
+    "train-gpu",
+    "multi/yaw_absolute",
+    "--config",
+    "configs/selected/p2_v1.yaml",
+    "algo.num_envs=4096",
+    "algo.max_iterations=1500",
+    "training.log_dir=runs/research/p2g_base_4096_long"
+  ],
+  "run_args": [
+    "train-gpu",
+    "multi/yaw_absolute",
+    "--config",
+    "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_base_4096_long/config_0_p2_v1.yaml",
+    "algo.num_envs=4096",
+    "algo.max_iterations=1500",
+    "training.log_dir=runs/research/p2g_base_4096_long"
+  ],
+  "configs": [
+    {
+      "source": "configs/selected/p2_v1.yaml",
+      "copy": "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2g_base_4096_long/config_0_p2_v1.yaml",
+      "sha256": "d5459eb7b450fa8c6652162f601177c3098d82a40a1528bb68e3deab6ac8edaf"
+    }
+  ],
+  "snapshot": "57b6933c084775e6",
+  "git_head": "fce99d16ab24d7917de45f3f5c5804996c884cd8",
+  "created": 1794273522.8787966,
+  "state": "failed",
+  "supervisor_pid": 35320,
+  "supervisor_started": "3517908",
+  "child_pid": 35321,
+  "child_started": "3517929",
+  "started": 1794273523.103109,
+  "exit_code": 1,
+  "ended": 1794273940.4513977
+}

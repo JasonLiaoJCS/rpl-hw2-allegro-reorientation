@@ -1,0 +1,231 @@
+{
+  "policies": {
+    "baseline1024": {
+      "objects": {
+        "ball": {
+          "mean_goals": 24.34375,
+          "dropped": 76,
+          "episodes": 320,
+          "drop_rate": 0.2375,
+          "base_seed_means": [
+            24.0,
+            26.28125,
+            24.734375,
+            22.828125,
+            23.875
+          ]
+        },
+        "cube": {
+          "mean_goals": 11.490625,
+          "dropped": 84,
+          "episodes": 320,
+          "drop_rate": 0.2625,
+          "base_seed_means": [
+            14.015625,
+            8.109375,
+            11.703125,
+            11.0625,
+            12.5625
+          ]
+        },
+        "cylinder": {
+          "mean_goals": 11.26875,
+          "dropped": 170,
+          "episodes": 320,
+          "drop_rate": 0.53125,
+          "base_seed_means": [
+            11.953125,
+            10.796875,
+            10.828125,
+            11.765625,
+            11.0
+          ]
+        }
+      },
+      "worst_pooled_mean": 11.26875,
+      "pooled_worst_objects": [
+        "cylinder"
+      ],
+      "base_official_worst_scores": [
+        11.953125,
+        8.109375,
+        10.828125,
+        11.0625,
+        11.0
+      ],
+      "mean_per_base_official_worst": 10.590625,
+      "minimum_base_official_worst": 8.109375,
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed0.json",
+          "sha256": "af28cf541f5e0b0d6a7513fc9cf89f21610c389aece99b82acb2c23ac5b4780b"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed100.json",
+          "sha256": "44394fcbd5b564ec35fe020302badc2158477481a3c69f2bc68e0f411ba48f5b"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed200.json",
+          "sha256": "e26753445d6b11245f77cbede3bdd677b950f483d6e70f6a063231cf14c2e1b0"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed300.json",
+          "sha256": "d760eced7c4a905b9cb3d5e2b207f7b28967ff32a4ce3830154c3aee00f64e37"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed400.json",
+          "sha256": "7ddcae67508401d0fdcb966f755ba4c7072877dd1819eba5da7160f1860816cb"
+        }
+      ],
+      "actual_checkpoint_ancestry_interactions": 147505152
+    },
+    "submitted2048": {
+      "objects": {
+        "ball": {
+          "mean_goals": 24.01875,
+          "dropped": 75,
+          "episodes": 320,
+          "drop_rate": 0.234375,
+          "base_seed_means": [
+            26.484375,
+            22.59375,
+            23.75,
+            24.390625,
+            22.875
+          ]
+        },
+        "cube": {
+          "mean_goals": 11.08125,
+          "dropped": 79,
+          "episodes": 320,
+          "drop_rate": 0.246875,
+          "base_seed_means": [
+            11.59375,
+            10.6875,
+            12.09375,
+            9.8125,
+            11.21875
+          ]
+        },
+        "cylinder": {
+          "mean_goals": 13.628125,
+          "dropped": 101,
+          "episodes": 320,
+          "drop_rate": 0.315625,
+          "base_seed_means": [
+            14.875,
+            11.90625,
+            13.515625,
+            14.15625,
+            13.6875
+          ]
+        }
+      },
+      "worst_pooled_mean": 11.08125,
+      "pooled_worst_objects": [
+        "cube"
+      ],
+      "base_official_worst_scores": [
+        11.59375,
+        10.6875,
+        12.09375,
+        9.8125,
+        11.21875
+      ],
+      "mean_per_base_official_worst": 11.08125,
+      "minimum_base_official_worst": 9.8125,
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p2g_r1_seed0.json",
+          "sha256": "23f07904c1ef687adfdb40433d1e8ad5746adf21f1485e1af89328dc06319afb"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p2g_r1_seed100.json",
+          "sha256": "74b29bc9dac8a7acfd24e40e6219fa855f15dda816a504372cf5199e94449611"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p2g_r1_seed200.json",
+          "sha256": "4bacb8a268475bcc2ac5fdaf410d912c36a4cd57093f9fa29d70d1abdc707d5e"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p2g_r1_seed300.json",
+          "sha256": "2fd6b2c4dddda7d42b5985cb4ceee14a09522843006e95a3a431e63c43bc94dc"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p2g_r1_seed400.json",
+          "sha256": "32e23a0e763de18f8b3cbdb34d3c316009b004a628b72c260602b8367ac4ed90"
+        }
+      ],
+      "actual_checkpoint_ancestry_interactions": 147505152
+    }
+  },
+  "differences": {
+    "per_object_delta": [
+      -0.3249999999999993,
+      -0.40937499999999893,
+      2.359375
+    ],
+    "per_object_exploratory_base_seed_95ci": [
+      [
+        -2.0968750000000007,
+        1.421875
+      ],
+      [
+        -1.7562499999999996,
+        1.140625
+      ],
+      [
+        1.7281249999999986,
+        2.78125
+      ]
+    ],
+    "worst_pooled_delta": -0.1875,
+    "worst_pooled_exploratory_base_seed_95ci": [
+      -0.9479687499999994,
+      1.140625
+    ],
+    "mean_per_base_official_worst_delta": 0.490625,
+    "method": "Joint paired resampling of five complete base-seed groups across both policies and all objects; take each policy minimum after pooling objects within every draw.",
+    "objects": {
+      "ball": {
+        "goals_delta_submitted_minus_baseline": -0.3249999999999993,
+        "exploratory_base_seed_95ci": [
+          -2.0968750000000007,
+          1.421875
+        ],
+        "drop_delta_percentage_points": -0.3124999999999989
+      },
+      "cube": {
+        "goals_delta_submitted_minus_baseline": -0.40937499999999893,
+        "exploratory_base_seed_95ci": [
+          -1.7562499999999996,
+          1.140625
+        ],
+        "drop_delta_percentage_points": -1.5625
+      },
+      "cylinder": {
+        "goals_delta_submitted_minus_baseline": 2.359375,
+        "exploratory_base_seed_95ci": [
+          1.7281249999999986,
+          2.78125
+        ],
+        "drop_delta_percentage_points": -21.5625
+      }
+    }
+  },
+  "contract_path": "evaluations/research_20261110/p2_samebudget_contract_250.json",
+  "frozen_baseline_artifact": "models/p2_baseline1024_seed1.pt",
+  "limits": "One training seed per configuration in this comparison; baseline seed2 is pending. Five shared base seeds are paired development evaluation, not five training seeds or 960 independent object-policy trials. Equal interaction ancestry does not mean equal SGD updates, wall time, or restart-discarded machine cost.",
+  "frozen_baseline_sha256": "79c16c9198c90d3a806ae71786c4b77c54aa085f4c41c41d46f2464f504cf245",
+  "baseline_config_sha256": "f92d175ccccca1f13813caf02c1c7b6924e8cbd159562308a5adef1da350bf93"
+}

@@ -1,0 +1,52 @@
+{
+  "demo_forwards_in_train_mode": 64,
+  "rows_per_demo_forward": 256,
+  "normalizer_buffers_bitwise_equal": [
+    "_mean",
+    "_std",
+    "_var",
+    "count"
+  ],
+  "positive_control_count_added": 256,
+  "positive_control_mean_changed": true,
+  "checkpoint_normalizer_counts": {
+    "ilg_warm_demobc292_s1": {
+      "0": 7168,
+      "50": 1014784,
+      "100": 2243584,
+      "150": 3472384,
+      "200": 4701184,
+      "250": 5929984,
+      "299": 7134208
+    },
+    "ilg_demobc4x_1720_s1": {
+      "0": 27452,
+      "50": 1035068,
+      "100": 2263868,
+      "150": 3492668,
+      "200": 4721468,
+      "250": 5950268,
+      "299": 7154492
+    },
+    "ilg_warm_demobc292_s2": {
+      "0": 6656,
+      "50": 1014272,
+      "100": 2243072,
+      "150": 3471872,
+      "200": 4700672,
+      "250": 5929472,
+      "299": 7133696
+    },
+    "ilg_demobc4x_1720_s2": {
+      "0": 26902,
+      "50": 1034518,
+      "100": 2263318,
+      "150": 3492118,
+      "200": 4720918,
+      "250": 5949718,
+      "299": 7153942
+    }
+  },
+  "expected_growth": "max(0, completed_updates - 10) * 1024 * 24 rollout rows",
+  "rerun_required_for_normalizer": false
+}

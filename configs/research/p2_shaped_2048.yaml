@@ -1,0 +1,78 @@
+# P2 improvement arm (2026-11-10): the p2_v2 recipe (packaged PPO, 2048 envs) with one change, the reward.
+# Added terms are the ones that won the P1 tournament: goal progress, a drop penalty and an action-rate
+# penalty. Purpose: lower the cube drop rate (28-34% for p2_v2) without touching the actor's observations.
+# The actor still reads only the packaged policy group (no object identity, no object orientation).
+# 2048 x 3000 x 24 = 147,456,000 planned samples, seed 1. Compare against p2_v2 on seeds 0/100/200/300/400.
+training:
+  no_play: true
+  logger: tensorboard
+algo:
+  algo: ppo
+  algo_log_name: rsl_rl_ppo
+  seed: 1
+  num_envs: 2048
+  num_steps_per_env: 24
+  max_iterations: 3000
+  save_interval: 100
+  obs_groups:
+    actor:
+    - policy
+    critic:
+    - policy
+  experiment_name: test
+  run_name: ''
+  resume: false
+  load_run: '-1'
+  checkpoint: -1
+  resume_path: null
+  actor:
+    class_name: rsl_rl.models.MLPModel
+    hidden_dims:
+    - 512
+    - 256
+    - 128
+    activation: elu
+    obs_normalization: true
+    distribution_cfg:
+      class_name: rsl_rl.modules.distribution.GaussianDistribution
+      init_std: 1.0
+      std_type: scalar
+  critic:
+    class_name: rsl_rl.models.MLPModel
+    hidden_dims:
+    - 512
+    - 256
+    - 128
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    class_name: rsl_rl.algorithms:PPO
+    value_loss_coef: 4.0
+    use_clipped_value_loss: true
+    clip_param: 0.2
+    entropy_coef: 0.01
+    num_learning_epochs: 5
+    num_mini_batches: 4
+    learning_rate: 0.001
+    schedule: adaptive
+    gamma: 0.99
+    lam: 0.95
+    desired_kl: 0.02
+    max_grad_norm: 1.0
+env:
+  sim_dt: 0.0025
+reward:
+  progress:
+    func: hw2_dexhand.student.rewards.goal_progress
+    weight: 50.0
+    params:
+      clip: 0.25
+      command_name: goal
+      entity_name: objects
+      tensor_body_names: [object_ball, object_cube, object_cylinder]
+  drop:
+    func: unilab.envs.mdp.is_terminated
+    weight: -100.0
+  action_rate:
+    func: unilab.envs.mdp.action_rate_l2
+    weight: -0.02

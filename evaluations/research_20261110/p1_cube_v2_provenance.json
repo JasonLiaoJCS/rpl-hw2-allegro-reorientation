@@ -1,0 +1,89 @@
+{
+  "model": "models/p1_cube_v2.pt",
+  "model_sha256": "2e5b9c9d755b17610afd6ad737ee8fb720f6cbf8231caa8ad588162631964e49",
+  "config": "configs/selected/p1_cube_v2.yaml",
+  "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "source_checkpoint": "runs/research/p1g_cube_all_long/model_1499.pt",
+  "source_job": {
+    "name": "p1g_cube_all_long",
+    "args": [
+      "train-gpu",
+      "so3_absolute/cube",
+      "--config",
+      "configs/research/t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_cube_all_long"
+    ],
+    "run_args": [
+      "train-gpu",
+      "so3_absolute/cube",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_all_long/config_0_t1_all.yaml",
+      "env.sim_dt=0.0025",
+      "algo.max_iterations=1500",
+      "training.log_dir=runs/research/p1g_cube_all_long"
+    ],
+    "configs": [
+      {
+        "source": "configs/research/t1_all.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1g_cube_all_long/config_0_t1_all.yaml",
+        "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+      }
+    ],
+    "snapshot": "1607a09e5e79b626",
+    "git_head": "907ee07e81744a7f95af88abfe535632bd36e757",
+    "created": 1794305787.1864476,
+    "state": "finished",
+    "note": {
+      "gpu_admission": {
+        "guard_owned": true,
+        "time": 1794305785.1600215,
+        "profile": {
+          "num_envs": 4096,
+          "estimated_peak_mib": 12288,
+          "exclusive": false,
+          "large_network": true
+        },
+        "memory": {
+          "total_mib": 24564.0,
+          "used_mib": 8692.0,
+          "free_mib": 15872.0
+        },
+        "reason": "memory and warmup checks passed (estimate, not a reservation)"
+      }
+    },
+    "supervisor_pid": 45043,
+    "supervisor_started": "1837323",
+    "child_pid": 45044,
+    "child_started": "1837337",
+    "started": 1794305787.3384285,
+    "exit_code": 0,
+    "ended": 1794312466.2841873
+  },
+  "actual_training_samples": 147456000,
+  "actual_saved_iteration": 1499,
+  "selection_state": "selected_and_verified",
+  "decision": "Claude215: mean and lowest base seed improved; require video, clean eval, full grade and tests.",
+  "overlay_note": "Byte-identical to pinned training/evaluation t1_all. Actual 1500 iterations and GPU sim_dt=.0025 were CLI overrides recorded in source_job. Official evaluation fixes physical protocol; do not replay training-only sim_dt override in eval.",
+  "comparison": "evaluations/research_20261110/p1_cube_v2_comparison.json",
+  "limits": "One training run for each compound recipe; evaluation bases are development/selection data. Same interaction counts, not matched gradient compute. Network, observations and reward terms differ; no single-factor attribution or independent-training-seed confirmation.",
+  "video_review_sha256": "1344127c9ac66a610c19edfad5904ea817ef3e2cc7a323c4cb0ccdff1d1aa483",
+  "submission_sha256": "c584349cbfe7394839714c9be48deb9f3a3130df7719158f5772b9b09b7596ea",
+  "diagnostic_sources": {
+    "p1_cube_v2_failure": {
+      "result_sha256": "cc0a2c24d188d4160c3829949fa1505e53b050b290352a2b18c3692f4a76ca1f",
+      "trace_summary_sha256": "8b7138e17e4f2e3408e21252a95a9d4c14bc65b0cb67fbfbc1c07085de3dc8f6"
+    },
+    "p1_cube_v2_late_failure": {
+      "result_sha256": "8332212ce83a4da9b96400435870a299627aedfffd71abb1daef83fc4851b624",
+      "trace_summary_sha256": "2f869ee24f7a991aa73d7fc8719b5ca1fd90ff708dea50c8926db379af3ae8ca"
+    }
+  },
+  "full_grade": {
+    "path": "evaluations/research_20261110/grade_cube_v2_215/B11501015.json",
+    "sha256": "1bc179d54cd3d086ab1ca78cf5f4ee092ce01525458ad8a9b0e81ea430dbe4b3",
+    "total_points": 15,
+    "max_points": 15
+  }
+}

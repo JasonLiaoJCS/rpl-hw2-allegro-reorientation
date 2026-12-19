@@ -1,0 +1,95 @@
+{
+  "generated_utc": "2026-11-10T20:02:48.762474+00:00",
+  "policies": {
+    "v3": {
+      "mean": 6.66875,
+      "minimum": 6.46875,
+      "base_seed_means": [
+        6.625,
+        6.46875,
+        6.53125,
+        6.984375,
+        6.734375
+      ],
+      "dropped": 80,
+      "episodes": 320,
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed0.json",
+          "sha256": "e7ce44f1d1b138d9e849b67e0078318db7620612c6d446ce196f302ff8082232"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed100.json",
+          "sha256": "6497f0eb656fe110fed4a9f490314aff48b36c238ce96d420bb91cac94dcbaa1"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed200.json",
+          "sha256": "e1284d44a80837f6e285376bf0efabc216f19804d58edda26615004e59d182f1"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed300.json",
+          "sha256": "8590b762fe85e474c99c599b2a64faafb2c8888e4b25150e9e32cb761add45f0"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p1c_cyl_v2_cpuft_seed400.json",
+          "sha256": "de3d6627ccfd306f1e621d9233eb777eee13b35e33dd8995dc676efd155297c9"
+        }
+      ]
+    },
+    "v4": {
+      "mean": 6.7375,
+      "minimum": 6.546875,
+      "base_seed_means": [
+        6.78125,
+        6.90625,
+        6.546875,
+        6.703125,
+        6.75
+      ],
+      "dropped": 85,
+      "episodes": 320,
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p1c_cyl_v3_cpuft2_ent005_seed0.json",
+          "sha256": "1ef6bd8421ff251a4b5cd366a0e33be60af1ab76ce67db68106b7e82d12447a6"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p1c_cyl_v3_cpuft2_ent005_seed100.json",
+          "sha256": "8024a80cdb03b1733b7d459ecf584fcf027310b774b92cad2ab0ce4869ebe699"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p1c_cyl_v3_cpuft2_ent005_seed200.json",
+          "sha256": "d975bf993a24dee601cb6a5e0e5a28f60fabd5b9fb54999895c3eb61c93e2ae7"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p1c_cyl_v3_cpuft2_ent005_seed300.json",
+          "sha256": "7f65690c282f136706fed47d5e485cf5912ead848e744170582777e7a2c0e205"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p1c_cyl_v3_cpuft2_ent005_seed400.json",
+          "sha256": "8de1bfd0a89940fe014f43355377999d823dd702f7329f533205eff2060e97a8"
+        }
+      ]
+    }
+  },
+  "main_gate_passed": true,
+  "paired_mean_delta": 0.06875,
+  "exploratory_five_base_95ci": [
+    -0.134375,
+    0.26875
+  ],
+  "relative_mean_change_percent": 1.0309278350515427,
+  "decision": "Claude240 authorized candidate promotion; clean load, supplemental seeds, video, full grade, tests and peer review follow.",
+  "supplemental_protocol": "Predeclared before reading: compare BOTH frozen v3 and v4 at bases1000/1100/1200/1300/1400, 64 episodes each. Report full matched grid and uncertainty; if used for a decision it is development validation, not untouched final testing.",
+  "limits": "Small gain on one continued training lineage; no claim of significant or general robustness improvement, and drop rate is reported separately."
+}

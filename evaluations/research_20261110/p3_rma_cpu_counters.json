@@ -1,0 +1,50 @@
+[
+  {
+    "checkpoint": "models/p3_rma_v1.pt",
+    "sha256": "668cb2cb0554e20cf4fe52920ae439bb87df6954fa6daace24f02578ea74c0db",
+    "iteration_or_epoch_index": 28,
+    "unilab_logger_state": {
+      "tot_time": 4.038222145001782,
+      "tot_timesteps": 24723456
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": {
+      "cell": "adapt/yaw_absolute/ball",
+      "seed": 8,
+      "steps": 576,
+      "num_envs": 32,
+      "samples": 18432,
+      "teacher": "runs/research/p3_teacher_research/model_999.pt",
+      "teacher_sha256": "ac4e4ca1253003336157282aed486042cc0aa8fed85e0aef1becc0cf95805dca",
+      "teacher_config_sha256": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab",
+      "student_config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "student": "runs/research/p3_rma_research/adaptation/round_006/best.pt",
+      "student_sha256": "d1c6f4fab744b80a746c6108fec2b0c2d5ae9f4f3b31717c05523388bd7ca79a",
+      "expert_probability": 0.0,
+      "physics_sampling": "official training range; no held-out challenge applied",
+      "collection_samples_cumulative": 147456,
+      "teacher_training_samples": 24576000,
+      "student_pretraining_samples": 0
+    },
+    "fit_contract": {
+      "dataset_sha256": "fc2ab830ac4479e39fd03bd2aaf3365e19049fd4a583dd63c4469a2a927fff7a",
+      "config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+      "mode": "rma",
+      "split_scheme": "stable_episode_v1"
+    },
+    "can_resume_ppo": false
+  },
+  {
+    "checkpoint": "runs/research/p3_teacher_research/model_999.pt",
+    "sha256": "ac4e4ca1253003336157282aed486042cc0aa8fed85e0aef1becc0cf95805dca",
+    "iteration_or_epoch_index": 999,
+    "unilab_logger_state": {
+      "tot_time": 2614.422609090805,
+      "tot_timesteps": 24576000
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": null,
+    "fit_contract": null,
+    "can_resume_ppo": "not determined by this inspection"
+  }
+]

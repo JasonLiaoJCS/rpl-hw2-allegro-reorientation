@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-11-10T16:30:21.049734+00:00",
+  "decision": "Claude229, TA written reply",
+  "name": "p2g_baseline_samebudget",
+  "args": [
+    "train-gpu",
+    "multi/yaw_absolute",
+    "--config",
+    "configs/research/p2_baseline_samebudget.yaml",
+    "training.log_dir=runs/research/p2g_baseline_samebudget"
+  ],
+  "config_sha256": "f92d175ccccca1f13813caf02c1c7b6924e8cbd159562308a5adef1da350bf93",
+  "reference_run": "p2g_base_2048_diag_p2g_base_2048_r1",
+  "reference_actual_samples": 147505152,
+  "planned_samples": 147505152,
+  "final_iteration": 6001,
+  "fresh_run": true,
+  "budget_note": "6000 iterations would be 49152 short. 6002 matches actual resumed v3 exactly.",
+  "sim_backend": "mjwarp",
+  "sim_dt": 0.0025,
+  "old_training_assets_equal_generated_copy": true,
+  "ppo_parameters_equal_official_defaults": true,
+  "diagnostic_difference": "Old v3 used a finite-check-only velocity reward wrapper; baseline uses the official expression, with unchanged reward values on finite states.",
+  "wallclock_estimate_hours": 6.965450589427021,
+  "estimate_basis": "Last 200 completed v3 training iterations, collection+learning mean, conservatively same time/iteration with half as many environments; excludes compilation, queue wait, evaluation; not guaranteed under contention.",
+  "state": "PLANNED; counts become actual only after final checkpoint verification"
+}

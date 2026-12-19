@@ -1,0 +1,135 @@
+{
+  "note": "Training scalars from TensorBoard, mixed object pool, not official evaluator results. A resume repeats the saved iteration index; cumulative_samples follows checkpoint ancestry.",
+  "tags": {
+    "goals": "Metrics/goal/goals_reached",
+    "mean_reward": "Train/mean_reward",
+    "drop_frac": "Episode_Termination/object_dropped",
+    "action_std": "Policy/mean_std",
+    "w_ball": "Loss/object_weight_ball",
+    "w_cube": "Loss/object_weight_cube",
+    "w_cylinder": "Loss/object_weight_cylinder",
+    "ema_ball": "Loss/object_reward_ema_ball",
+    "ema_cube": "Loss/object_reward_ema_cube",
+    "ema_cylinder": "Loss/object_reward_ema_cylinder"
+  },
+  "runs": {
+    "packaged_1024_s1": {
+      "total_samples": 147505152,
+      "segments": [
+        {
+          "run_dir": "runs/research/p2g_baseline_samebudget",
+          "event_file": "events.out.tfevents.1794331049.HOST.198995.0",
+          "event_sha256": "446f5d9c0d83cfb81694245401e26a93841695c6b05e46ecb2158bb2ab1e43af",
+          "iterations": [
+            0,
+            6001
+          ],
+          "samples_per_iteration": 24576,
+          "iterations_without_goal_scalar": 255
+        }
+      ]
+    },
+    "v3_2048_s1": {
+      "total_samples": 147505152,
+      "segments": [
+        {
+          "run_dir": "runs/research/p2g_base_2048_diag",
+          "event_file": "events.out.tfevents.1794280931.HOST.39359.0",
+          "event_sha256": "4196be34c969fa8fa3594a668cb35609c49c76aac849a08cd5392e99b8604433",
+          "iterations": [
+            0,
+            2300
+          ],
+          "samples_per_iteration": 49152,
+          "iterations_without_goal_scalar": 5
+        },
+        {
+          "run_dir": "runs/research/p2g_base_2048_diag_p2g_base_2048_r1",
+          "event_file": "events.out.tfevents.1794289141.HOST.3971.0",
+          "event_sha256": "4e82716e40719713e0a74706da56cfa912b70e14cc01d004e01c19d8840778c3",
+          "iterations": [
+            2300,
+            2999
+          ],
+          "samples_per_iteration": 49152,
+          "iterations_without_goal_scalar": 1
+        }
+      ]
+    },
+    "A_asym_s1": {
+      "total_samples": 147505152,
+      "segments": [
+        {
+          "run_dir": "runs/research/p2g_v4_asym_s1",
+          "event_file": "events.out.tfevents.1794461604.HOST.910909.0",
+          "event_sha256": "0311535c8ed813e259d69d595e87e459076fc2b6fe3009cdb6d176836bc14633",
+          "iterations": [
+            0,
+            3000
+          ],
+          "samples_per_iteration": 49152,
+          "iterations_without_goal_scalar": 1
+        }
+      ]
+    },
+    "v4_C_s1": {
+      "total_samples": 147505152,
+      "segments": [
+        {
+          "run_dir": "runs/research/p2g_v4_balanced_s1",
+          "event_file": "events.out.tfevents.1794489460.HOST.922887.0",
+          "event_sha256": "c7dfbae0adea97d0ec731da78587a6109d847e9c27426be33f9ea0ba100fde92",
+          "iterations": [
+            0,
+            3000
+          ],
+          "samples_per_iteration": 49152,
+          "iterations_without_goal_scalar": 8
+        }
+      ]
+    },
+    "v5_s1": {
+      "total_samples": 147505152,
+      "segments": [
+        {
+          "run_dir": "runs/research/p2g_v4_balanced_gamma995_s1",
+          "event_file": "events.out.tfevents.1794542712.HOST.963869.0",
+          "event_sha256": "217b8fafbd95cd66a00dde3778e31bc725c758d3b95f131fe1563d8e1e9452e7",
+          "iterations": [
+            0,
+            3000
+          ],
+          "samples_per_iteration": 49152,
+          "iterations_without_goal_scalar": 10
+        }
+      ]
+    },
+    "C_lowentropy_s1": {
+      "total_samples": 147554304,
+      "segments": [
+        {
+          "run_dir": "runs/research/p2g_v4_balanced_ent001_s1",
+          "event_file": "events.out.tfevents.1794528343.HOST.956507.0",
+          "event_sha256": "096dbd71d3fb1ac7971318381f376bfe7c7fd56b0970a6fb731c2cdb3c76513e",
+          "iterations": [
+            0,
+            500
+          ],
+          "samples_per_iteration": 49152,
+          "iterations_without_goal_scalar": 0
+        },
+        {
+          "run_dir": "runs/research/p2g_v4_balanced_ent001_s1_r439",
+          "event_file": "events.out.tfevents.1794535577.HOST.957934.0",
+          "event_sha256": "0018657aa6af65ee228fa5e64d6c9b5dc462ab2550af28d08564760bbcb0bd91",
+          "iterations": [
+            500,
+            3000
+          ],
+          "samples_per_iteration": 49152,
+          "iterations_without_goal_scalar": 7
+        }
+      ]
+    }
+  }
+}

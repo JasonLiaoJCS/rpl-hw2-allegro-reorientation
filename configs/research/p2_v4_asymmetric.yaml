@@ -1,0 +1,94 @@
+training:
+  no_play: true
+  logger: tensorboard
+algo:
+  algo: ppo
+  algo_log_name: rsl_rl_ppo
+  seed: 1
+  num_envs: 2048
+  num_steps_per_env: 24
+  max_iterations: 3001
+  save_interval: 100
+  obs_groups:
+    actor:
+    - policy
+    critic:
+    - critic
+  experiment_name: test
+  run_name: p2_v4_asymmetric
+  resume: false
+  load_run: '-1'
+  checkpoint: -1
+  resume_path: null
+  actor:
+    class_name: rsl_rl.models.MLPModel
+    hidden_dims:
+    - 512
+    - 256
+    - 128
+    activation: elu
+    obs_normalization: true
+    distribution_cfg:
+      class_name: rsl_rl.modules.distribution.GaussianDistribution
+      init_std: 1.0
+      std_type: scalar
+  critic:
+    class_name: rsl_rl.models.MLPModel
+    hidden_dims:
+    - 512
+    - 256
+    - 128
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    class_name: rsl_rl.algorithms:PPO
+    value_loss_coef: 4.0
+    use_clipped_value_loss: true
+    clip_param: 0.2
+    entropy_coef: 0.01
+    num_learning_epochs: 5
+    num_mini_batches: 4
+    learning_rate: 0.001
+    schedule: adaptive
+    gamma: 0.99
+    lam: 0.95
+    desired_kl: 0.02
+    max_grad_norm: 1.0
+env:
+  critic_observation_group: critic
+  observations:
+    critic:
+      concatenate_terms: true
+      terms:
+        joint_pos:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.hand_joint_pos_normalized
+          history_length: 3
+          params:
+            asset_cfg: {_target_: unilab.managers.SceneEntityCfg, name: robot}
+        joint_target:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.joint_position_target
+          history_length: 3
+          params: {action_name: hand, entity_name: robot}
+        object_pos:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.active_object_pos_w
+          history_length: 3
+          params:
+            entity_name: objects
+            tensor_body_names: [object_ball, object_cube, object_cylinder]
+        goal_rel_quat:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.goal_relative_quat
+          history_length: 0
+          params:
+            command_name: goal
+            entity_name: objects
+            tensor_body_names: [object_ball, object_cube, object_cylinder]
+        active_object_identity:
+          func: hw2_dexhand.student.multi_critic.active_object_one_hot
+          history_length: 0
+        active_object_orientation:
+          func: hw2_dexhand.tasks.allegro_inhand.terms.active_object_quat_w
+          history_length: 0
+          params:
+            entity_name: objects
+            tensor_body_names: [object_ball, object_cube, object_cylinder]
+  sim_dt: 0.0025

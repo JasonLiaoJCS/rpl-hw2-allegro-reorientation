@@ -1,0 +1,467 @@
+{
+  "frozen_commit": "4140af2c8455384b2fad1b1909b0b7d854f60ff9",
+  "device": "cpu",
+  "base_seeds": [
+    500,
+    600,
+    700,
+    800,
+    900
+  ],
+  "runs_at_tier3": 25,
+  "interval": "Student t, df=4 across five base-seed means; fixed checkpoint, no training variance",
+  "p2_metric": "minimum object mean within each seed before averaging",
+  "cells": {
+    "p1_ball": {
+      "cell": "so3_absolute/ball",
+      "checkpoint": "models/p1_ball_v3.pt",
+      "checkpoint_sha256": "5bd2f7c4d998d40bc867273bdfac6fe9d7485b1ccdc3c9b2984d094859c97b40",
+      "config": "configs/selected/p1_ball_v3.yaml",
+      "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+      "git_config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+      "mean": 15.375,
+      "ci95_across_five_base_seed_means": [
+        14.692647220647649,
+        16.057352779352353
+      ],
+      "minimum": 14.6875,
+      "tier3_floor": 5.0,
+      "runs": [
+        {
+          "seed": 500,
+          "score": 15.359375,
+          "tier3_floor": 5.0,
+          "parts": {
+            "so3_absolute/ball": {
+              "goals": 15.359375,
+              "drop_rate": 0.046875
+            }
+          },
+          "file": "p1_ball_seed500.json",
+          "sha256": "c48f89137d13db2b2467c5222aabda9e0839320a5de5c984a46d7dcb2315c1d5"
+        },
+        {
+          "seed": 600,
+          "score": 15.109375,
+          "tier3_floor": 5.0,
+          "parts": {
+            "so3_absolute/ball": {
+              "goals": 15.109375,
+              "drop_rate": 0.03125
+            }
+          },
+          "file": "p1_ball_seed600.json",
+          "sha256": "900249189562302a46f4cc34e99f4f58b19a1722264da131588b0598ce5c5328"
+        },
+        {
+          "seed": 700,
+          "score": 16.171875,
+          "tier3_floor": 5.0,
+          "parts": {
+            "so3_absolute/ball": {
+              "goals": 16.171875,
+              "drop_rate": 0
+            }
+          },
+          "file": "p1_ball_seed700.json",
+          "sha256": "a3d8925e92f2219f8b5091d9065d480b90b8a5deeca0d634f0c5f11707000310"
+        },
+        {
+          "seed": 800,
+          "score": 14.6875,
+          "tier3_floor": 5.0,
+          "parts": {
+            "so3_absolute/ball": {
+              "goals": 14.6875,
+              "drop_rate": 0.046875
+            }
+          },
+          "file": "p1_ball_seed800.json",
+          "sha256": "7507db6260693ffc1b1d9d4c9779c79b5f78800bde79c5827f99480154fb63f7"
+        },
+        {
+          "seed": 900,
+          "score": 15.546875,
+          "tier3_floor": 5.0,
+          "parts": {
+            "so3_absolute/ball": {
+              "goals": 15.546875,
+              "drop_rate": 0.046875
+            }
+          },
+          "file": "p1_ball_seed900.json",
+          "sha256": "5de9eeb6ffeebd648c696109de49872fd40a19161d654292fc57d391f15f20b2"
+        }
+      ]
+    },
+    "p1_cube": {
+      "cell": "so3_absolute/cube",
+      "checkpoint": "models/p1_cube_v2.pt",
+      "checkpoint_sha256": "2e5b9c9d755b17610afd6ad737ee8fb720f6cbf8231caa8ad588162631964e49",
+      "config": "configs/selected/p1_cube_v2.yaml",
+      "config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+      "git_config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+      "mean": 6.384375,
+      "ci95_across_five_base_seed_means": [
+        6.086141808656441,
+        6.68260819134356
+      ],
+      "minimum": 6.140625,
+      "tier3_floor": 1.5,
+      "runs": [
+        {
+          "seed": 500,
+          "score": 6.1875,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cube": {
+              "goals": 6.1875,
+              "drop_rate": 0.25
+            }
+          },
+          "file": "p1_cube_seed500.json",
+          "sha256": "0a63f9cda6bda3f8d7cdb934acd64d10345cd000bd2fe14d8c3753266e15c447"
+        },
+        {
+          "seed": 600,
+          "score": 6.6875,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cube": {
+              "goals": 6.6875,
+              "drop_rate": 0.21875
+            }
+          },
+          "file": "p1_cube_seed600.json",
+          "sha256": "5de178996ae4f267ded072b26322ad4e1b09249afe1a5c0a06a366a963c408ab"
+        },
+        {
+          "seed": 700,
+          "score": 6.140625,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cube": {
+              "goals": 6.140625,
+              "drop_rate": 0.25
+            }
+          },
+          "file": "p1_cube_seed700.json",
+          "sha256": "7df854c8a9cc1e5dd8de970b788d5d9bec406068f3adcac0a6312ed7981d30b9"
+        },
+        {
+          "seed": 800,
+          "score": 6.578125,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cube": {
+              "goals": 6.578125,
+              "drop_rate": 0.265625
+            }
+          },
+          "file": "p1_cube_seed800.json",
+          "sha256": "6f72b3503caad77c1693c544c713dc58bf36bc507dd4c8beefeae6e36773002d"
+        },
+        {
+          "seed": 900,
+          "score": 6.328125,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cube": {
+              "goals": 6.328125,
+              "drop_rate": 0.265625
+            }
+          },
+          "file": "p1_cube_seed900.json",
+          "sha256": "2695ea2be48df6bbf42e145cc432e01822d894c5c1e26b39450760f66743dcea"
+        }
+      ]
+    },
+    "p1_cylinder": {
+      "cell": "so3_absolute/cylinder",
+      "checkpoint": "models/p1_cylinder_v3.pt",
+      "checkpoint_sha256": "c2a50bcb7f195daf14cfd796cc5ea2611014aebaef8ceb726569790b0c90a9a4",
+      "config": "configs/selected/p1_cylinder_v3.yaml",
+      "config_sha256": "bff4b820e3d357575353d3137ebe885e15dd9c8f62f12c90a566b21c9c4ca40e",
+      "git_config_sha256": "bff4b820e3d357575353d3137ebe885e15dd9c8f62f12c90a566b21c9c4ca40e",
+      "mean": 7.23125,
+      "ci95_across_five_base_seed_means": [
+        7.001940357055,
+        7.460559642945
+      ],
+      "minimum": 7.0625,
+      "tier3_floor": 1.5,
+      "runs": [
+        {
+          "seed": 500,
+          "score": 7.15625,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cylinder": {
+              "goals": 7.15625,
+              "drop_rate": 0.1875
+            }
+          },
+          "file": "p1_cylinder_seed500.json",
+          "sha256": "37bc197fabb61bfc36ed4d15170a3ad0f8a404c74d6442d3506a0ecd940b7cd5"
+        },
+        {
+          "seed": 600,
+          "score": 7.203125,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cylinder": {
+              "goals": 7.203125,
+              "drop_rate": 0.21875
+            }
+          },
+          "file": "p1_cylinder_seed600.json",
+          "sha256": "945e20eefdefbc2663f66015aa41101e568ca973382e78d35ad5c746d525c436"
+        },
+        {
+          "seed": 700,
+          "score": 7.546875,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cylinder": {
+              "goals": 7.546875,
+              "drop_rate": 0.1875
+            }
+          },
+          "file": "p1_cylinder_seed700.json",
+          "sha256": "86faf9128b4430b330a2875107f17a78c8deaff038a70e171c54f9f8a57bfea8"
+        },
+        {
+          "seed": 800,
+          "score": 7.0625,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cylinder": {
+              "goals": 7.0625,
+              "drop_rate": 0.203125
+            }
+          },
+          "file": "p1_cylinder_seed800.json",
+          "sha256": "ceafe0dff7fbd9f8942e1346f234f254f5e8027505e868b8d559a390fcf2cffd"
+        },
+        {
+          "seed": 900,
+          "score": 7.1875,
+          "tier3_floor": 1.5,
+          "parts": {
+            "so3_absolute/cylinder": {
+              "goals": 7.1875,
+              "drop_rate": 0.234375
+            }
+          },
+          "file": "p1_cylinder_seed900.json",
+          "sha256": "93617b8f677f1ebec64090ba6b0720208bd9e596578795331378842210c19899"
+        }
+      ]
+    },
+    "p2": {
+      "cell": "multi/yaw_absolute",
+      "checkpoint": "models/p2_v3.pt",
+      "checkpoint_sha256": "865a63b6a08a6c25a3467a1da0f58b04429112b8c7ab4ee2db64e327b2ff7481",
+      "config": "configs/selected/p2_v3.yaml",
+      "config_sha256": "63302de4859a30dab9630ef88987e81da811f09f274fc19004eca56b74fb0124",
+      "git_config_sha256": "031ba7fee2627901254f11bd32b4e637a14fb984127cd074a8244222b8a54f9f",
+      "mean": 11.978125,
+      "ci95_across_five_base_seed_means": [
+        11.122213214670031,
+        12.83403678532997
+      ],
+      "minimum": 11.421875,
+      "tier3_floor": 2.0,
+      "runs": [
+        {
+          "seed": 500,
+          "score": 11.421875,
+          "tier3_floor": 2.0,
+          "parts": {
+            "multi/yaw_absolute/ball": {
+              "goals": 25.296875,
+              "drop_rate": 0.1875
+            },
+            "multi/yaw_absolute/cube": {
+              "goals": 11.421875,
+              "drop_rate": 0.28125
+            },
+            "multi/yaw_absolute/cylinder": {
+              "goals": 12.984375,
+              "drop_rate": 0.40625
+            }
+          },
+          "file": "p2_seed500.json",
+          "sha256": "f54f235a51a931845fc813c56b9a06b17eef6eed2ada97cad8219ed01897ee64"
+        },
+        {
+          "seed": 600,
+          "score": 12.96875,
+          "tier3_floor": 2.0,
+          "parts": {
+            "multi/yaw_absolute/ball": {
+              "goals": 26.6875,
+              "drop_rate": 0.140625
+            },
+            "multi/yaw_absolute/cube": {
+              "goals": 12.96875,
+              "drop_rate": 0.21875
+            },
+            "multi/yaw_absolute/cylinder": {
+              "goals": 15.25,
+              "drop_rate": 0.234375
+            }
+          },
+          "file": "p2_seed600.json",
+          "sha256": "3e0c53c9a2c9149f5453088f526c91c8abfb2a1030202e24f0dea17aa0b8e4d9"
+        },
+        {
+          "seed": 700,
+          "score": 11.421875,
+          "tier3_floor": 2.0,
+          "parts": {
+            "multi/yaw_absolute/ball": {
+              "goals": 27.171875,
+              "drop_rate": 0.125
+            },
+            "multi/yaw_absolute/cube": {
+              "goals": 11.421875,
+              "drop_rate": 0.15625
+            },
+            "multi/yaw_absolute/cylinder": {
+              "goals": 14.359375,
+              "drop_rate": 0.21875
+            }
+          },
+          "file": "p2_seed700.json",
+          "sha256": "61c2830ff7a646ab59c06b9056a1e5995eb135190b36425263697a28881719b1"
+        },
+        {
+          "seed": 800,
+          "score": 12.421875,
+          "tier3_floor": 2.0,
+          "parts": {
+            "multi/yaw_absolute/ball": {
+              "goals": 21.90625,
+              "drop_rate": 0.28125
+            },
+            "multi/yaw_absolute/cube": {
+              "goals": 12.421875,
+              "drop_rate": 0.203125
+            },
+            "multi/yaw_absolute/cylinder": {
+              "goals": 13.9375,
+              "drop_rate": 0.359375
+            }
+          },
+          "file": "p2_seed800.json",
+          "sha256": "e494f9a38ea85bf49d79c7d1df4680d6488346745eb663e5db5d4d60d9552891"
+        },
+        {
+          "seed": 900,
+          "score": 11.65625,
+          "tier3_floor": 2.0,
+          "parts": {
+            "multi/yaw_absolute/ball": {
+              "goals": 27,
+              "drop_rate": 0.203125
+            },
+            "multi/yaw_absolute/cube": {
+              "goals": 11.65625,
+              "drop_rate": 0.3125
+            },
+            "multi/yaw_absolute/cylinder": {
+              "goals": 13.4375,
+              "drop_rate": 0.296875
+            }
+          },
+          "file": "p2_seed900.json",
+          "sha256": "d572202b5fda6d1b261690b908845875685b45de50eb290367d10a7b2e5ca560"
+        }
+      ]
+    },
+    "p3": {
+      "cell": "adapt/yaw_absolute/ball",
+      "checkpoint": "models/p3_asym_v3.pt",
+      "checkpoint_sha256": "7a6975e4bf5af20786fd02bc057f13d47025925f446624d506c50fe258c767ed",
+      "config": "configs/selected/p3_asym_v3.yaml",
+      "config_sha256": "8b92de46a7630a6287cad6d8d66d862f1eef57bf04db8b91b3fb64353e52b11e",
+      "git_config_sha256": "8b92de46a7630a6287cad6d8d66d862f1eef57bf04db8b91b3fb64353e52b11e",
+      "mean": 15.821875,
+      "ci95_across_five_base_seed_means": [
+        14.896750364484557,
+        16.746999635515444
+      ],
+      "minimum": 14.734375,
+      "tier3_floor": 8.0,
+      "runs": [
+        {
+          "seed": 500,
+          "score": 16.59375,
+          "tier3_floor": 8.0,
+          "parts": {
+            "adapt/yaw_absolute/ball": {
+              "goals": 16.59375,
+              "drop_rate": 0.40625
+            }
+          },
+          "file": "p3_seed500.json",
+          "sha256": "31d25393355861455ff5bfbcecbbaeba441e05f6fc4417b7f7688344f8ceb3e9"
+        },
+        {
+          "seed": 600,
+          "score": 16.21875,
+          "tier3_floor": 8.0,
+          "parts": {
+            "adapt/yaw_absolute/ball": {
+              "goals": 16.21875,
+              "drop_rate": 0.546875
+            }
+          },
+          "file": "p3_seed600.json",
+          "sha256": "b018059cc3f00c680975f338fa26eb8282d2d90ea14993ca1717df9ab4a48b5f"
+        },
+        {
+          "seed": 700,
+          "score": 14.734375,
+          "tier3_floor": 8.0,
+          "parts": {
+            "adapt/yaw_absolute/ball": {
+              "goals": 14.734375,
+              "drop_rate": 0.46875
+            }
+          },
+          "file": "p3_seed700.json",
+          "sha256": "37f0928d221b7729381025bbd23506cae880228090b667e2e46589634baa2f3a"
+        },
+        {
+          "seed": 800,
+          "score": 16.15625,
+          "tier3_floor": 8.0,
+          "parts": {
+            "adapt/yaw_absolute/ball": {
+              "goals": 16.15625,
+              "drop_rate": 0.484375
+            }
+          },
+          "file": "p3_seed800.json",
+          "sha256": "20f47b3a17fbd59fd08b3774707191c953b60c11965e4ce2515c51182cf28224"
+        },
+        {
+          "seed": 900,
+          "score": 15.40625,
+          "tier3_floor": 8.0,
+          "parts": {
+            "adapt/yaw_absolute/ball": {
+              "goals": 15.40625,
+              "drop_rate": 0.484375
+            }
+          },
+          "file": "p3_seed900.json",
+          "sha256": "dd6cd0824829a4e6435f60685ae5485bc80e1b8e4fb4faa133093a2c045e0b44"
+        }
+      ]
+    }
+  },
+  "raw_result_hash": "Original UTF-8 bytes with LF line endings; normalize CRLF to LF after checkout"
+}

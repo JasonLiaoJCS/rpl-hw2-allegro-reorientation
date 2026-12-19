@@ -1,0 +1,43 @@
+{
+  "name": "p2_diag_binding_smoke",
+  "args": [
+    "train",
+    "multi/yaw_absolute",
+    "--config",
+    "configs/p2_base_2048_diagnostic.yaml",
+    "algo.num_envs=16",
+    "algo.max_iterations=2",
+    "algo.save_interval=1",
+    "training.device=cpu",
+    "training.log_dir=runs/research/p2_diag_binding_smoke"
+  ],
+  "run_args": [
+    "train",
+    "multi/yaw_absolute",
+    "--config",
+    "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2_diag_binding_smoke/config_0_p2_base_2048_diagnostic.yaml",
+    "algo.num_envs=16",
+    "algo.max_iterations=2",
+    "algo.save_interval=1",
+    "training.device=cpu",
+    "training.log_dir=runs/research/p2_diag_binding_smoke"
+  ],
+  "configs": [
+    {
+      "source": "configs/p2_base_2048_diagnostic.yaml",
+      "copy": "/mnt/c/Users/User/Desktop/大五其他/RPL/HW2/jobs/p2_diag_binding_smoke/config_0_p2_base_2048_diagnostic.yaml",
+      "sha256": "f64a7d9393f3f18c1843b97f72eb31769bba35ab3ed208348da01c7298ea9945"
+    }
+  ],
+  "snapshot": "e55e7a00759a526d",
+  "git_head": "fce99d16ab24d7917de45f3f5c5804996c884cd8",
+  "created": 1794276580.8412957,
+  "state": "finished",
+  "supervisor_pid": 37480,
+  "supervisor_started": "3823704",
+  "child_pid": 37481,
+  "child_started": "3823716",
+  "started": 1794276580.9679086,
+  "exit_code": 0,
+  "ended": 1794276592.5955596
+}

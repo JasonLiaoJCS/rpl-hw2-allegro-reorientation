@@ -1,0 +1,82 @@
+{
+  "generated_utc": "2026-11-10T22:33:13.941336+00:00",
+  "reference_run": "p2g_base_2048_diag_p2g_base_2048_r1",
+  "baseline_run": "p2g_baseline_samebudget",
+  "same_simulator": "mjwarp",
+  "sim_dt": 0.0025,
+  "ctrl_dt": 0.05,
+  "default_PPO_actor_critic_algorithm_groups_equal": true,
+  "canonical_env_equal": true,
+  "training_assets_identical_files": 35,
+  "reward_note": "Submitted run used a finite-value diagnostic wrapper with the same velocity L1 penalty on valid states; baseline uses the official expression. The wrapper never repairs or sanitizes invalid physics.",
+  "actual_training_diagnostic_source_sha256": "e556013e186af1462c5a15934af5339a22a99263e88f0aa0ab90648f740b249a",
+  "selected_checkpoint_sha256": "865a63b6a08a6c25a3467a1da0f58b04429112b8c7ab4ee2db64e327b2ff7481",
+  "selected_ancestry_interactions": 147505152,
+  "selected_update_batches": 3001,
+  "selected_num_envs": 2048,
+  "baseline_num_envs": 1024,
+  "steps_per_rollout_env": 24,
+  "baseline_planned_batches": 6002,
+  "baseline_job_state": "finished",
+  "actor_contract_violations": {
+    "configs/selected/p2_v3.yaml": [],
+    "configs/research/p2_baseline_samebudget.yaml": []
+  },
+  "actor_config": {
+    "class_name": "rsl_rl.models.MLPModel",
+    "hidden_dims": [
+      512,
+      256,
+      128
+    ],
+    "activation": "elu",
+    "obs_normalization": true,
+    "distribution_cfg": {
+      "class_name": "rsl_rl.modules.distribution.GaussianDistribution",
+      "init_std": 1.0,
+      "std_type": "scalar"
+    }
+  },
+  "algorithm_config": {
+    "class_name": "rsl_rl.algorithms:PPO",
+    "value_loss_coef": 4.0,
+    "use_clipped_value_loss": true,
+    "clip_param": 0.2,
+    "entropy_coef": 0.01,
+    "num_learning_epochs": 5,
+    "num_mini_batches": 4,
+    "learning_rate": 0.001,
+    "schedule": "adaptive",
+    "gamma": 0.99,
+    "lam": 0.95,
+    "desired_kl": 0.02,
+    "max_grad_norm": 1.0
+  },
+  "baseline_actual_budget_verified": true,
+  "limits": "Equal checkpoint-ancestry interactions, not equal optimizer update count or gradient compute. Restart-discarded work and concurrent-host wall time are separate machine costs. One training seed per current configuration; the queued second baseline seed remains a later replication.",
+  "baseline_actual_interactions": 147505152,
+  "baseline_checkpoint_sha256": "79c16c9198c90d3a806ae71786c4b77c54aa085f4c41c41d46f2464f504cf245",
+  "baseline_wall_seconds": 18283.145419597626,
+  "baseline_config_sha256": "f92d175ccccca1f13813caf02c1c7b6924e8cbd159562308a5adef1da350bf93",
+  "baseline_snapshot": "0e751be9d48ffe60",
+  "matched_actor_linear_shapes": [
+    [
+      512,
+      109
+    ],
+    [
+      256,
+      512
+    ],
+    [
+      128,
+      256
+    ],
+    [
+      16,
+      128
+    ]
+  ],
+  "actor_observation_dim": 109,
+  "actor_action_dim": 16
+}

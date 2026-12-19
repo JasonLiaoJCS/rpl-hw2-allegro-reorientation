@@ -1,0 +1,122 @@
+{
+  "model_sha256": "df3d0d5c94c814836788d44a6a26fa5139744aebc1e47ec88d9108935ee47c66",
+  "config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+  "source_pipeline": {
+    "teacher": "runs/research/p3g_teacher_research/model_999.pt",
+    "teacher_sha256": "3bba98cc63019f18d6f36ae381f6f135b60530db3ad064157d32e0fcef166b44",
+    "teacher_config_sha256": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab",
+    "student_config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+    "teacher_gate": "64 official episodes, packaged in_range, mean goals >= 8",
+    "new_collection_samples": 147456,
+    "state": "finished",
+    "errors": [],
+    "student_sha256": "df3d0d5c94c814836788d44a6a26fa5139744aebc1e47ec88d9108935ee47c66"
+  },
+  "training_ranges": {
+    "student": {
+      "env.events.randomize_object_physics": {
+        "func": "hw2_dexhand.tasks.allegro_inhand.terms.randomize_object_physics",
+        "mode": "reset",
+        "params": {
+          "mass_scale_range": [
+            0.5,
+            1.5
+          ],
+          "friction_scale_range": [
+            0.6,
+            1.4
+          ],
+          "com_offset_range": [
+            -0.01,
+            0.01
+          ],
+          "asset_cfg": {
+            "_target_": "unilab.managers.SceneEntityCfg",
+            "name": "object",
+            "body_names": [
+              "object"
+            ],
+            "geom_names": [
+              "object"
+            ]
+          }
+        }
+      },
+      "env.events.randomize_hand_gains": {
+        "func": "hw2_dexhand.tasks.allegro_inhand.terms.randomize_hand_gains",
+        "mode": "reset",
+        "params": {
+          "kp_scale_range": [
+            0.7,
+            1.3
+          ],
+          "asset_cfg": {
+            "_target_": "unilab.managers.SceneEntityCfg",
+            "name": "robot"
+          }
+        }
+      }
+    },
+    "teacher": {
+      "env.events.randomize_object_physics": {
+        "func": "hw2_dexhand.tasks.allegro_inhand.terms.randomize_object_physics",
+        "mode": "reset",
+        "params": {
+          "mass_scale_range": [
+            0.5,
+            1.5
+          ],
+          "friction_scale_range": [
+            0.6,
+            1.4
+          ],
+          "com_offset_range": [
+            -0.01,
+            0.01
+          ],
+          "asset_cfg": {
+            "_target_": "unilab.managers.SceneEntityCfg",
+            "name": "object",
+            "body_names": [
+              "object"
+            ],
+            "geom_names": [
+              "object"
+            ]
+          }
+        }
+      },
+      "env.events.randomize_hand_gains": {
+        "func": "hw2_dexhand.tasks.allegro_inhand.terms.randomize_hand_gains",
+        "mode": "reset",
+        "params": {
+          "kp_scale_range": [
+            0.7,
+            1.3
+          ],
+          "asset_cfg": {
+            "_target_": "unilab.managers.SceneEntityCfg",
+            "name": "robot"
+          }
+        }
+      }
+    }
+  },
+  "student_actor_groups": [
+    "actor"
+  ],
+  "student_actor_violations": [],
+  "evaluation_actor_violations": [],
+  "teacher_collected_samples": 98304000,
+  "new_collection_samples": 147456,
+  "total_samples": 98451456,
+  "selection": "Higher five-base-seed exploratory cluster CI lower bound; these seeds are used for selection.",
+  "limits": [
+    "GPU teacher has 4x CPU teacher samples and a different physics backend; not an isolated method effect.",
+    "One GPU teacher training seed; public challenges are not hidden grading scenarios."
+  ],
+  "files_sha256": {
+    "scripts/p3_rma_pipeline.py": "2645b1ba5cd178daf45ad86f3e93d6cea8ace2070808e55211e429f87c188e79",
+    "src/hw2_dexhand/student/distill.py": "4bafe6bcd6872d98f553f8a64f6d233447d33ce9550b9a19b9a51aa42e2b90a7"
+  }
+}

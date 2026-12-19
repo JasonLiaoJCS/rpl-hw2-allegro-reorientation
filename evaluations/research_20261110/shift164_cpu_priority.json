@@ -1,0 +1,21 @@
+{
+  "reason": "Prefer the data-ready P3 GPU RMA before the second long CPU counterpart; existing CPU job stays running. No unnecessary success dependencies added.",
+  "changes": [
+    {
+      "name": "p3g_rma_s2",
+      "old": "0218_p3g_rma_s2.json",
+      "new": "0215_p3g_rma_s2.json",
+      "after": [
+        "p3g_teacher_s2"
+      ],
+      "sha256": "6aaa8412c4052976161c06a985d9d673a935830610b24d1026061977e3c0922d"
+    },
+    {
+      "name": "p1c_cyl_all_s2_long",
+      "old": "0215_p1c_cyl_all_s2_long.json",
+      "new": "0218_p1c_cyl_all_s2_long.json",
+      "after": [],
+      "sha256": "ddd29512e356188c5b7e85d5b80d8d6c1eba62599bd551564d9af8ae78456ff8"
+    }
+  ]
+}

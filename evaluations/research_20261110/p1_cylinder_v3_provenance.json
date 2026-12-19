@@ -1,0 +1,85 @@
+{
+  "model": "models/p1_cylinder_v3.pt",
+  "model_sha256": "c2a50bcb7f195daf14cfd796cc5ea2611014aebaef8ceb726569790b0c90a9a4",
+  "config": "configs/selected/p1_cylinder_v3.yaml",
+  "config_sha256": "bff4b820e3d357575353d3137ebe885e15dd9c8f62f12c90a566b21c9c4ca40e",
+  "source_checkpoint": "runs/research/p1c_cyl_v2_cpuft/model_2698.pt",
+  "source_job": {
+    "name": "p1c_cyl_v2_cpuft",
+    "args": [
+      "train",
+      "so3_absolute/cylinder",
+      "--config",
+      "configs/selected/p1_cylinder_v2.yaml",
+      "algo.resume=true",
+      "algo.load_run=models/p1_cylinder_v2.pt",
+      "algo.num_envs=256",
+      "algo.max_iterations=1200",
+      "algo.save_interval=100",
+      "algo.algorithm.learning_rate=0.0001",
+      "algo.algorithm.entropy_coef=0.0",
+      "training.device=cpu",
+      "training.log_dir=runs/research/p1c_cyl_v2_cpuft"
+    ],
+    "run_args": [
+      "train",
+      "so3_absolute/cylinder",
+      "--config",
+      "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v2_cpuft/config_0_p1_cylinder_v2.yaml",
+      "algo.resume=true",
+      "algo.load_run=models/p1_cylinder_v2.pt",
+      "algo.num_envs=256",
+      "algo.max_iterations=1200",
+      "algo.save_interval=100",
+      "algo.algorithm.learning_rate=0.0001",
+      "algo.algorithm.entropy_coef=0.0",
+      "training.device=cpu",
+      "training.log_dir=runs/research/p1c_cyl_v2_cpuft"
+    ],
+    "configs": [
+      {
+        "source": "configs/selected/p1_cylinder_v2.yaml",
+        "copy": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/jobs/p1c_cyl_v2_cpuft/config_0_p1_cylinder_v2.yaml",
+        "sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699"
+      }
+    ],
+    "snapshot": "1607a09e5e79b626",
+    "git_head": "43474f92c414ac0ed595fb83a4c6fe512305ca9a",
+    "created": 1794308208.9031603,
+    "state": "finished",
+    "supervisor_pid": 50442,
+    "supervisor_started": "2079494",
+    "child_pid": 50443,
+    "child_started": "2079503",
+    "started": 1794308209.003361,
+    "exit_code": 0,
+    "ended": 1794311944.7796144
+  },
+  "source_pinned_config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "baked_training_overrides": [
+    "algo.resume=true",
+    "algo.load_run=models/p1_cylinder_v2.pt",
+    "algo.num_envs=256",
+    "algo.max_iterations=1200",
+    "algo.save_interval=100",
+    "algo.algorithm.learning_rate=0.0001",
+    "algo.algorithm.entropy_coef=0.0",
+    "training.device=cpu"
+  ],
+  "training_samples": 154828800,
+  "new_official_cpu_samples": 7372800,
+  "parent_model": "models/p1_cylinder_v2.pt",
+  "parent_model_sha256": "ad1e9cc0fd0711f1100e386ce770754686fab4a628d7ee7a086731cbbbb45927",
+  "comparison": "evaluations/research_20261110/p1_cylinder_cpuft_comparison.json",
+  "selection_state": "selected_and_verified",
+  "decision": "Claude211, subject to video/clean evaluation/grade",
+  "limits": "CPU physics, additional samples, lower LR, zero entropy and smaller batch change together; no single-factor causal attribution. Old models preserved.",
+  "video_review_sha256": "c97bc0be35528862930617077848e2ccdf275a17a1d2b2d19ba855d1f98b6b74",
+  "submission_sha256": "4b1091af9d28d6242d6231465e9f216d3445a302e1f668719a98e0f7153ba110",
+  "full_grade": {
+    "path": "evaluations/research_20261110/grade_cylinder_v3_2014/B11501015.json",
+    "sha256": "0b6cc1820d6083c93b0f68115d4e34e701079da17804ac91344fcc43afdea3ce",
+    "total_points": 15,
+    "max_points": 15
+  }
+}

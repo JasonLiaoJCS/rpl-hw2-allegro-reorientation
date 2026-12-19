@@ -1,0 +1,60 @@
+# Official UniLab v1.5.2 PPO; recovered from resolved run_config.json.
+# No original overlay existed. See p2_v1_provenance.json.
+training:
+  no_play: true
+  logger: tensorboard
+algo:
+  algo: ppo
+  algo_log_name: rsl_rl_ppo
+  seed: 1
+  num_envs: 1024
+  num_steps_per_env: 24
+  max_iterations: 1500
+  save_interval: 100
+  obs_groups:
+    actor:
+    - policy
+    critic:
+    - policy
+  experiment_name: test
+  run_name: ''
+  resume: false
+  load_run: '-1'
+  checkpoint: -1
+  resume_path: null
+  actor:
+    class_name: rsl_rl.models.MLPModel
+    hidden_dims:
+    - 512
+    - 256
+    - 128
+    activation: elu
+    obs_normalization: true
+    distribution_cfg:
+      class_name: rsl_rl.modules.distribution.GaussianDistribution
+      init_std: 1.0
+      std_type: scalar
+  critic:
+    class_name: rsl_rl.models.MLPModel
+    hidden_dims:
+    - 512
+    - 256
+    - 128
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    class_name: rsl_rl.algorithms:PPO
+    value_loss_coef: 4.0
+    use_clipped_value_loss: true
+    clip_param: 0.2
+    entropy_coef: 0.01
+    num_learning_epochs: 5
+    num_mini_batches: 4
+    learning_rate: 0.001
+    schedule: adaptive
+    gamma: 0.99
+    lam: 0.95
+    desired_kl: 0.02
+    max_grad_norm: 1.0
+env:
+  sim_dt: 0.0025

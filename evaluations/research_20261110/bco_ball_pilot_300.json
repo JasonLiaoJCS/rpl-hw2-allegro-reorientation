@@ -1,0 +1,68 @@
+{
+  "inverse_validation_mse": 0.07848227769136429,
+  "constant_validation_mse": 0.47904762625694275,
+  "train_transitions": 13596,
+  "validation_transitions": 2722,
+  "expert_rollout_sha256": "6e65b3858b85e5cdeb6b7899e4b3046ac4f991a2ea35fa87579a9fb76496613d",
+  "learner_rollout_sha256": "e8adfd5e487c510b993bbb9fe11d7017f489354106a7898b218a363aaab45f08",
+  "expert_transitions": 8159,
+  "expert_action_mse_diagnostic": 0.9609281420707703,
+  "evaluation": {
+    "bco": {
+      "mean_goals": 0.03125,
+      "drop_rate": 0.453125,
+      "seeds": [
+        {
+          "seed": 0,
+          "goals": 0.046875,
+          "drop_rate": 0.453125,
+          "result_sha256": "1a15d2ddc6bb3737079f46ac1d9dfdf2bca1d93ff79dea92a0f4eb43ea9227ef"
+        },
+        {
+          "seed": 100,
+          "goals": 0.03125,
+          "drop_rate": 0.40625,
+          "result_sha256": "db21d6150dcf79fc989906e4db8640cf8c6291b4906abf0e118b835b78b1f130"
+        },
+        {
+          "seed": 200,
+          "goals": 0.015625,
+          "drop_rate": 0.5,
+          "result_sha256": "eb897a2db7792e135b361cafd334466b50efb1de83d35a5e397fd7cad1347008"
+        }
+      ],
+      "checkpoint_sha256": "a201cba22cb122ee6931eef713bf4516b4f2799e242b2cdfbbc91d297d63ff71"
+    },
+    "oracle": {
+      "mean_goals": 1.6666666666666667,
+      "drop_rate": 0.4427083333333333,
+      "seeds": [
+        {
+          "seed": 0,
+          "goals": 1.328125,
+          "drop_rate": 0.46875,
+          "result_sha256": "1dd4775174859bc8575756187ac505c7f170c77fdcbe5a73da115f0b617a060d"
+        },
+        {
+          "seed": 100,
+          "goals": 1.75,
+          "drop_rate": 0.4375,
+          "result_sha256": "3ea193f977be692b5dae9b807437f35de43a6e3dad1092a5de833a58c4a0afbf"
+        },
+        {
+          "seed": 200,
+          "goals": 1.921875,
+          "drop_rate": 0.421875,
+          "result_sha256": "1b71adc9978c894fcc5e017dc0d400ef204c2eac2a5c1c38af405438cb4fdd54"
+        }
+      ],
+      "checkpoint_sha256": "842ecb18b18b663aa909a51eef183de37f2959a1577ca4d8d3565ac938d8603b"
+    }
+  },
+  "collection": {
+    "learner_ppo_pretraining": 7372800,
+    "learner_action_labeled_steps": 16384,
+    "expert_observation_only_steps": 8192,
+    "expert_pretraining": 147456000
+  }
+}

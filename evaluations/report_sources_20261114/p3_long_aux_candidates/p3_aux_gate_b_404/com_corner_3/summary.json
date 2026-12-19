@@ -1,0 +1,42 @@
+{
+  "scenario": "com_corner_3",
+  "not_ta_hidden_score": true,
+  "policies": {
+    "aux_s1": {
+      "proxy_normalized_point": 1.0,
+      "reference_gap": 2.203125,
+      "nonpositive_reference_gap_bootstrap_fraction": 0.0,
+      "proxy_normalized_exploratory_95ci": [
+        0.5493827160493827,
+        1.0
+      ],
+      "normalization_identifiable_in_bootstrap": true,
+      "absolute_goals": 5.234375,
+      "absolute_goals_cluster_95ci": [
+        4.53125,
+        5.75
+      ],
+      "round_seed_clusters": 4,
+      "note": "If any resample has inverted/zero reference ordering, normalized uncertainty is reported as uninformative [0,1]; invalid draws are not silently discarded.",
+      "drop_rate": 0.78125
+    },
+    "v3_asym305_s1": {
+      "proxy_normalized_point": 1.0,
+      "reference_gap": 2.203125,
+      "nonpositive_reference_gap_bootstrap_fraction": 0.0,
+      "proxy_normalized_exploratory_95ci": [
+        1.0,
+        1.0
+      ],
+      "normalization_identifiable_in_bootstrap": true,
+      "absolute_goals": 6.125,
+      "absolute_goals_cluster_95ci": [
+        5.015625,
+        7.03125
+      ],
+      "round_seed_clusters": 4,
+      "note": "If any resample has inverted/zero reference ordering, normalized uncertainty is reported as uninformative [0,1]; invalid draws are not silently discarded.",
+      "drop_rate": 0.734375
+    }
+  }
+}

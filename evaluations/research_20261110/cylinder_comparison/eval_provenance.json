@@ -1,0 +1,186 @@
+{
+  "evaluations": [
+    {
+      "method": "big",
+      "base_seed": 0,
+      "job": "cyl_t1_big_eval",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_big/model_399.pt",
+        "--config",
+        "configs/research/t1_big.yaml",
+        "--out",
+        "../records/research_plan/results/cyl_t1_big.json"
+      ],
+      "checkpoint_sha256": "14c1f1bfd2866c65add5306c1357dd563b063219c41cd15655558442c4efb039"
+    },
+    {
+      "method": "big",
+      "base_seed": 100,
+      "job": "cyl_t1_big_seed100",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_big/model_399.pt",
+        "--config",
+        "configs/research/t1_big.yaml",
+        "--seed",
+        "100",
+        "--out",
+        "../records/research_plan/results/cyl_t1_big_seed100.json"
+      ],
+      "checkpoint_sha256": "14c1f1bfd2866c65add5306c1357dd563b063219c41cd15655558442c4efb039"
+    },
+    {
+      "method": "big",
+      "base_seed": 200,
+      "job": "cyl_t1_big_seed200",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_big/model_399.pt",
+        "--config",
+        "configs/research/t1_big.yaml",
+        "--seed",
+        "200",
+        "--out",
+        "../records/research_plan/results/cyl_t1_big_seed200.json"
+      ],
+      "checkpoint_sha256": "14c1f1bfd2866c65add5306c1357dd563b063219c41cd15655558442c4efb039"
+    },
+    {
+      "method": "big",
+      "base_seed": 300,
+      "job": "cyl_t1_big_seed300",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_big/model_399.pt",
+        "--config",
+        "configs/research/t1_big.yaml",
+        "--seed",
+        "300",
+        "--out",
+        "../records/research_plan/results/cyl_t1_big_seed300.json"
+      ],
+      "checkpoint_sha256": "14c1f1bfd2866c65add5306c1357dd563b063219c41cd15655558442c4efb039"
+    },
+    {
+      "method": "big",
+      "base_seed": 400,
+      "job": "cyl_t1_big_seed400",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_big/model_399.pt",
+        "--config",
+        "configs/research/t1_big.yaml",
+        "--seed",
+        "400",
+        "--out",
+        "../records/research_plan/results/cyl_t1_big_seed400.json"
+      ],
+      "checkpoint_sha256": "14c1f1bfd2866c65add5306c1357dd563b063219c41cd15655558442c4efb039"
+    },
+    {
+      "method": "all",
+      "base_seed": 0,
+      "job": "cyl_t1_all_eval",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_all/model_399.pt",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "--out",
+        "../records/research_plan/results/cyl_t1_all.json"
+      ],
+      "checkpoint_sha256": "16b301b26cd8d32a7edb842f585490ce68890f337326a94b3ef8ec9fb43f8b98"
+    },
+    {
+      "method": "all",
+      "base_seed": 100,
+      "job": "cyl_t1_all_robust100",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_all/model_399.pt",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "100",
+        "--out",
+        "evaluations/research_20261110/cyl_t1_all_seed100.json"
+      ],
+      "checkpoint_sha256": "16b301b26cd8d32a7edb842f585490ce68890f337326a94b3ef8ec9fb43f8b98"
+    },
+    {
+      "method": "all",
+      "base_seed": 200,
+      "job": "cyl_t1_all_robust200",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_all/model_399.pt",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "200",
+        "--out",
+        "evaluations/research_20261110/cyl_t1_all_seed200.json"
+      ],
+      "checkpoint_sha256": "16b301b26cd8d32a7edb842f585490ce68890f337326a94b3ef8ec9fb43f8b98"
+    },
+    {
+      "method": "all",
+      "base_seed": 300,
+      "job": "cyl_t1_all_robust300",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_all/model_399.pt",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "300",
+        "--out",
+        "evaluations/research_20261110/cyl_t1_all_seed300.json"
+      ],
+      "checkpoint_sha256": "16b301b26cd8d32a7edb842f585490ce68890f337326a94b3ef8ec9fb43f8b98"
+    },
+    {
+      "method": "all",
+      "base_seed": 400,
+      "job": "cyl_t1_all_robust400",
+      "args": [
+        "eval",
+        "so3_absolute/cylinder",
+        "runs/research/cyl_t1_all/model_399.pt",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "400",
+        "--out",
+        "evaluations/research_20261110/cyl_t1_all_seed400.json"
+      ],
+      "checkpoint_sha256": "16b301b26cd8d32a7edb842f585490ce68890f337326a94b3ef8ec9fb43f8b98"
+    }
+  ]
+}

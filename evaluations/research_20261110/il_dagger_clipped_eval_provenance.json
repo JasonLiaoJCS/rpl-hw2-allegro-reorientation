@@ -1,0 +1,143 @@
+{
+  "evaluations": [
+    {
+      "seed": 0,
+      "job": "il_dagger_clip_eval0",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/il_dagger_clipped_65536/round_007/best.pt",
+        "--config",
+        "configs/selected/p1_ball_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "0",
+        "--out",
+        "evaluations/research_20261110/il_dagger_clipped_65536.json"
+      ],
+      "snapshot": "d9d7c8084f9f3fc4",
+      "elapsed_seconds": 50.13125944137573,
+      "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94",
+      "result_sha256": "e38f2929cec8ea95691e23164957a2326002fad528cd76421453665e23c25396"
+    },
+    {
+      "seed": 17,
+      "job": "il_dagger_clip_eval17",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "runs/research/il_dagger_clipped_65536/round_007/best.pt",
+        "--config",
+        "configs/selected/p1_ball_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "17",
+        "--out",
+        "evaluations/research_20261110/il_dagger_clipped_65536_seed17.json"
+      ],
+      "snapshot": "d9d7c8084f9f3fc4",
+      "elapsed_seconds": 53.22572875022888,
+      "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94",
+      "result_sha256": "7842820f8b30fa718b9254600bee204bae5a34fd4cf7a19618d46d08654eafe9"
+    },
+    {
+      "seed": 1,
+      "job": "il_dagger_clip_robust1",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "models/il_ball_dagger_clipped_65536.pt",
+        "--config",
+        "configs/selected/p1_ball_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "1",
+        "--out",
+        "evaluations/research_20261110/il_dagger_clipped_65536_seed1.json"
+      ],
+      "snapshot": "d9d7c8084f9f3fc4",
+      "elapsed_seconds": 70.73170399665833,
+      "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94",
+      "result_sha256": "01d210b3831557df842e1b82291d120a01a5049b8992f52882d5d1cbeb86c616"
+    },
+    {
+      "seed": 2,
+      "job": "il_dagger_clip_robust2",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "models/il_ball_dagger_clipped_65536.pt",
+        "--config",
+        "configs/selected/p1_ball_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "2",
+        "--out",
+        "evaluations/research_20261110/il_dagger_clipped_65536_seed2.json"
+      ],
+      "snapshot": "d9d7c8084f9f3fc4",
+      "elapsed_seconds": 61.740885972976685,
+      "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94",
+      "result_sha256": "420c8a35a63712fd36d3da5ae70c1ada3ae85f1240a6d71ebbd12387d4724d40"
+    },
+    {
+      "seed": 3,
+      "job": "il_dagger_clip_robust3",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "models/il_ball_dagger_clipped_65536.pt",
+        "--config",
+        "configs/selected/p1_ball_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "3",
+        "--out",
+        "evaluations/research_20261110/il_dagger_clipped_65536_seed3.json"
+      ],
+      "snapshot": "d9d7c8084f9f3fc4",
+      "elapsed_seconds": 53.075098752975464,
+      "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94",
+      "result_sha256": "803cb84e32704544b2aa4f4361b7dd328baec54fd1c95b49b5ad5b9203fd6aad"
+    },
+    {
+      "seed": 4,
+      "job": "il_dagger_clip_robust4",
+      "args": [
+        "eval",
+        "so3_absolute/ball",
+        "models/il_ball_dagger_clipped_65536.pt",
+        "--config",
+        "configs/selected/p1_ball_v1.yaml",
+        "--episodes",
+        "64",
+        "--num-envs",
+        "16",
+        "--seed",
+        "4",
+        "--out",
+        "evaluations/research_20261110/il_dagger_clipped_65536_seed4.json"
+      ],
+      "snapshot": "d9d7c8084f9f3fc4",
+      "elapsed_seconds": 54.31636667251587,
+      "checkpoint_sha256": "f76c9a3ee54766a7c3cfd60532eb687a45749bcc58dd22975d59c86885566d94",
+      "result_sha256": "8a329926725276a792e501c7944e5916ecfd1221524f1bc7adca5767b44e80bc"
+    }
+  ],
+  "note": "Base seeds 0..4 overlap: round seed=base+round. Seed17 is disjoint from0..7. Official scorer JSON has no seed field; original job arguments recorded here."
+}

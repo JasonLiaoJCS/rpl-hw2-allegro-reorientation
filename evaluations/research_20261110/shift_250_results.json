@@ -1,0 +1,225 @@
+{
+  "generated_utc": "2026-11-10T22:36:01.042168+00:00",
+  "jobs": {
+    "ball_seed2": {
+      "job": "p1g_ball_all_long_s2",
+      "training_state": "finished",
+      "evaluation_state": "complete",
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p1g_ball_all_long_s2_seed0.json",
+          "sha256": "ae747502bae9f3b3331363d659a9375f9668931a56e1864ea58c3267e6fb52ce"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p1g_ball_all_long_s2_seed100.json",
+          "sha256": "26d5896c05f3bd57fcd14aa1a84a1f6d1b145637af1ee648f8ba1a5789c63696"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p1g_ball_all_long_s2_seed200.json",
+          "sha256": "a3716d7ddc95bf36783aa876e717c95d0a8e81f7d150a012240a06228bd4b16c"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p1g_ball_all_long_s2_seed300.json",
+          "sha256": "02ff46011e1fd5b3bd70319361d85616de586f1b850af6d27773fe0b14f5bf0e"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p1g_ball_all_long_s2_seed400.json",
+          "sha256": "77465b266d3f82cddcd3c764b36166485d5989554896a2b400f4c130f6de048b"
+        }
+      ],
+      "missing_bases": [],
+      "snapshot": "b475cb3e4a92bd55",
+      "args": [
+        "train-gpu",
+        "so3_absolute/ball",
+        "--config",
+        "configs/research/t1_all.yaml",
+        "env.sim_dt=0.0025",
+        "algo.max_iterations=1500",
+        "training.log_dir=runs/research/p1g_ball_all_long_s2",
+        "algo.seed=2"
+      ],
+      "progress_iteration": 1499,
+      "saved_iteration": 1499,
+      "actual_ancestry_interactions": 147456000,
+      "checkpoint_sha256": "5bd2f7c4d998d40bc867273bdfac6fe9d7485b1ccdc3c9b2984d094859c97b40",
+      "training_wall_seconds": 6761.258559703827,
+      "observed_complete_base_means": [
+        15.46875,
+        15.03125,
+        14.828125,
+        15.078125,
+        14.625
+      ],
+      "mean": 15.00625,
+      "minimum": 14.625,
+      "dropped": 29,
+      "episodes": 320,
+      "incumbent_mean": 14.578125,
+      "incumbent_minimum": 14.40625,
+      "main_promotion_gate": true
+    },
+    "cylinder_parent2_cpu1": {
+      "job": "p1c_cyl_s2parent_cpuft_t1",
+      "training_state": "finished",
+      "evaluation_state": "complete",
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p1c_cyl_s2parent_cpuft_t1_seed0.json",
+          "sha256": "3dc2fa8b511f30f879d33b5620622f9bc73bec53e4f229ed86ce5dd765eab4dd"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p1c_cyl_s2parent_cpuft_t1_seed100.json",
+          "sha256": "27af1413117be2ed8c9c337d0a0da385c187597e56e2aefd63185e33f6895d93"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p1c_cyl_s2parent_cpuft_t1_seed200.json",
+          "sha256": "49175a3edd8cfc7573c45bca78d9cf0b2cfcacc8b20d29ff0e66eebbc9e9ee34"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p1c_cyl_s2parent_cpuft_t1_seed300.json",
+          "sha256": "f78bf93d7bb63c9208960354fe12480dc5128cbb314c589966aeb5ffd2a8f26b"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p1c_cyl_s2parent_cpuft_t1_seed400.json",
+          "sha256": "2c70c082691157cfac3b3f26d814e61d8795f9a47b272286cd0a05af4794604e"
+        }
+      ],
+      "missing_bases": [],
+      "snapshot": "b475cb3e4a92bd55",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/selected/p1_cylinder_v2.yaml",
+        "algo.resume=true",
+        "algo.load_run=runs/research/p1g_cyl_all_s2_long/model_1499.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.0",
+        "algo.seed=1",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_s2parent_cpuft_t1"
+      ],
+      "progress_iteration": 2698,
+      "saved_iteration": 2698,
+      "actual_ancestry_interactions": 154828800,
+      "checkpoint_sha256": "75a8015831971f53068b193d2ed299611f241188cff5f45f5848c08f6f263cbe",
+      "training_wall_seconds": 3506.7612206935883,
+      "observed_complete_base_means": [
+        6.671875,
+        6.0625,
+        6.6875,
+        7.140625,
+        6.765625
+      ],
+      "mean": 6.665625,
+      "minimum": 6.0625,
+      "dropped": 57,
+      "episodes": 320,
+      "incumbent_mean": 6.66875,
+      "incumbent_minimum": 6.46875,
+      "main_promotion_gate": false
+    },
+    "cylinder_parent2_cpu2": {
+      "job": "p1c_cyl_s2parent_cpuft_t2",
+      "training_state": "running",
+      "evaluation_state": "PARTIAL",
+      "sources": [],
+      "missing_bases": [
+        0,
+        100,
+        200,
+        300,
+        400
+      ],
+      "snapshot": "b475cb3e4a92bd55",
+      "args": [
+        "train",
+        "so3_absolute/cylinder",
+        "--config",
+        "configs/selected/p1_cylinder_v2.yaml",
+        "algo.resume=true",
+        "algo.load_run=runs/research/p1g_cyl_all_s2_long/model_1499.pt",
+        "algo.num_envs=256",
+        "algo.max_iterations=1200",
+        "algo.save_interval=100",
+        "algo.algorithm.learning_rate=0.0001",
+        "algo.algorithm.entropy_coef=0.0",
+        "algo.seed=2",
+        "training.device=cpu",
+        "training.log_dir=runs/research/p1c_cyl_s2parent_cpuft_t2"
+      ],
+      "progress_iteration": 1786,
+      "observed_complete_base_means": []
+    },
+    "p2_baseline1024": {
+      "job": "p2g_baseline_samebudget",
+      "training_state": "finished",
+      "evaluation_state": "complete",
+      "sources": [
+        {
+          "base_seed": 0,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed0.json",
+          "sha256": "af28cf541f5e0b0d6a7513fc9cf89f21610c389aece99b82acb2c23ac5b4780b"
+        },
+        {
+          "base_seed": 100,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed100.json",
+          "sha256": "44394fcbd5b564ec35fe020302badc2158477481a3c69f2bc68e0f411ba48f5b"
+        },
+        {
+          "base_seed": 200,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed200.json",
+          "sha256": "e26753445d6b11245f77cbede3bdd677b950f483d6e70f6a063231cf14c2e1b0"
+        },
+        {
+          "base_seed": 300,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed300.json",
+          "sha256": "d760eced7c4a905b9cb3d5e2b207f7b28967ff32a4ce3830154c3aee00f64e37"
+        },
+        {
+          "base_seed": 400,
+          "path": "evaluations/research_20261110/p2g_baseline_samebudget_seed400.json",
+          "sha256": "7ddcae67508401d0fdcb966f755ba4c7072877dd1819eba5da7160f1860816cb"
+        }
+      ],
+      "missing_bases": [],
+      "snapshot": "0e751be9d48ffe60",
+      "args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "--config",
+        "configs/research/p2_baseline_samebudget.yaml",
+        "training.log_dir=runs/research/p2g_baseline_samebudget"
+      ],
+      "progress_iteration": 6001,
+      "saved_iteration": 6001,
+      "actual_ancestry_interactions": 147505152,
+      "checkpoint_sha256": "79c16c9198c90d3a806ae71786c4b77c54aa085f4c41c41d46f2464f504cf245",
+      "training_wall_seconds": 18283.145419597626,
+      "observed_complete_base_means": [
+        11.953125,
+        8.109375,
+        10.828125,
+        11.0625,
+        11.0
+      ],
+      "mean": 10.590625,
+      "minimum": 8.109375
+    }
+  },
+  "limits": "Incomplete grids have no pooled mean or promotion decision. P2 observed values are per-base official worst scores; final per-object pooling is handled separately. Sample counts come from completed checkpoints only."
+}

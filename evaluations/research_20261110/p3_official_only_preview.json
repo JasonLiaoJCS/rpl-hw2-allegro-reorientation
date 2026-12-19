@@ -1,0 +1,522 @@
+{
+  "generated_utc": "2026-11-10T09:37:53.717559+00:00",
+  "protocol": "official_only_contingency_v1",
+  "preview_only": true,
+  "candidates": {
+    "rma_v2": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 17.5875,
+        "drop_rate": 0.371875,
+        "minimum_base_seed_mean": 14.75,
+        "base_seed_means": {
+          "0": 17.4375,
+          "100": 18.953125,
+          "200": 19.09375,
+          "300": 17.703125,
+          "400": 14.75
+        },
+        "round_cluster_95ci": [
+          16.421875,
+          18.75
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 24.578125,
+        "light": 25.390625,
+        "heavy": 13.71875,
+        "slippery": 15.53125,
+        "sticky": 25.828125,
+        "off_center": 20.5625,
+        "weak_motor": 17.9375,
+        "strong_motor": 23.34375
+      },
+      "public_complete": true,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.403125,
+        "drop_rate": 0.446875,
+        "minimum_base_seed_mean": 14.578125,
+        "base_seed_means": {
+          "1000": 15.03125,
+          "1100": 14.578125,
+          "1200": 19.25,
+          "1300": 16.6875,
+          "1400": 16.46875
+        },
+        "round_cluster_95ci": [
+          15.5125,
+          17.36875
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed0.json",
+          "sha256": "3f3d3283552f863c9f053f04542ddd00670f866999316ce13e3bb6b8450aa021"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed100.json",
+          "sha256": "7addaa21d3fabb9c6639103918b224ac79198668d244e395bdd185c1d3017a93"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed200.json",
+          "sha256": "dd61b98b0fdd600511e4e638c35ce88a20d17bd56f04e8ce563f6cc592978c9c"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed300.json",
+          "sha256": "61bb62bfcc04cddaf6acd9bc52e81d87aff350a2ce4cb70f001c52c5f2eb8169"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_candidate_seed400.json",
+          "sha256": "4adc8c2612dbc6856853903d5c94b81ad2e059ba8fd18e6d0f44765d8128bd33"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1000.json",
+          "sha256": "dfd464ac805e042690a05d0e0f74cfb715825473ff21ef7a40a70957569cc862"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1100.json",
+          "sha256": "2728601daa8d566972c91b84fcdfec9e1f7ed88df22e8016bf341e05867feb56"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1200.json",
+          "sha256": "5b7df44e14bd38d4436503413dd18a638d37156b66c98d7cd1bef644567e6266"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1300.json",
+          "sha256": "d7551cf8cbd1a0adc5f4e25ba25421b3e12f3c761840df094d60f1ccd7e999d3"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3_rma_v2_seed1400.json",
+          "sha256": "3af24ef8ef90f5632539e2979bd63c1f5ab32cbdc36d980cab9aa6f20c1cf8ed"
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "complete_official_matrix": true,
+        "same_public_scenarios": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": true,
+        "validation_mean": true,
+        "validation_minimum": true
+      },
+      "passes_numeric_preview": true
+    },
+    "rma_v2_big": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.621875,
+        "drop_rate": 0.43125,
+        "minimum_base_seed_mean": 15.328125,
+        "base_seed_means": {
+          "0": 15.328125,
+          "100": 17.125,
+          "200": 17.328125,
+          "300": 17.6875,
+          "400": 15.640625
+        },
+        "round_cluster_95ci": [
+          15.56875,
+          17.578125
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 24.265625,
+        "light": 26.453125,
+        "heavy": 14.859375,
+        "slippery": 17.546875,
+        "sticky": 25.671875,
+        "off_center": 19.328125,
+        "weak_motor": 17.875,
+        "strong_motor": 25.484375
+      },
+      "public_complete": true,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed0.json",
+          "sha256": "b60fdba9c6c5a4fe9cd2842d2cdb6b29edd0599ee9ed8b48a3afa90759ac2305"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed100.json",
+          "sha256": "e2e09e4abc511e873ea30bdd200f6b3edc5954a718c7fe5ad5ed788f730d6708"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed200.json",
+          "sha256": "e5407a69c2e15d4f92df37b756bb572371d331c7aab8a766637c924974fc1b61"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed300.json",
+          "sha256": "6feca1da9203d1f814938ab7f96250f8023f1516e1d0cbbdcee37964b679cdf8"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_v2_big_seed400.json",
+          "sha256": "cc47a621ad14ddf8ff9d5e7995f775c09e864d40c2a4c9ce43d6fdea9260c6bd"
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "complete_official_matrix": false
+      },
+      "passes_numeric_preview": false
+    },
+    "rma_gpu_s2": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.384375,
+        "drop_rate": 0.4125,
+        "minimum_base_seed_mean": 15.265625,
+        "base_seed_means": {
+          "0": 16.546875,
+          "100": 16.3125,
+          "200": 18.109375,
+          "300": 15.265625,
+          "400": 15.6875
+        },
+        "round_cluster_95ci": [
+          15.4375,
+          17.315625
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 21.375,
+        "light": 22.78125,
+        "heavy": 15.109375,
+        "slippery": 16.6875,
+        "sticky": 24.34375,
+        "off_center": 19.890625,
+        "weak_motor": 15.46875,
+        "strong_motor": 23.03125
+      },
+      "public_complete": true,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed0.json",
+          "sha256": "4b4b538f0972dc429d03471e155aa93ecf8568cb9388437186ab6aa4a49accbe"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed100.json",
+          "sha256": "749819420ca5016b2ce85f9621696042bc5e681c4782b0ecd6c79415effbac30"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed200.json",
+          "sha256": "ae2a9c75d446188811f84fb90f0f641c8ce38610933b02eacd481bdffbfb0a9d"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed300.json",
+          "sha256": "25b81f1c30428f71d80fa7f2ca3565a583d9c0da93cac744c198a7fa327c73c3"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_rma_s2_seed400.json",
+          "sha256": "97916d37ffd1c2d9d7b465ba1e5a37b4dacda1573780223eafbcfbc435c49a0f"
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "complete_official_matrix": false
+      },
+      "passes_numeric_preview": false
+    },
+    "dagger_full": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 17.796875,
+        "drop_rate": 0.4,
+        "minimum_base_seed_mean": 15.5625,
+        "base_seed_means": {
+          "0": 17.21875,
+          "100": 17.75,
+          "200": 20.765625,
+          "300": 15.5625,
+          "400": 17.6875
+        },
+        "round_cluster_95ci": [
+          16.46875,
+          19.134375
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 22.84375,
+        "light": 26.046875,
+        "heavy": 15.640625,
+        "slippery": 18.15625,
+        "sticky": 25.296875,
+        "off_center": 21.640625,
+        "weak_motor": 16.359375,
+        "strong_motor": 22.34375
+      },
+      "public_complete": true,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 15.68125,
+        "drop_rate": 0.45,
+        "minimum_base_seed_mean": 14.671875,
+        "base_seed_means": {
+          "1000": 15.484375,
+          "1100": 14.671875,
+          "1200": 15.46875,
+          "1300": 15.84375,
+          "1400": 16.9375
+        },
+        "round_cluster_95ci": [
+          14.89375,
+          16.540625
+        ],
+        "state": "complete"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed0.json",
+          "sha256": "1b4b7a1d9397a1fdcc529b8bc1ab4b39057ae5151447d1d3ec91d0867f4abd2b"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed100.json",
+          "sha256": "de32a867d52669860b8ad2e53a906582408a4e5a700d2245cd515d3537c313ca"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed200.json",
+          "sha256": "609cf9d204634a81c321eb19e4f3f452035af0757f81937f8028bd6985e14519"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed300.json",
+          "sha256": "35fc9c15e3e10c416bcabc8d10a1c6515cc020881bfcf315bff15bb72856d95c"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed400.json",
+          "sha256": "58987e67deda7633c6cd776d7ac649d36b7df1a37eae7e80000c525f7044e9c1"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1000.json",
+          "sha256": "8ffd7668a5aeb513e9d4a83e37ee479f533568bd827e485a87efe80861be4089"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1100.json",
+          "sha256": "605d5b8f7794cf6f857e8798d80980d0b73981614357e49f2affc6181a197ec7"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1200.json",
+          "sha256": "725f0d250efe01c08fedef33ebbdde0a0cfa5d04c61225a1eaf25cef1e27d90a"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1300.json",
+          "sha256": "204cede732b48b1962a7d3bde8aea2c0319dfc9027e4dbf430f79b180a54f13f"
+        },
+        {
+          "path": "evaluations/research_20261110/holdout/p3g_dagger_full_seed1400.json",
+          "sha256": "f9625291f87202d19b2a1e9f2f647841361f4c0a7a465dde24ee03fbec2ffba3"
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "complete_official_matrix": true,
+        "same_public_scenarios": true,
+        "development_mean": true,
+        "development_minimum": true,
+        "public_no_regression_over_1_5": false,
+        "validation_mean": false,
+        "validation_minimum": true
+      },
+      "passes_numeric_preview": false
+    },
+    "dagger_delay15": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.853125,
+        "drop_rate": 0.41875,
+        "minimum_base_seed_mean": 15.984375,
+        "base_seed_means": {
+          "0": 15.984375,
+          "100": 17.125,
+          "200": 18.515625,
+          "300": 16.234375,
+          "400": 16.40625
+        },
+        "round_cluster_95ci": [
+          15.325,
+          18.246953124999997
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 23.15625,
+        "light": 25.453125,
+        "heavy": 15.75,
+        "slippery": 15.171875,
+        "sticky": 25.0625,
+        "off_center": 20.640625,
+        "weak_motor": 17.015625,
+        "strong_motor": 23.828125
+      },
+      "public_complete": true,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed0.json",
+          "sha256": "3dd9c3fb398d202c0f9e18f4739cefc5ab18eb0237406b5770970960bc8ff1ca"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed100.json",
+          "sha256": "b7be679baf8a3e3d36dfe30cfb365a42a2b52838aeebdab6de4139b9363a78ac"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed200.json",
+          "sha256": "31e1d13664114cb774b13247f808cfd2e928e5e9b3a025279ddfead18ddb25a9"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed300.json",
+          "sha256": "ed914fccc3123cb32652f40e5730fea5fd1b5aaa47be0f70ecb0c7a677c75dea"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_delay15_seed400.json",
+          "sha256": "8359eb108a737f9c03c786f6e8986707183aaf968c57a3e0a05ca519550d9ab0"
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "complete_official_matrix": false
+      },
+      "passes_numeric_preview": false
+    },
+    "dagger_s2t": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 16.88125,
+        "drop_rate": 0.365625,
+        "minimum_base_seed_mean": 15.8125,
+        "base_seed_means": {
+          "0": 15.8125,
+          "100": 18.015625,
+          "200": 17.015625,
+          "300": 17.171875,
+          "400": 16.390625
+        },
+        "round_cluster_95ci": [
+          16.015546875,
+          17.765625
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 21.71875,
+        "light": 22.234375,
+        "heavy": 13.9375,
+        "slippery": 15.078125,
+        "sticky": 20.703125,
+        "off_center": 18.296875,
+        "weak_motor": 16.90625,
+        "strong_motor": 21.953125
+      },
+      "public_complete": true,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed0.json",
+          "sha256": "df97a8baf85c73899c56fe3440f66a3a28c76739b1191a8261850de3e6ddf310"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed100.json",
+          "sha256": "f4daf989c3877dd40eeee6df0fb1e427542561e5ab0e603814b27b42cfb8f887"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed200.json",
+          "sha256": "d790c3bcb45def12a019d85c0d31cb583a8b656f363b42c5587198d9a7cda3bc"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed300.json",
+          "sha256": "ea3b59f1c6f5259172482618423033990de60165ea3542227bddd212502b9453"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_s2t_seed400.json",
+          "sha256": "1fa94425ccf74d1b61d399080025772fe9cec40aba168b344356a0b9ae1da0dd"
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "complete_official_matrix": false
+      },
+      "passes_numeric_preview": false
+    },
+    "dagger_full_seed2": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 18.196875,
+        "drop_rate": 0.38125,
+        "minimum_base_seed_mean": 17.25,
+        "base_seed_means": {
+          "0": 17.625,
+          "100": 17.25,
+          "200": 21.171875,
+          "300": 17.515625,
+          "400": 17.421875
+        },
+        "round_cluster_95ci": [
+          17.075,
+          19.334375
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 21.421875,
+        "light": 24.421875,
+        "heavy": 15.265625,
+        "slippery": 15.640625,
+        "sticky": 24.234375,
+        "off_center": 19.90625,
+        "weak_motor": 18.84375,
+        "strong_motor": 23.125
+      },
+      "public_complete": true,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      },
+      "sources": [
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed0.json",
+          "sha256": "dae6b2c5d052ec8df09b7644069b49675b20dd65d0536b8c81bcff566917afe7"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed100.json",
+          "sha256": "ecd5eccf9fce2348387a7dbc778dfefdd04c51a15feec4e17609f64557cd8b6e"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed200.json",
+          "sha256": "c0320789d5cee749699da034efd06bc4945541c3384ed27a34cb7ebad2ae98c2"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed300.json",
+          "sha256": "b9d32193fe888139fc6a58505753c538c07c38efd3d594034cba766fe4c39b2c"
+        },
+        {
+          "path": "evaluations/research_20261110/p3g_dagger_full_seed2_seed400.json",
+          "sha256": "39f9a268de136f5a81c48977e68f083f4074c8f4b829f01d8fbe2f6c22154cbc"
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "complete_official_matrix": false
+      },
+      "passes_numeric_preview": false
+    }
+  },
+  "limits": "No custom stress data is read. No automatic selection or manifest change. Video and rule review remain required. Seeds500-900 stay reserved."
+}

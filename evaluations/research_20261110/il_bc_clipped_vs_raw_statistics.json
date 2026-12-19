@@ -1,0 +1,60 @@
+{
+  "source": {
+    "path": "../records/research_plan/results/il_bc_clipped_65536.json",
+    "sha256": "cdbb4d1afcb5681e6dd39380b4e88459037b0a2f01fa60ccadde25cebabe7ce4"
+  },
+  "method": "independent episode percentile bootstrap, exploratory nominal 95% intervals",
+  "repeats": 10000,
+  "bootstrap_seed": 20261110,
+  "limits": [
+    "Assumes independent evaluation episodes; simulator/batch correlations are not modeled.",
+    "No training-seed uncertainty or multiple-checkpoint/multiple-comparison correction.",
+    "Same evaluator seed does not prove paired trajectories; no paired test is performed.",
+    "Verify sample budgets, environment backend, seed and config provenance separately.",
+    "A positive interval is exploratory evidence, not a guaranteed improvement or official score."
+  ],
+  "baseline_source": {
+    "path": "../records/research_plan/results/il_bc_65536.json",
+    "sha256": "762548533b186422d0dd3b4c4e4a447d510fe2e8277610d50304af3e3310268a"
+  },
+  "groups": {
+    "so3_absolute/ball": {
+      "episodes": 64,
+      "mean_goals": 8.5,
+      "mean_goals_95ci": [
+        7.703125,
+        9.21875
+      ],
+      "drop_rate": 0.109375,
+      "protocol": {
+        "max_steps": 400,
+        "success_tolerance_rad": 0.4
+      }
+    }
+  },
+  "baseline_groups": {
+    "so3_absolute/ball": {
+      "episodes": 64,
+      "mean_goals": 6.46875,
+      "mean_goals_95ci": [
+        5.359375,
+        7.515625
+      ],
+      "drop_rate": 0.5,
+      "protocol": {
+        "max_steps": 400,
+        "success_tolerance_rad": 0.4
+      }
+    }
+  },
+  "differences": {
+    "so3_absolute/ball": {
+      "candidate_minus_baseline": 2.03125,
+      "difference_95ci": [
+        0.71875,
+        3.375
+      ],
+      "exploratory_direction": "positive"
+    }
+  }
+}

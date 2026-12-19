@@ -1,0 +1,129 @@
+{
+  "checkpoint": "models/p2_v5.pt",
+  "checkpoint_sha256": "7fdc299bfe7e2d71c5aa08ed16411b1882f35daa4066dce67a04bad5ab1f3282",
+  "config": "configs/selected/p2_v5.yaml",
+  "config_sha256": "5054ce82a09c990ca66d98ce118f20560ffa180526df3ffa661dcf8681fc9f03",
+  "reference": "evaluations/research_20261110/p2g_v4_balanced_gamma995_s1_seed0.json",
+  "reference_sha256": "e4d6939f4f77cb66ce235ae7c45eaec014b5a80cdae53313ed662934805d7b9d",
+  "seed": 0,
+  "episodes": 64,
+  "num_envs": 16,
+  "device": "cpu",
+  "objects": {
+    "ball": {
+      "goals_per_episode": 23.546875,
+      "drop_rate": 0.140625,
+      "episode_records_equal_official": true,
+      "typical": {
+        "round": 0,
+        "env": 0,
+        "frames": 200,
+        "episode_goals": 24,
+        "episode_length": 400,
+        "episode_dropped": false,
+        "goals_before_last_clip_frame": 12
+      },
+      "failure": {
+        "round": 0,
+        "env": 7,
+        "episode_goals": 15,
+        "episode_length": 261,
+        "frames": 60,
+        "clip_steps": [
+          201,
+          260
+        ],
+        "error_first_last": [
+          1.5500125885009766,
+          3.131169319152832
+        ],
+        "object_z_first_last": [
+          0.1354420781135559,
+          0.12547694146633148
+        ],
+        "goal_change_steps_in_clip": [
+          212,
+          224
+        ]
+      }
+    },
+    "cube": {
+      "goals_per_episode": 14.484375,
+      "drop_rate": 0.078125,
+      "episode_records_equal_official": true,
+      "typical": {
+        "round": 0,
+        "env": 0,
+        "frames": 200,
+        "episode_goals": 18,
+        "episode_length": 400,
+        "episode_dropped": false,
+        "goals_before_last_clip_frame": 8
+      },
+      "failure": {
+        "round": 0,
+        "env": 11,
+        "episode_goals": 4,
+        "episode_length": 219,
+        "frames": 60,
+        "clip_steps": [
+          159,
+          218
+        ],
+        "error_first_last": [
+          0.47565320134162903,
+          3.085423469543457
+        ],
+        "object_z_first_last": [
+          0.13300888240337372,
+          0.10554986447095871
+        ],
+        "goal_change_steps_in_clip": [
+          161,
+          172,
+          187,
+          217
+        ]
+      }
+    },
+    "cylinder": {
+      "goals_per_episode": 16.140625,
+      "drop_rate": 0.125,
+      "episode_records_equal_official": true,
+      "typical": {
+        "round": 0,
+        "env": 0,
+        "frames": 200,
+        "episode_goals": 15,
+        "episode_length": 400,
+        "episode_dropped": false,
+        "goals_before_last_clip_frame": 8
+      },
+      "failure": {
+        "round": 0,
+        "env": 14,
+        "episode_goals": 0,
+        "episode_length": 150,
+        "frames": 60,
+        "clip_steps": [
+          90,
+          149
+        ],
+        "error_first_last": [
+          1.5284160375595093,
+          1.5614856481552124
+        ],
+        "object_z_first_last": [
+          0.1077568531036377,
+          0.10507013648748398
+        ],
+        "goal_change_steps_in_clip": []
+      }
+    }
+  },
+  "selection": {
+    "typical": "round 0, env 0, first 200 control steps or until the episode ends",
+    "failure": "first dropped episode (round-major, env order) lasting >= 40 steps; last 60 pre-drop steps"
+  },
+  "note": "Official CPU rollout replayed unchanged; snapshots before each step; clips end before the auto-reset. Goal axes (thick) drawn above the object. Not a human demo."
+}

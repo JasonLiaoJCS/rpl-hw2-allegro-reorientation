@@ -1,0 +1,103 @@
+{
+  "policies": {
+    "p1_cube_v1": {
+      "mean": 5.7375,
+      "minimum_seed": 5.15625,
+      "base_seed_means": [
+        5.65625,
+        5.15625,
+        6.296875,
+        5.75,
+        5.828125
+      ],
+      "drop_rate": 0.221875,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed0.json",
+          "sha256": "b94bd9b35490ca3fbfee2abc2d5ea910777a48c882ad29ef74d0ea895cf4d81e"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed100.json",
+          "sha256": "0c374f11f0ce291219191e6f049e35561feb2b9d361cfb46ae6e7b64732d480d"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed200.json",
+          "sha256": "4d921b2036fb6758e434403c5c6d52930873325b3889d623244d6019d09733e7"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed300.json",
+          "sha256": "38b5b6ba25834765977001e16c65e0344b3f394ed4cc881c9fc0e32956336eea"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1_cube_v1_seed400.json",
+          "sha256": "551dc293fe574632dd0e2353478b2d91e6bd9a09e427da59cf08120437a2bf04"
+        }
+      ],
+      "checkpoint": "models/p1_cube_v1.pt",
+      "checkpoint_sha256": "bb4050b9593e40b4e286de5242c4628568353d10176419c4167c3ddfda532b17",
+      "training_samples": 147456000
+    },
+    "p1g_cube_C_s2d": {
+      "mean": 5.60625,
+      "minimum_seed": 5.15625,
+      "base_seed_means": [
+        5.671875,
+        5.625,
+        5.59375,
+        5.984375,
+        5.15625
+      ],
+      "drop_rate": 0.20625,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1g_cube_C_s2d_seed0.json",
+          "sha256": "a41b2747ba86e7ca74ce58e8d5dbbedc46784ea6bc9509252707051ba9622fa0"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1g_cube_C_s2d_seed100.json",
+          "sha256": "2453ae8bfade2999cd3dc5fab276a11978bc4999409614f8418138bd2db826f3"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1g_cube_C_s2d_seed200.json",
+          "sha256": "58a8b3ac63379af8fed9b8a2d889fbc6d407065cc55a0dd64ff5774d66f36aae"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1g_cube_C_s2d_seed300.json",
+          "sha256": "befe8eef010d257070e81e602b03177454194da5d9ca9715bba3d7d4d73e8205"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1g_cube_C_s2d_seed400.json",
+          "sha256": "a3e717ce79fae3c814be13c544122324aafb2af54de2b89fa4d089aa89ae5982"
+        }
+      ],
+      "checkpoint": "runs/research/p1g_cube_C_s2d/model_1499.pt",
+      "checkpoint_sha256": "3da41d0e0ceac02b01c4af9cd164c599730fc051295fd51dc9a9357b82983600",
+      "training_samples": 147456000
+    }
+  },
+  "paired_five_seed_difference": -0.13125,
+  "exploratory_five_block_95ci": [
+    -0.546875,
+    0.284375
+  ],
+  "upgrade_eligible_by_mean_and_minimum": false,
+  "configured_recipe": {
+    "same_config_sha256": "ed1006dade9598f72f91114eec0c408cdd5463e4480df552b560ac98fe26b938",
+    "same_gpu_backend": true,
+    "same_sim_dt": 0.0025,
+    "same_sample_budget": 147456000,
+    "baseline_snapshot": "73dffdf8cd7a589b",
+    "repeat_snapshot": "1607a09e5e79b626"
+  },
+  "limits": "Same configured GPU recipe and sample budget, second training seed. Source snapshots differ and are recorded; this is not a new-reward or larger-budget experiment. Video and clean evaluation required before any manifest update."
+}

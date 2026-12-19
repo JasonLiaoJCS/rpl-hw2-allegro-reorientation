@@ -1,0 +1,38 @@
+{
+  "tags": {
+    "mean_reward": "Train/mean_reward",
+    "goals_reached": "Metrics/goal/goals_reached",
+    "episode_length": "Train/mean_episode_length",
+    "action_mean_std": "Policy/mean_std",
+    "env_steps_per_sec": "Perf/total_fps"
+  },
+  "notes": [
+    "Training scalars, not official evaluator results.",
+    "Single uninterrupted run; no resume boundary."
+  ],
+  "policies": {
+    "p2_v5": {
+      "rows": 3001,
+      "total_samples": 147505152,
+      "segments": [
+        {
+          "source_run": "github_repo/runs/research/p2g_v4_balanced_gamma995_s1",
+          "event_file": "github_repo/runs/research/p2g_v4_balanced_gamma995_s1/events.out.tfevents.1794542712.HOST.963869.0",
+          "event_sha256": "217b8fafbd95cd66a00dde3778e31bc725c758d3b95f131fe1563d8e1e9452e7",
+          "iteration": [
+            0,
+            3000
+          ],
+          "event_elapsed_seconds_first_to_last": 14428.766999006271,
+          "run_summary": {
+            "training_wall_time_sec": 14435.815333127975,
+            "training_throughput_env_steps_per_sec": 10425.320362630711,
+            "total_env_steps": 147505152,
+            "run_env_steps": 147505152
+          },
+          "mean_last_100_goals": 18.390318832397462
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "first_failure": {
+    "round_index": 0,
+    "env_index": 12,
+    "terminal_step_zero_based": 3
+  },
+  "frame_count": 4,
+  "step_range_zero_based": [
+    0,
+    3
+  ],
+  "object_z_metres": {
+    "first": 0.1285412758588791,
+    "last": 0.12742586433887482,
+    "min": 0.12742586433887482,
+    "max": 0.1286451816558838
+  },
+  "specified_z_threshold_metres": 0.125,
+  "last_preterminal_height_margin_metres": 0.002425864338874817,
+  "error_rad": {
+    "first": 1.9341975450515747,
+    "last": 1.9510459899902344,
+    "min": 1.9341975450515747,
+    "max": 1.9510459899902344
+  },
+  "raw_action_max_abs": 163.23617553710938,
+  "raw_action_fraction_abs_above_one": 0.96875,
+  "note": "Pre-step states only. No terminal state/contact forces; cannot infer impact or causal failure mechanism. Reference episodes share indices, not necessarily identical policy-dependent trajectories.",
+  "reference_episodes": [
+    {
+      "source": "evaluations/research_20261110/p3g_rma_candidate_seed0.json",
+      "episode": {
+        "round_index": 0,
+        "env_index": 12,
+        "goals_reached": 0,
+        "length": 4,
+        "dropped": true,
+        "first_goal_step": null,
+        "mean_error_rad": 1.4563901126384735,
+        "final_error_rad": 1.9510459899902344
+      }
+    }
+  ],
+  "sources_sha256": {
+    "evaluations/research_20261110/p3g_rma_candidate_failure_seed0/result.json": "8b56ed1a4d59fb9a1002322128be78935e4841ee5460fb5ca8d1d8d91c2febd1",
+    "evaluations/research_20261110/p3g_rma_candidate_failure_seed0/trace.npz": "bcba9377bbb044e283ce2127962e4f3f692d35c6cc16ca6634cc18d582dbef06",
+    "evaluations/research_20261110/p3g_rma_candidate_seed0.json": "3f3d3283552f863c9f053f04542ddd00670f866999316ce13e3bb6b8450aa021"
+  }
+}

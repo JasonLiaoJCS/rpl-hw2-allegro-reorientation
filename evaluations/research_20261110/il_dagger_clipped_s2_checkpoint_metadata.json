@@ -1,0 +1,40 @@
+[
+  {
+    "checkpoint": "models/il_ball_dagger_clipped_s2_65536.pt",
+    "sha256": "8b14a4afe4822b70e044cfdd30161e287520447af5b52d144c275c499050236b",
+    "iteration_or_epoch_index": 29,
+    "unilab_logger_state": {
+      "tot_time": 28.82061572999919,
+      "tot_timesteps": 36929536
+    },
+    "all_actor_tensors_finite": true,
+    "dataset_metadata": {
+      "cell": "so3_absolute/ball",
+      "seed": 9,
+      "steps": 256,
+      "num_envs": 32,
+      "samples": 65536,
+      "teacher": "models/p1_ball_v1.pt",
+      "teacher_sha256": "9fae8b36136388a6d6b18f2c784d0c80d418eecd8eda06c57c9c92817e299674",
+      "teacher_config_sha256": "5329367ce5d720d4f2bfdff314a5e6ab3ff9a7681bc66eb88950cf56cfb835e1",
+      "student_config_sha256": "5329367ce5d720d4f2bfdff314a5e6ab3ff9a7681bc66eb88950cf56cfb835e1",
+      "student": "runs/research/il_dagger_clipped_s2_65536/round_006/best.pt",
+      "student_sha256": "cb485d2eea4ef6d7bc0d9405702b2f7b0cd6d44fce90249bf3c34f6087bc40a8",
+      "expert_probability": 0.0,
+      "physics_sampling": "official training range; no held-out challenge applied",
+      "collection_samples_cumulative": 65536,
+      "teacher_training_samples": 36864000,
+      "student_pretraining_samples": 0,
+      "fresh_samples": 8192,
+      "aggregation": "all rounds; episode IDs reindexed, fixed validation partition"
+    },
+    "fit_contract": {
+      "dataset_sha256": "5e6920cdf3ae34c65c54481e47bad723cb09acc945680355fee916d88c9757cd",
+      "config_sha256": "5329367ce5d720d4f2bfdff314a5e6ab3ff9a7681bc66eb88950cf56cfb835e1",
+      "mode": "bc",
+      "split_scheme": "stable_episode_v1",
+      "action_target": "clipped"
+    },
+    "can_resume_ppo": false
+  }
+]

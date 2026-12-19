@@ -1,0 +1,174 @@
+{
+  "status": "submitted: passed peer review and switched into submission.yaml on 2026-11-13 (written as \"candidate pending peer review\" when this record was created)",
+  "checkpoint": "models/p2_v5.pt",
+  "checkpoint_sha256": "7fdc299bfe7e2d71c5aa08ed16411b1882f35daa4066dce67a04bad5ab1f3282",
+  "config": "configs/selected/p2_v5.yaml",
+  "config_sha256": "5054ce82a09c990ca66d98ce118f20560ffa180526df3ffa661dcf8681fc9f03",
+  "training": {
+    "source_run": "p2g_v4_balanced_gamma995_s1",
+    "iteration": 3000,
+    "seed": 1,
+    "samples": 147505152,
+    "gamma": 0.995,
+    "source_run_config_sha256": "8e484b5c4d0932de6143eecf6813847272ce27ed44f187fa79ea8b6564241327"
+  },
+  "reserved_official_cpu": {
+    "c1": {
+      "checkpoint_sha256": "86c9369ca5fab9893841970345fc630a4e02477377856a33526a1442295353f9",
+      "mean": 12.775,
+      "minimum": 11.609375,
+      "rows": [
+        {
+          "base_seed": 2500,
+          "worst_goals": 13.515625,
+          "goals_by_object": {
+            "ball": 23.0625,
+            "cube": 13.515625,
+            "cylinder": 13.84375
+          },
+          "source": "p2_gamma995_holdout_c1_seed2500.json",
+          "source_sha256": "1d5b89e3268297d819c6492c11df6aaa3fbfa84aebe559113e7c5753519cf1c1"
+        },
+        {
+          "base_seed": 2600,
+          "worst_goals": 13.359375,
+          "goals_by_object": {
+            "ball": 22.25,
+            "cube": 13.359375,
+            "cylinder": 14
+          },
+          "source": "p2_gamma995_holdout_c1_seed2600.json",
+          "source_sha256": "7fc9d17c2d7574995fc1d5eb0ba9aea1844e2743e6394d2040635f0a9352bdb4"
+        },
+        {
+          "base_seed": 2700,
+          "worst_goals": 13.359375,
+          "goals_by_object": {
+            "ball": 19.4375,
+            "cube": 13.359375,
+            "cylinder": 15.1875
+          },
+          "source": "p2_gamma995_holdout_c1_seed2700.json",
+          "source_sha256": "5ad70ca32a614dcd68ee5521bfff004b760a1b25d92db2b768aa675461fb271d"
+        },
+        {
+          "base_seed": 2800,
+          "worst_goals": 11.609375,
+          "goals_by_object": {
+            "ball": 18.953125,
+            "cube": 11.609375,
+            "cylinder": 12.625
+          },
+          "source": "p2_gamma995_holdout_c1_seed2800.json",
+          "source_sha256": "3250851fd9760c4b5d493a36c961570991c9e5f3fce30ef7b66387af3cdfe69b"
+        },
+        {
+          "base_seed": 2900,
+          "worst_goals": 12.03125,
+          "goals_by_object": {
+            "ball": 23.96875,
+            "cube": 12.03125,
+            "cylinder": 15.4375
+          },
+          "source": "p2_gamma995_holdout_c1_seed2900.json",
+          "source_sha256": "b9eb2fdf8d04d7734c82f4d93fdc8704f07c2becb98b34d6abe1b40b3836fc82"
+        }
+      ]
+    },
+    "gamma995": {
+      "checkpoint_sha256": "7fdc299bfe7e2d71c5aa08ed16411b1882f35daa4066dce67a04bad5ab1f3282",
+      "mean": 13.94375,
+      "minimum": 12.46875,
+      "rows": [
+        {
+          "base_seed": 2500,
+          "worst_goals": 14.203125,
+          "goals_by_object": {
+            "ball": 26.03125,
+            "cube": 14.203125,
+            "cylinder": 16.765625
+          },
+          "source": "p2_gamma995_holdout_gamma995_seed2500.json",
+          "source_sha256": "f9350fbc5eed798b18fa38d20d5809ac708bc394b6f3d7745a36ccb8c69370e2"
+        },
+        {
+          "base_seed": 2600,
+          "worst_goals": 14.65625,
+          "goals_by_object": {
+            "ball": 23.890625,
+            "cube": 14.65625,
+            "cylinder": 16.234375
+          },
+          "source": "p2_gamma995_holdout_gamma995_seed2600.json",
+          "source_sha256": "12fb9d26f69e83d6ca953788a945291de97b6ba6409d47fa9b49249794e07354"
+        },
+        {
+          "base_seed": 2700,
+          "worst_goals": 15.8125,
+          "goals_by_object": {
+            "ball": 22.65625,
+            "cube": 15.8125,
+            "cylinder": 17.625
+          },
+          "source": "p2_gamma995_holdout_gamma995_seed2700.json",
+          "source_sha256": "03a475360efd12eca800d292ae6c1168c5877634e3ca5c00b3fb4329c19a1ebf"
+        },
+        {
+          "base_seed": 2800,
+          "worst_goals": 12.46875,
+          "goals_by_object": {
+            "ball": 20.640625,
+            "cube": 12.46875,
+            "cylinder": 16.5
+          },
+          "source": "p2_gamma995_holdout_gamma995_seed2800.json",
+          "source_sha256": "031b0859d90901d4c756401b6e3c4832a8e32bf61572b085b940be1af40d7b97"
+        },
+        {
+          "base_seed": 2900,
+          "worst_goals": 12.578125,
+          "goals_by_object": {
+            "ball": 24.15625,
+            "cube": 12.578125,
+            "cylinder": 16.0625
+          },
+          "source": "p2_gamma995_holdout_gamma995_seed2900.json",
+          "source_sha256": "99922f18634e288955819eeac3b3ee2045d743c07c889b3e5894877f124adb27"
+        }
+      ]
+    }
+  },
+  "clean_cpu_grade": {
+    "base_commit": "af216c41a11013ac2e9735e26feddd4c698e64c6",
+    "unilab_commit": "a48e54ee40210d7f3ae480bd1bb2b6525efaa679",
+    "used_existing_independent_cpu_runtime": true,
+    "temporary_manifest": "candidate_485.yaml",
+    "total_points": 15,
+    "cell_goals": {
+      "so3_absolute/ball": 15.265625,
+      "so3_absolute/cube": 5.90625,
+      "so3_absolute/cylinder": 6.9375,
+      "multi/yaw_absolute": 14.484375,
+      "adapt/yaw_absolute/ball": 17.4375
+    },
+    "p2_episode_records_match_training_seed1_eval_seed0": true,
+    "grade_source_sha256": "a49c98a32d504a2a50d30ebb278c827cef9f5887dd995cf4fc84c15a3e4dcb59",
+    "p2_actor_isolation_existing_tests_passed": 3,
+    "p2_candidate_all_three_objects_isolated": true
+  },
+  "demo": {
+    "file": "p2_v5_485_demo.gif",
+    "gif_sha256": "0dd6d6213ff698a4bb8b9489b480ff19594f0d801c5a85f51363edd801c9256b",
+    "mp4_sha256": "e59310e362163c5b55558007d053bb4a149fdf5959ed6d820e8880e3a4279d9d",
+    "play_control_steps": 200,
+    "play_num_envs": 3,
+    "automatic_goals": true,
+    "official_cpu_physics": true,
+    "camera_distance": 1.05,
+    "frames": 120,
+    "fps": 12,
+    "duration_seconds": 10,
+    "cpu_serialized_playback_copy": true,
+    "actor_tensors_verified_exact": true
+  }
+}

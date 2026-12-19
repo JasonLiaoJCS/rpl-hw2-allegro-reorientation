@@ -1,0 +1,101 @@
+{
+  "baseline": {
+    "official_base_seed": 0,
+    "source": "p3_rma_v2_public_seed0_summary1311.json",
+    "source_sha256": "88d740186d2fcf7717f10145ca2ea57e1764c47a4c83550c4ac264336cba1172",
+    "checkpoint": "models/p3_rma_v2.pt",
+    "config": "configs/selected/p3_rma_v2.yaml",
+    "checkpoint_sha256": "df3d0d5c94c814836788d44a6a26fa5139744aebc1e47ec88d9108935ee47c66",
+    "config_sha256": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+    "standard": {
+      "goals": 17.4375,
+      "drop_rate": 0.359375
+    },
+    "public": {
+      "in_range": {
+        "goals": 24.578125,
+        "drop_rate": 0.125
+      },
+      "light": {
+        "goals": 25.390625,
+        "drop_rate": 0.140625
+      },
+      "heavy": {
+        "goals": 13.71875,
+        "drop_rate": 0.53125
+      },
+      "slippery": {
+        "goals": 15.53125,
+        "drop_rate": 0.46875
+      },
+      "sticky": {
+        "goals": 25.828125,
+        "drop_rate": 0.0625
+      },
+      "off_center": {
+        "goals": 20.5625,
+        "drop_rate": 0.25
+      },
+      "weak_motor": {
+        "goals": 17.9375,
+        "drop_rate": 0.25
+      },
+      "strong_motor": {
+        "goals": 23.34375,
+        "drop_rate": 0.3125
+      }
+    },
+    "public_mean": 20.861328125
+  },
+  "training_seeds": {
+    "seed1": {
+      "official_base_seed": 0,
+      "source": "p3g_v3_asym305_s1_public_seed0.json",
+      "source_sha256": "f44a831a4be8688277047bc75bed81e3b81be45c1dfa27b3bcd28afff5750653",
+      "checkpoint": "runs/research/p3g_v3_asym305_s1/model_999.pt",
+      "config": "configs/research/p3_v3_asymmetric.yaml",
+      "checkpoint_sha256": "7a6975e4bf5af20786fd02bc057f13d47025925f446624d506c50fe258c767ed",
+      "config_sha256": "8b92de46a7630a6287cad6d8d66d862f1eef57bf04db8b91b3fb64353e52b11e",
+      "standard": {
+        "goals": 17.4375,
+        "drop_rate": 0.4375
+      },
+      "public": {
+        "in_range": {
+          "goals": 24.140625,
+          "drop_rate": 0.1875
+        },
+        "light": {
+          "goals": 24.40625,
+          "drop_rate": 0.1875
+        },
+        "heavy": {
+          "goals": 16.96875,
+          "drop_rate": 0.484375
+        },
+        "slippery": {
+          "goals": 18.984375,
+          "drop_rate": 0.46875
+        },
+        "sticky": {
+          "goals": 26.1875,
+          "drop_rate": 0.140625
+        },
+        "off_center": {
+          "goals": 19.34375,
+          "drop_rate": 0.328125
+        },
+        "weak_motor": {
+          "goals": 17.53125,
+          "drop_rate": 0.28125
+        },
+        "strong_motor": {
+          "goals": 24.109375,
+          "drop_rate": 0.34375
+        }
+      },
+      "public_mean": 21.458984375
+    }
+  },
+  "gate": null
+}

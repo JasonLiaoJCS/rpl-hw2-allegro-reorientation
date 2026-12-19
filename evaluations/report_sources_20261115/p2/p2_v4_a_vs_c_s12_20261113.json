@@ -1,0 +1,794 @@
+{
+  "policies": {
+    "A1": {
+      "cell": "multi/yaw_absolute",
+      "seeds": [
+        {
+          "base_seed": 0,
+          "objects": {
+            "ball": 22.953125,
+            "cube": 12.15625,
+            "cylinder": 12.71875
+          },
+          "worst": 12.15625,
+          "drop_rate": {
+            "ball": 0.296875,
+            "cube": 0.359375,
+            "cylinder": 0.53125
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 100,
+          "objects": {
+            "ball": 24.859375,
+            "cube": 10.578125,
+            "cylinder": 10.984375
+          },
+          "worst": 10.578125,
+          "drop_rate": {
+            "ball": 0.21875,
+            "cube": 0.40625,
+            "cylinder": 0.53125
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 200,
+          "objects": {
+            "ball": 23.109375,
+            "cube": 13.40625,
+            "cylinder": 11.875
+          },
+          "worst": 11.875,
+          "drop_rate": {
+            "ball": 0.28125,
+            "cube": 0.21875,
+            "cylinder": 0.5
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 300,
+          "objects": {
+            "ball": 22.671875,
+            "cube": 13.15625,
+            "cylinder": 13.421875
+          },
+          "worst": 13.15625,
+          "drop_rate": {
+            "ball": 0.34375,
+            "cube": 0.296875,
+            "cylinder": 0.421875
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 400,
+          "objects": {
+            "ball": 23.640625,
+            "cube": 10.953125,
+            "cylinder": 11.0625
+          },
+          "worst": 10.953125,
+          "drop_rate": {
+            "ball": 0.25,
+            "cube": 0.3125,
+            "cylinder": 0.546875
+          },
+          "tier": 3
+        }
+      ],
+      "objects": {
+        "ball": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 23.446875,
+          "drop_rate": 0.278125,
+          "cluster_bootstrap_95ci": [
+            22.3,
+            24.596953125
+          ]
+        },
+        "cube": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 12.05,
+          "drop_rate": 0.31875,
+          "cluster_bootstrap_95ci": [
+            11.221875,
+            12.856328124999997
+          ]
+        },
+        "cylinder": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 12.0125,
+          "drop_rate": 0.50625,
+          "cluster_bootstrap_95ci": [
+            11.16875,
+            12.850078124999998
+          ]
+        }
+      },
+      "round_seed_clusters": 20,
+      "round_seeds": [
+        0,
+        1,
+        2,
+        3,
+        100,
+        101,
+        102,
+        103,
+        200,
+        201,
+        202,
+        203,
+        300,
+        301,
+        302,
+        303,
+        400,
+        401,
+        402,
+        403
+      ],
+      "worst_pooled_mean": 12.0125,
+      "worst_pooled_mean_cluster_95ci": [
+        11.081171875,
+        12.58125
+      ],
+      "all_base_seed_worst_above_internal_2_4": true,
+      "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+      "limits": [
+        "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+        "Comparing this interval selects models; it is not an independent superiority test.",
+        "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+      ],
+      "bootstrap_repeats": 10000,
+      "bootstrap_seed": 20261110,
+      "checkpoint": "runs/research/p2g_v4_asym_s1/model_3000.pt",
+      "checkpoint_sha256": "88f6b6743be75fc2cbe232b1e98cc5bf4ee22d3c8437692cd390ba1857efd96e",
+      "sources": [
+        {
+          "seed": 0,
+          "file": "p2g_v4_asym_s1_seed0.json",
+          "sha256": "16871b0523962350e59df744ea8d4d9f95fb4f896194ce2310de95f5d99deb34",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 100,
+          "file": "p2g_v4_asym_s1_seed100.json",
+          "sha256": "372012d62fc6560656718f48ac6cca898f79b9497c7bef1b1951f31c133cb6f8",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 200,
+          "file": "p2g_v4_asym_s1_seed200.json",
+          "sha256": "8aaffc87ad6081048575b9d1aaa6715d3361da4f14ef551e895309736d1f1756",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 300,
+          "file": "p2g_v4_asym_s1_seed300.json",
+          "sha256": "411a64cf91a404c29bd3ba8b0be8fd5ded46c7406f70696a4aff4292293d6017",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 400,
+          "file": "p2g_v4_asym_s1_seed400.json",
+          "sha256": "9cdf630cb2c46b6a67cd4322a1f1d04e6d872195d86f5eba9a72da10b79df0ef",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        }
+      ],
+      "mean_base_worst": 11.74375,
+      "min_base_worst": 10.578125,
+      "base_worst_t95": [
+        10.476536442599274,
+        13.010963557400727
+      ],
+      "passes_s1_numeric_gate": true
+    },
+    "C1": {
+      "cell": "multi/yaw_absolute",
+      "seeds": [
+        {
+          "base_seed": 0,
+          "objects": {
+            "ball": 22.46875,
+            "cube": 12.953125,
+            "cylinder": 13.546875
+          },
+          "worst": 12.953125,
+          "drop_rate": {
+            "ball": 0.15625,
+            "cube": 0.171875,
+            "cylinder": 0.203125
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 100,
+          "objects": {
+            "ball": 21.84375,
+            "cube": 11.34375,
+            "cylinder": 12.921875
+          },
+          "worst": 11.34375,
+          "drop_rate": {
+            "ball": 0.1875,
+            "cube": 0.234375,
+            "cylinder": 0.234375
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 200,
+          "objects": {
+            "ball": 19.875,
+            "cube": 12.9375,
+            "cylinder": 13.421875
+          },
+          "worst": 12.9375,
+          "drop_rate": {
+            "ball": 0.296875,
+            "cube": 0.109375,
+            "cylinder": 0.28125
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 300,
+          "objects": {
+            "ball": 20.53125,
+            "cube": 12.09375,
+            "cylinder": 14.46875
+          },
+          "worst": 12.09375,
+          "drop_rate": {
+            "ball": 0.234375,
+            "cube": 0.140625,
+            "cylinder": 0.234375
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 400,
+          "objects": {
+            "ball": 22.015625,
+            "cube": 12.59375,
+            "cylinder": 14.0
+          },
+          "worst": 12.59375,
+          "drop_rate": {
+            "ball": 0.234375,
+            "cube": 0.203125,
+            "cylinder": 0.234375
+          },
+          "tier": 3
+        }
+      ],
+      "objects": {
+        "ball": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 21.346875,
+          "drop_rate": 0.221875,
+          "cluster_bootstrap_95ci": [
+            20.31875,
+            22.300078125
+          ]
+        },
+        "cube": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 12.384375,
+          "drop_rate": 0.171875,
+          "cluster_bootstrap_95ci": [
+            11.8125,
+            12.946875
+          ]
+        },
+        "cylinder": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 13.671875,
+          "drop_rate": 0.2375,
+          "cluster_bootstrap_95ci": [
+            12.996875,
+            14.337578124999999
+          ]
+        }
+      },
+      "round_seed_clusters": 20,
+      "round_seeds": [
+        0,
+        1,
+        2,
+        3,
+        100,
+        101,
+        102,
+        103,
+        200,
+        201,
+        202,
+        203,
+        300,
+        301,
+        302,
+        303,
+        400,
+        401,
+        402,
+        403
+      ],
+      "worst_pooled_mean": 12.384375,
+      "worst_pooled_mean_cluster_95ci": [
+        11.8125,
+        12.946875
+      ],
+      "all_base_seed_worst_above_internal_2_4": true,
+      "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+      "limits": [
+        "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+        "Comparing this interval selects models; it is not an independent superiority test.",
+        "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+      ],
+      "bootstrap_repeats": 10000,
+      "bootstrap_seed": 20261110,
+      "checkpoint": "runs/research/p2g_v4_balanced_s1/model_3000.pt",
+      "checkpoint_sha256": "86c9369ca5fab9893841970345fc630a4e02477377856a33526a1442295353f9",
+      "sources": [
+        {
+          "seed": 0,
+          "file": "p2g_v4_balanced_s1_seed0.json",
+          "sha256": "e5d0816d34ad5cd1e093131a3f28d0bed38a4ff7cb7cbe4ab4b4de5dd5ed4955",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 100,
+          "file": "p2g_v4_balanced_s1_seed100.json",
+          "sha256": "edb901dfff00fc92bcca9881b10d79b86f0fcf8092901b72bfe7a496767382a1",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 200,
+          "file": "p2g_v4_balanced_s1_seed200.json",
+          "sha256": "b6727e1b337b7f0c4f12c1f0dffeeaaf17c9dd99ac8086501c7cac15729d6f75",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 300,
+          "file": "p2g_v4_balanced_s1_seed300.json",
+          "sha256": "8d94456b2fcc8a6b847170e4f0725d7f6040c5de2640569d299a7e9d9cede10d",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 400,
+          "file": "p2g_v4_balanced_s1_seed400.json",
+          "sha256": "1f476296cd483f72533cd31cfc2cb2d57066b743083078c7214db5f5a3ffb40b",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        }
+      ],
+      "mean_base_worst": 12.384375,
+      "min_base_worst": 11.34375,
+      "base_worst_t95": [
+        11.542094489675673,
+        13.226655510324328
+      ],
+      "passes_s1_numeric_gate": true
+    },
+    "A2": {
+      "cell": "multi/yaw_absolute",
+      "seeds": [
+        {
+          "base_seed": 0,
+          "objects": {
+            "ball": 25.875,
+            "cube": 12.75,
+            "cylinder": 12.234375
+          },
+          "worst": 12.234375,
+          "drop_rate": {
+            "ball": 0.109375,
+            "cube": 0.203125,
+            "cylinder": 0.4375
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 100,
+          "objects": {
+            "ball": 25.828125,
+            "cube": 12.578125,
+            "cylinder": 12.703125
+          },
+          "worst": 12.578125,
+          "drop_rate": {
+            "ball": 0.15625,
+            "cube": 0.21875,
+            "cylinder": 0.328125
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 200,
+          "objects": {
+            "ball": 23.375,
+            "cube": 12.96875,
+            "cylinder": 13.0625
+          },
+          "worst": 12.96875,
+          "drop_rate": {
+            "ball": 0.203125,
+            "cube": 0.171875,
+            "cylinder": 0.359375
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 300,
+          "objects": {
+            "ball": 22.1875,
+            "cube": 12.6875,
+            "cylinder": 12.515625
+          },
+          "worst": 12.515625,
+          "drop_rate": {
+            "ball": 0.21875,
+            "cube": 0.1875,
+            "cylinder": 0.34375
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 400,
+          "objects": {
+            "ball": 22.921875,
+            "cube": 11.703125,
+            "cylinder": 14.84375
+          },
+          "worst": 11.703125,
+          "drop_rate": {
+            "ball": 0.1875,
+            "cube": 0.171875,
+            "cylinder": 0.265625
+          },
+          "tier": 3
+        }
+      ],
+      "objects": {
+        "ball": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 24.0375,
+          "drop_rate": 0.175,
+          "cluster_bootstrap_95ci": [
+            22.631171875,
+            25.396875
+          ]
+        },
+        "cube": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 12.5375,
+          "drop_rate": 0.190625,
+          "cluster_bootstrap_95ci": [
+            11.8625,
+            13.196875
+          ]
+        },
+        "cylinder": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 13.071875,
+          "drop_rate": 0.346875,
+          "cluster_bootstrap_95ci": [
+            12.290625,
+            13.884375
+          ]
+        }
+      },
+      "round_seed_clusters": 20,
+      "round_seeds": [
+        0,
+        1,
+        2,
+        3,
+        100,
+        101,
+        102,
+        103,
+        200,
+        201,
+        202,
+        203,
+        300,
+        301,
+        302,
+        303,
+        400,
+        401,
+        402,
+        403
+      ],
+      "worst_pooled_mean": 12.5375,
+      "worst_pooled_mean_cluster_95ci": [
+        11.859296875,
+        13.150078124999999
+      ],
+      "all_base_seed_worst_above_internal_2_4": true,
+      "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+      "limits": [
+        "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+        "Comparing this interval selects models; it is not an independent superiority test.",
+        "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+      ],
+      "bootstrap_repeats": 10000,
+      "bootstrap_seed": 20261110,
+      "checkpoint": "runs/research/p2g_v4_asym_s2_r391/model_2999.pt",
+      "checkpoint_sha256": "bc9316f87c55194703ca21361053b1a4d3e1b23df04b264c382a1be706fec309",
+      "sources": [
+        {
+          "seed": 0,
+          "file": "p2g_v4_asym_s2_seed0.json",
+          "sha256": "5ec28651f53e0728654ea91d1ef3e704341399cd604dea305672e3b852f39fc3",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 100,
+          "file": "p2g_v4_asym_s2_seed100.json",
+          "sha256": "5f12e051c63cc48a43be1b32e1355ecf183fa0c5e5fce401c78791d29c307d91",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 200,
+          "file": "p2g_v4_asym_s2_seed200.json",
+          "sha256": "4e3e580f6a8c91a85a3da9c496b4837c15afc3a40a4dd4006ef3c7e41726ca93",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 300,
+          "file": "p2g_v4_asym_s2_seed300.json",
+          "sha256": "7ecf6faea4608a6d9899fcb8def3b32b95def9a94f0c5bfc15db6505c071be8a",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        },
+        {
+          "seed": 400,
+          "file": "p2g_v4_asym_s2_seed400.json",
+          "sha256": "a9d6fad6118a4884dd29f27b2577ffde3ae75506a42781db601c7766442b0081",
+          "pinned_config_sha256": "0f49af0390a45b8766f8cc3db86bb909f1a7660e6840cbd4d7bdaccdc7c9b30b"
+        }
+      ],
+      "mean_base_worst": 12.4,
+      "min_base_worst": 11.703125,
+      "base_worst_t95": [
+        11.817065323934465,
+        12.982934676065536
+      ],
+      "passes_s1_numeric_gate": true
+    },
+    "C2": {
+      "cell": "multi/yaw_absolute",
+      "seeds": [
+        {
+          "base_seed": 0,
+          "objects": {
+            "ball": 21.203125,
+            "cube": 13.671875,
+            "cylinder": 14.375
+          },
+          "worst": 13.671875,
+          "drop_rate": {
+            "ball": 0.203125,
+            "cube": 0.140625,
+            "cylinder": 0.234375
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 100,
+          "objects": {
+            "ball": 23.28125,
+            "cube": 14.03125,
+            "cylinder": 13.375
+          },
+          "worst": 13.375,
+          "drop_rate": {
+            "ball": 0.171875,
+            "cube": 0.140625,
+            "cylinder": 0.25
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 200,
+          "objects": {
+            "ball": 21.21875,
+            "cube": 15.515625,
+            "cylinder": 13.328125
+          },
+          "worst": 13.328125,
+          "drop_rate": {
+            "ball": 0.203125,
+            "cube": 0.078125,
+            "cylinder": 0.328125
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 300,
+          "objects": {
+            "ball": 20.828125,
+            "cube": 15.078125,
+            "cylinder": 12.6875
+          },
+          "worst": 12.6875,
+          "drop_rate": {
+            "ball": 0.234375,
+            "cube": 0.046875,
+            "cylinder": 0.359375
+          },
+          "tier": 3
+        },
+        {
+          "base_seed": 400,
+          "objects": {
+            "ball": 20.03125,
+            "cube": 13.609375,
+            "cylinder": 13.3125
+          },
+          "worst": 13.3125,
+          "drop_rate": {
+            "ball": 0.265625,
+            "cube": 0.15625,
+            "cylinder": 0.28125
+          },
+          "tier": 3
+        }
+      ],
+      "objects": {
+        "ball": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 21.3125,
+          "drop_rate": 0.215625,
+          "cluster_bootstrap_95ci": [
+            20.265546875,
+            22.296875
+          ]
+        },
+        "cube": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 14.38125,
+          "drop_rate": 0.1125,
+          "cluster_bootstrap_95ci": [
+            13.471796875,
+            15.178203124999998
+          ]
+        },
+        "cylinder": {
+          "unique_episodes": 320,
+          "exact_duplicates": 0,
+          "mean_goals": 13.415625,
+          "drop_rate": 0.290625,
+          "cluster_bootstrap_95ci": [
+            12.590625,
+            14.24375
+          ]
+        }
+      },
+      "round_seed_clusters": 20,
+      "round_seeds": [
+        0,
+        1,
+        2,
+        3,
+        100,
+        101,
+        102,
+        103,
+        200,
+        201,
+        202,
+        203,
+        300,
+        301,
+        302,
+        303,
+        400,
+        401,
+        402,
+        403
+      ],
+      "worst_pooled_mean": 13.415625,
+      "worst_pooled_mean_cluster_95ci": [
+        12.590625,
+        14.215625
+      ],
+      "all_base_seed_worst_above_internal_2_4": true,
+      "method": "Deduplicate per object; jointly resample whole round-seed batches across three objects. Take the minimum object mean inside each bootstrap draw.",
+      "limits": [
+        "Exploratory interval conditional on a fixed checkpoint and chosen seeds; no training-seed variance.",
+        "Comparing this interval selects models; it is not an independent superiority test.",
+        "Verify base seeds and equal checkpoint/config bytes against original job arguments."
+      ],
+      "bootstrap_repeats": 10000,
+      "bootstrap_seed": 20261110,
+      "checkpoint": "runs/research/p2g_v4_balanced_s2/model_3000.pt",
+      "checkpoint_sha256": "d8303af75cae6e0b774ef1e354295a8c827e74e09530748649087697a0875f27",
+      "sources": [
+        {
+          "seed": 0,
+          "file": "p2g_v4_balanced_s2_seed0.json",
+          "sha256": "8cca7699e245b4e56446834c9894aa4f733e658245ae5a087331e04393f8331d",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 100,
+          "file": "p2g_v4_balanced_s2_seed100.json",
+          "sha256": "550e7c83dedc398f40951cf5df02bd11133de454f6b960a70b3549eef9bb541c",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 200,
+          "file": "p2g_v4_balanced_s2_seed200.json",
+          "sha256": "8eda03b68c6a1aae99560f4a34c4b3b41a469a65dbd5dbddaf05c79d7607a85a",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 300,
+          "file": "p2g_v4_balanced_s2_seed300.json",
+          "sha256": "ad4bdcb4925d7982c9de11bce43d45af4d867e67845a9617e24a6ea463d85f73",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        },
+        {
+          "seed": 400,
+          "file": "p2g_v4_balanced_s2_seed400.json",
+          "sha256": "64a10c20775f35a809eddea6374d028befbf4d61dcc5d35890cb603a6b8e594a",
+          "pinned_config_sha256": "571c074b3a7e7f447dee727bd0f5a2451324bbb020612efa61385df6271b0726"
+        }
+      ],
+      "mean_base_worst": 13.275,
+      "min_base_worst": 12.6875,
+      "base_worst_t95": [
+        12.82865049031854,
+        13.721349509681461
+      ],
+      "passes_s1_numeric_gate": true
+    }
+  },
+  "C_minus_A": {
+    "1": {
+      "mean_difference": 0.640625,
+      "base_seed_differences": [
+        0.796875,
+        0.765625,
+        1.0625,
+        -1.0625,
+        1.640625
+      ],
+      "base_seed_difference_t95": [
+        -0.6193202125487627,
+        1.9005702125487627
+      ]
+    },
+    "2": {
+      "mean_difference": 0.875,
+      "base_seed_differences": [
+        1.4375,
+        0.796875,
+        0.359375,
+        0.171875,
+        1.609375
+      ],
+      "base_seed_difference_t95": [
+        0.08430511153028608,
+        1.665694888469714
+      ]
+    }
+  }
+}

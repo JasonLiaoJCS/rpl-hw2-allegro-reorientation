@@ -1,0 +1,481 @@
+{
+  "selection_only": true,
+  "not_ta_hidden_score": true,
+  "suite_sha256": "5bfda8ee7c94c126c619d986b0da7b29577168198a042d3595b1ee47895fcc48",
+  "episodes_per_role_per_scenario": 64,
+  "identified_scenarios": 14,
+  "checkpoint_sha256": {
+    "rma_v2": "df3d0d5c94c814836788d44a6a26fa5139744aebc1e47ec88d9108935ee47c66",
+    "v3_asym305_s1": "7a6975e4bf5af20786fd02bc057f13d47025925f446624d506c50fe258c767ed",
+    "ignores": "953dc22970e029e9d8c93778b01a42d03812af45e46eb75f3df7fb82025ea469",
+    "reads": "3bba98cc63019f18d6f36ae381f6f135b60530db3ad064157d32e0fcef166b44"
+  },
+  "config_sha256": {
+    "rma_v2": "25a07e8eef42252dd55af477a2d589808f4cf84c0955e0f30cc27d438c6ecf8e",
+    "v3_asym305_s1": "8b92de46a7630a6287cad6d8d66d862f1eef57bf04db8b91b3fb64353e52b11e",
+    "ignores": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "reads": "2b38ee735df2b8a0e4b14dad47c8ae8cc9a45f5cfa5771c3bc81a5406f94f8ab"
+  },
+  "aggregate": {
+    "rma_v2": {
+      "normalized_mean": 0.8266939379602266,
+      "goals_mean": 10.4287109375,
+      "drop_rate": 0.619140625
+    },
+    "v3_asym305_s1": {
+      "normalized_mean": 0.900069532035285,
+      "goals_mean": 11.369140625,
+      "drop_rate": 0.638671875
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "mass_low",
+      "seed": 1000,
+      "policies": {
+        "rma_v2": {
+          "goals": 20.0625,
+          "drop_rate": 0.3125,
+          "source_sha256": "1c9c9fae1ebf6b26bd9ddc12ae79e6da22a6921a84d5fcc18bb313575b6dd336",
+          "normalized": 0.8868445262189513
+        },
+        "v3_asym305_s1": {
+          "goals": 19.96875,
+          "drop_rate": 0.375,
+          "source_sha256": "1a5a67144edadd32651f6240a931592ea173499225eaa008693c2f2f182f8241",
+          "normalized": 0.8813247470101196
+        },
+        "ignores": {
+          "goals": 5,
+          "drop_rate": 0.515625,
+          "source_sha256": "0a502b16c67ef17527fdd74a531f7d452d8020b406bd74b77ff905921ead14ef"
+        },
+        "reads": {
+          "goals": 21.984375,
+          "drop_rate": 0.234375,
+          "source_sha256": "b3fae4c799fade05d29148fa4a49ecc6ac0c39c3869ee2689cdbba54ff158409"
+        }
+      }
+    },
+    {
+      "scenario": "mass_high",
+      "seed": 1100,
+      "policies": {
+        "rma_v2": {
+          "goals": 5.9375,
+          "drop_rate": 0.84375,
+          "source_sha256": "3e2d83b2f5bed8ccbdfdda3ce2e1ef54937dc50b6f0a747360c2e7517bd3deb5",
+          "normalized": 0.3407079646017699
+        },
+        "v3_asym305_s1": {
+          "goals": 10.546875,
+          "drop_rate": 0.8125,
+          "source_sha256": "600906bd1bfe55a20b5daacd93d75ada6b1bf5bdeb3ad3404fd2ea552ef1e32b",
+          "normalized": 0.9933628318584071
+        },
+        "ignores": {
+          "goals": 3.53125,
+          "drop_rate": 0.59375,
+          "source_sha256": "db8d988943536a084bee4750b5b8acf8932dd02ec57d4089b630491e5294bc12"
+        },
+        "reads": {
+          "goals": 10.59375,
+          "drop_rate": 0.703125,
+          "source_sha256": "b6c542beea4dbd62df3680c22ab0e07c682793dd5a17ce82f9d9b53e71384568"
+        }
+      }
+    },
+    {
+      "scenario": "friction_low",
+      "seed": 1200,
+      "policies": {
+        "rma_v2": {
+          "goals": 10.984375,
+          "drop_rate": 0.71875,
+          "source_sha256": "482700e678a1c0bad1891d90717855f48ad3ab9a0f0686c0c78df5aa516c467b",
+          "normalized": 1
+        },
+        "v3_asym305_s1": {
+          "goals": 9.234375,
+          "drop_rate": 0.765625,
+          "source_sha256": "9c13798b19c1f5b35c9994d5f758afe3de6a6b4d48e4de7369bca0785bac9802",
+          "normalized": 0.773955773955774
+        },
+        "ignores": {
+          "goals": 4.3125,
+          "drop_rate": 0.703125,
+          "source_sha256": "3a6a180f8c756150e35f82f1c6412a9399d8b77a591979cfe1fde7b719da5cb5"
+        },
+        "reads": {
+          "goals": 10.671875,
+          "drop_rate": 0.625,
+          "source_sha256": "8ada4ba714e9bf6e40517f9edda0803777651989029bd40d1e1d290872e3bf71"
+        }
+      }
+    },
+    {
+      "scenario": "friction_high",
+      "seed": 1300,
+      "policies": {
+        "rma_v2": {
+          "goals": 20.203125,
+          "drop_rate": 0.21875,
+          "source_sha256": "b33fec7760937480bd073f27a869a9f86a750f2b510ebe4931ee13cc14cbdd1c",
+          "normalized": 1
+        },
+        "v3_asym305_s1": {
+          "goals": 20.890625,
+          "drop_rate": 0.25,
+          "source_sha256": "9b9a0d22aff015082da208be6360f26a102b8077394612d45cb05e6d164ee018",
+          "normalized": 1
+        },
+        "ignores": {
+          "goals": 5.78125,
+          "drop_rate": 0.375,
+          "source_sha256": "ae90c3aab28efd23f886cebf7f25783e9e5b79f5515047d27ff42c0fe6fb385c"
+        },
+        "reads": {
+          "goals": 18.78125,
+          "drop_rate": 0.296875,
+          "source_sha256": "7262f691133b8cb53bcef902e35efde3f6056a4971ee319efe34fde9741e9f48"
+        }
+      }
+    },
+    {
+      "scenario": "gain_low",
+      "seed": 1400,
+      "policies": {
+        "rma_v2": {
+          "goals": 9.6875,
+          "drop_rate": 0.484375,
+          "source_sha256": "106a7101c2b38922e5790b6697b6f830eb7edd0fff8d26c0bf705ae22e289b7e",
+          "normalized": 0.9573033707865168
+        },
+        "v3_asym305_s1": {
+          "goals": 9.9375,
+          "drop_rate": 0.546875,
+          "source_sha256": "23b722fa7e27ec85ca79e2abeb01e8f0d23ee3eecff8bd315b8fe2b1ab51d4c8",
+          "normalized": 0.9932584269662922
+        },
+        "ignores": {
+          "goals": 3.03125,
+          "drop_rate": 0.40625,
+          "source_sha256": "ed9a22076cdddbae54d82ff408d0ce9011efef292c9ffbe65505971b40e4d496"
+        },
+        "reads": {
+          "goals": 9.984375,
+          "drop_rate": 0.4375,
+          "source_sha256": "7ad47e871ad558a65447b67cbbc02073d3175dc336c0593c0cde78b9498af735"
+        }
+      }
+    },
+    {
+      "scenario": "gain_high",
+      "seed": 1500,
+      "policies": {
+        "rma_v2": {
+          "goals": 12.921875,
+          "drop_rate": 0.609375,
+          "source_sha256": "b1466ef10ae365ccc5f5f0178e239502aee1dcc3b1dde312143e54799483f80d",
+          "normalized": 0.804945054945055
+        },
+        "v3_asym305_s1": {
+          "goals": 15.625,
+          "drop_rate": 0.671875,
+          "source_sha256": "8b0f8a82c83fb9b24dc42defb17871902f21ac46b48abdf23f2a956037c2e18e",
+          "normalized": 1
+        },
+        "ignores": {
+          "goals": 3.765625,
+          "drop_rate": 0.734375,
+          "source_sha256": "2e4273b0a294f5c7bdc9b4750bdb48e30754013012c010ea2871596cfce2628d"
+        },
+        "reads": {
+          "goals": 15.140625,
+          "drop_rate": 0.59375,
+          "source_sha256": "370377325de2d3dffc9c8ed362dc912e7c7bd33c9233543a6eaae13db0bb6cc6"
+        }
+      }
+    },
+    {
+      "scenario": "com_corner_6",
+      "seed": 1600,
+      "policies": {
+        "rma_v2": {
+          "goals": 14,
+          "drop_rate": 0.515625,
+          "source_sha256": "5185986231aafcaa685ca83075f167672e6b5e71c09b5032685501aa7bc312eb",
+          "normalized": 0.8887262079062958
+        },
+        "v3_asym305_s1": {
+          "goals": 17.8125,
+          "drop_rate": 0.484375,
+          "source_sha256": "d62e5b8442cb0a14548dd7f45c32f7e4ecd9b374a4ae9b79c99d3c0dc77d21a7",
+          "normalized": 1
+        },
+        "ignores": {
+          "goals": 4.515625,
+          "drop_rate": 0.5625,
+          "source_sha256": "cfbd969ec74129bc3a948e43a7246089740a4ae7fc0d368d770d61293cec9e1f"
+        },
+        "reads": {
+          "goals": 15.1875,
+          "drop_rate": 0.40625,
+          "source_sha256": "5198288a22649b378c980bc3a189e3fff442371060352a92abdd6340a217be08"
+        }
+      }
+    },
+    {
+      "scenario": "com_corner_1",
+      "seed": 1700,
+      "policies": {
+        "rma_v2": {
+          "goals": 3.953125,
+          "drop_rate": 0.796875,
+          "source_sha256": "f6507f65c5df90396fb9a3163f3b3e129835eefc7db067eca2fc4258afb1d439",
+          "normalized": 0.8016528925619835
+        },
+        "v3_asym305_s1": {
+          "goals": 5.46875,
+          "drop_rate": 0.75,
+          "source_sha256": "6813d5676e4508e59fade91a7bfa2989e659341b270b6eb21bec64ad5208caaf",
+          "normalized": 1
+        },
+        "ignores": {
+          "goals": 2.4375,
+          "drop_rate": 0.5,
+          "source_sha256": "06b0c7c8ab38c4015a9415e735002af270edd2f1a2847f4ad5a7bef95bcb2356"
+        },
+        "reads": {
+          "goals": 4.328125,
+          "drop_rate": 0.71875,
+          "source_sha256": "71438d00d05db0599400f0544554eef34be787a309cbaee342a042a15c614484"
+        }
+      }
+    },
+    {
+      "scenario": "com_corner_5",
+      "seed": 1800,
+      "policies": {
+        "rma_v2": {
+          "goals": 3.703125,
+          "drop_rate": 0.734375,
+          "source_sha256": "d3b46e2cb0afa64e06776f7069d7a13102600475349eb0275508285e869247bb",
+          "normalized": 0.9083969465648855
+        },
+        "v3_asym305_s1": {
+          "goals": 4.46875,
+          "drop_rate": 0.734375,
+          "source_sha256": "47a58749afebe0cea761136b5699301cadc0c15e139b9a5269de70ff176ac956",
+          "normalized": 1
+        },
+        "ignores": {
+          "goals": 1.84375,
+          "drop_rate": 0.578125,
+          "source_sha256": "00e5ff8e573ae9d8c28a755b70101047b82a731552c9bf3793595887809f4802"
+        },
+        "reads": {
+          "goals": 3.890625,
+          "drop_rate": 0.71875,
+          "source_sha256": "271ebb9a40d17503936a3a09d40cbd8a12181f9c3886feac3ff35135794c3f87"
+        }
+      }
+    },
+    {
+      "scenario": "com_corner_3",
+      "seed": 1900,
+      "policies": {
+        "rma_v2": {
+          "goals": 5.796875,
+          "drop_rate": 0.6875,
+          "source_sha256": "63371b16052b2d55ee84c1ea5b6e211b71dd51222eb1be40fac100439c25b89f",
+          "normalized": 1
+        },
+        "v3_asym305_s1": {
+          "goals": 6.125,
+          "drop_rate": 0.734375,
+          "source_sha256": "1050e8fc30bafdfa6bfcd1f4ac365be83268d17faed6854c59df4f1d9a875759",
+          "normalized": 1
+        },
+        "ignores": {
+          "goals": 3.03125,
+          "drop_rate": 0.546875,
+          "source_sha256": "815a72c02399f6433b5e3bb251db27a6b903cd85b3f6a2ae417444726d388758"
+        },
+        "reads": {
+          "goals": 5.234375,
+          "drop_rate": 0.703125,
+          "source_sha256": "db674ec224fb8b08c3e4ff9c70b3527c21e2655350bcbd6085d264c60223927d"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_slippery_weak",
+      "seed": 2000,
+      "policies": {
+        "rma_v2": {
+          "goals": 1.234375,
+          "drop_rate": 1,
+          "source_sha256": "2526fe1ec4faf5dd60e39237fed2bd31c268ec94f577610f18b7b132c7f6379a",
+          "normalized": null
+        },
+        "v3_asym305_s1": {
+          "goals": 2.03125,
+          "drop_rate": 0.984375,
+          "source_sha256": "7c24e37e6e57f57cc7f6c34ab983bea91374dbce5318e316c28cb8392f647c9d",
+          "normalized": null
+        },
+        "ignores": {
+          "goals": 1.765625,
+          "drop_rate": 0.65625,
+          "source_sha256": "e84139450e9da5dd920fac5d9bee258648364bf3c4e43cc9363dda909ff38872"
+        },
+        "reads": {
+          "goals": 1.546875,
+          "drop_rate": 0.96875,
+          "source_sha256": "511360afda3654bef049178fa1f2728fcea6e218d50ce205df134462d4883b90"
+        }
+      }
+    },
+    {
+      "scenario": "light_sticky_strong",
+      "seed": 2100,
+      "policies": {
+        "rma_v2": {
+          "goals": 28.578125,
+          "drop_rate": 0.15625,
+          "source_sha256": "7159c77ec79348080b927bfc0c1533fe467795807fc1a473fb06083ce5b20648",
+          "normalized": 1
+        },
+        "v3_asym305_s1": {
+          "goals": 29.328125,
+          "drop_rate": 0.09375,
+          "source_sha256": "2f76aa277612dba95ae4c974464a44a8bd06adcae03a228d4e9f5c9fd7af331a",
+          "normalized": 1
+        },
+        "ignores": {
+          "goals": 6.6875,
+          "drop_rate": 0.5625,
+          "source_sha256": "fef3be739feee618071ed5b980e3227d52859c37adc91d14e5304ae1132e7f3c"
+        },
+        "reads": {
+          "goals": 25.296875,
+          "drop_rate": 0.3125,
+          "source_sha256": "fd1e06ca84e5a1717b442a6bdc6417b459020447cabcece0ea7687dc8dc6d74c"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_corner_weak",
+      "seed": 2200,
+      "policies": {
+        "rma_v2": {
+          "goals": 1.515625,
+          "drop_rate": 0.984375,
+          "source_sha256": "223ccc1661dffa125cc836b990de04ccb39670069c8e50a000c2af2af157c384",
+          "normalized": null
+        },
+        "v3_asym305_s1": {
+          "goals": 2.0625,
+          "drop_rate": 0.96875,
+          "source_sha256": "12a9d5d12b4c96ea5aee29948137331f2ebf5ba574d4de29efd9cabf28106a67",
+          "normalized": null
+        },
+        "ignores": {
+          "goals": 1.34375,
+          "drop_rate": 0.65625,
+          "source_sha256": "097353c19866368ba3e7e546d070b1160ed4112e36ac0fed09e0ac39032d99f8"
+        },
+        "reads": {
+          "goals": 1.1875,
+          "drop_rate": 0.9375,
+          "source_sha256": "bd7d1e93e39bcbd01235699950be1c1f0b019100490cb6153f172c7cfa7db0f1"
+        }
+      }
+    },
+    {
+      "scenario": "light_slippery_weak",
+      "seed": 2300,
+      "policies": {
+        "rma_v2": {
+          "goals": 14.6875,
+          "drop_rate": 0.28125,
+          "source_sha256": "61a75f9b2fde5bb46fcdfc04c9c18d5f7753b099d91e05fb86c9282743779975",
+          "normalized": 0.9263456090651558
+        },
+        "v3_asym305_s1": {
+          "goals": 11.703125,
+          "drop_rate": 0.40625,
+          "source_sha256": "72283a936503997365c8a7b105a8d457d3214a46b89f73807a5555dee4cc1f42",
+          "normalized": 0.6558073654390935
+        },
+        "ignores": {
+          "goals": 4.46875,
+          "drop_rate": 0.53125,
+          "source_sha256": "c22de52909cfca23045cd4a361b4e9c766d5195d1514970ee54bd3a7f660275a"
+        },
+        "reads": {
+          "goals": 15.5,
+          "drop_rate": 0.203125,
+          "source_sha256": "9bf4197b03795fb6b4708d2b55ba9d01b26fa1c2670185d890248e25ab6eca4f"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_sticky_strong",
+      "seed": 2400,
+      "policies": {
+        "rma_v2": {
+          "goals": 12.703125,
+          "drop_rate": 0.65625,
+          "source_sha256": "957333ee13396d6a4b6fcd490a3fe48e5959bebcba756789a507144e979afb4f",
+          "normalized": 0.6302211302211302
+        },
+        "v3_asym305_s1": {
+          "goals": 15.8125,
+          "drop_rate": 0.6875,
+          "source_sha256": "0e9c1893704ecc3ceb462c7b9a073715332cf2e0c0346603872cfc0c572dc9c5",
+          "normalized": 0.8746928746928747
+        },
+        "ignores": {
+          "goals": 4.6875,
+          "drop_rate": 0.59375,
+          "source_sha256": "fccf3f26fca6d0c38063ddbe51feeca0c46c190fd78b35d237c4401268898fbf"
+        },
+        "reads": {
+          "goals": 17.40625,
+          "drop_rate": 0.5625,
+          "source_sha256": "a9066d6d09b87398f138e3efac4e58ec737c00e04c2d67ef07ea20b36eaf44fe"
+        }
+      }
+    },
+    {
+      "scenario": "all_extremes_heavy",
+      "seed": 2500,
+      "policies": {
+        "rma_v2": {
+          "goals": 0.890625,
+          "drop_rate": 0.90625,
+          "source_sha256": "0e943791b747f0e238a0b9fc6ffa6050502d7ad6882065400ec74074cff462c9",
+          "normalized": 0.42857142857142855
+        },
+        "v3_asym305_s1": {
+          "goals": 0.890625,
+          "drop_rate": 0.953125,
+          "source_sha256": "f3d179d9a2b17da870752238f43d17d93260d628f95a8be4652c8a5190626549",
+          "normalized": 0.42857142857142855
+        },
+        "ignores": {
+          "goals": 0.796875,
+          "drop_rate": 0.734375,
+          "source_sha256": "7d526b8d23bce7ee5fd7d0a6f181ea3f4e1367f2fbf07f2373d1e1f45757a48b"
+        },
+        "reads": {
+          "goals": 1.015625,
+          "drop_rate": 0.8125,
+          "source_sha256": "976594d401a1ab08f7e225ba735fa3bdf13bc6c312b1f1db5790e12154dd5b15"
+        }
+      }
+    }
+  ]
+}

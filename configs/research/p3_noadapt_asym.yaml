@@ -1,0 +1,52 @@
+# No-adaptation baseline for P3 (PDF p.10): identical to p3_v3_asymmetric.yaml except that the actor
+# sees only the current observation (history_length 1), so it has no history to infer the physics from.
+# Same GPU budget (4096 x 24 x 1000), same privileged training-only critic, same reward.
+training:
+  no_play: true
+  logger: tensorboard
+algo:
+  run_name: p3_noadapt_asym
+  seed: 1
+  num_envs: 4096
+  num_steps_per_env: 24
+  max_iterations: 1000
+  save_interval: 50
+  obs_groups:
+    actor: [actor]
+    critic: [critic]
+  actor:
+    class_name: rsl_rl.models.MLPModel
+    hidden_dims: [256, 128]
+    activation: elu
+    obs_normalization: true
+  critic:
+    hidden_dims: [256, 128]
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    learning_rate: 0.0005
+    entropy_coef: 0.01
+    gamma: 0.99
+    lam: 0.95
+    desired_kl: 0.02
+    num_learning_epochs: 5
+    num_mini_batches: 4
+reward:
+  orientation: {weight: 1.0}
+  success: {weight: 250.0}
+  obj_linvel: {weight: -0.3}
+  pose_diff: {weight: -0.3}
+  torque: {weight: -0.1}
+  work: {weight: -2.0}
+env:
+  observations:
+    policy:
+      terms:
+        joint_pos: {history_length: 1}
+        joint_target: {history_length: 1}
+        object_pos: {history_length: 1}
+    critic:
+      terms:
+        joint_pos: {history_length: 10}
+        joint_target: {history_length: 10}
+        object_pos: {history_length: 10}

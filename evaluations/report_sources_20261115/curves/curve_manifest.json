@@ -1,0 +1,163 @@
+{
+  "tags": {
+    "mean_reward": "Train/mean_reward",
+    "goals_reached": "Metrics/goal/goals_reached",
+    "episode_length": "Train/mean_episode_length",
+    "action_mean_std": "Policy/mean_std",
+    "env_steps_per_sec": "Perf/total_fps"
+  },
+  "notes": [
+    "Training scalars, not official evaluator results.",
+    "Iteration is the original logged step. A resume repeats the saved iteration index.",
+    "Sample count follows retained checkpoint ancestry; the discarded P2 tail after 2300 is excluded.",
+    "Plot cumulative_env_steps or update_index to keep repeated iterations distinct.",
+    "For two-stage runs, plot reward separately or mark the resume boundary. Changes in physics and normalization can shift the scale.",
+    "Event elapsed time spans first to last logged update; run-summary elapsed time uses trainer instrumentation."
+  ],
+  "policies": {
+    "p1_ball_v3": {
+      "rows": 1500,
+      "total_samples": 147456000,
+      "segments": [
+        {
+          "source_run": "github_repo/runs/research/p1g_ball_all_long_s2",
+          "event_file": "github_repo/runs/research/p1g_ball_all_long_s2/events.out.tfevents.1794343043.HOST.205221.0",
+          "event_sha256": "4d0341cf19ffa47482bb6e474788ab89a0b77a41449ae62bcb8469abcee9f808",
+          "iteration": [
+            0,
+            1499
+          ],
+          "event_elapsed_seconds_first_to_last": 6723.8160400390625,
+          "run_summary": {
+            "training_wall_time_sec": 6729.546785593033,
+            "training_throughput_env_steps_per_sec": 22199.091115814845,
+            "total_env_steps": 147456000,
+            "run_env_steps": 147456000
+          },
+          "mean_last_100_goals": 13.331332340240479
+        }
+      ]
+    },
+    "p1_cube_v2": {
+      "rows": 1500,
+      "total_samples": 147456000,
+      "segments": [
+        {
+          "source_run": "github_repo/runs/research/p1g_cube_all_long",
+          "event_file": "github_repo/runs/research/p1g_cube_all_long/events.out.tfevents.1794305814.HOST.45044.0",
+          "event_sha256": "47c5c233e7ab1690276bf05757844bf2176055c60bbce39677d62f767bad1199",
+          "iteration": [
+            0,
+            1499
+          ],
+          "event_elapsed_seconds_first_to_last": 6642.633441925049,
+          "run_summary": {
+            "training_wall_time_sec": 6648.977096319199,
+            "training_throughput_env_steps_per_sec": 22464.51621524855,
+            "total_env_steps": 147456000,
+            "run_env_steps": 147456000
+          },
+          "mean_last_100_goals": 6.573067536354065
+        }
+      ]
+    },
+    "p1_cylinder_v3": {
+      "rows": 2700,
+      "total_samples": 154828800,
+      "segments": [
+        {
+          "source_run": "github_repo/runs/research/p1g_cyl_all_long_b",
+          "event_file": "github_repo/runs/research/p1g_cyl_all_long_b/events.out.tfevents.1794276052.HOST.36190.0",
+          "event_sha256": "b9865469e2ea88c5a721f48e87a1fcca912886942c27ec1d8018de0217762fca",
+          "iteration": [
+            0,
+            1499
+          ],
+          "event_elapsed_seconds_first_to_last": 4853.529131889343,
+          "run_summary": {
+            "training_wall_time_sec": 4856.651883125305,
+            "training_throughput_env_steps_per_sec": 30770.01045367125,
+            "total_env_steps": 147456000,
+            "run_env_steps": 147456000
+          },
+          "mean_last_100_goals": 7.984384665489197
+        },
+        {
+          "source_run": "github_repo/runs/research/p1c_cyl_v2_cpuft",
+          "event_file": "github_repo/runs/research/p1c_cyl_v2_cpuft/events.out.tfevents.1794308221.HOST.50443.0",
+          "event_sha256": "fbba90e615b10a08272e05290990a336bc0906cf5c077813d36e124b4e1d617a",
+          "iteration": [
+            1499,
+            2698
+          ],
+          "event_elapsed_seconds_first_to_last": 3718.5343635082245,
+          "run_summary": {
+            "training_wall_time_sec": 3722.091056585312,
+            "training_throughput_env_steps_per_sec": 1992.2524917050343,
+            "total_env_steps": 154828800,
+            "run_env_steps": 7372800
+          },
+          "mean_last_100_goals": 6.494205195729325
+        }
+      ]
+    },
+    "p2_v3": {
+      "rows": 3001,
+      "total_samples": 147505152,
+      "segments": [
+        {
+          "source_run": "github_repo/runs/research/p2g_base_2048_diag",
+          "event_file": "github_repo/runs/research/p2g_base_2048_diag/events.out.tfevents.1794280931.HOST.39359.0",
+          "event_sha256": "4196be34c969fa8fa3594a668cb35609c49c76aac849a08cd5392e99b8604433",
+          "iteration": [
+            0,
+            2300
+          ],
+          "event_elapsed_seconds_first_to_last": 6067.508159160614,
+          "run_summary": {},
+          "mean_last_100_goals": 16.26653390942198
+        },
+        {
+          "source_run": "github_repo/runs/research/p2g_base_2048_diag_p2g_base_2048_r1",
+          "event_file": "github_repo/runs/research/p2g_base_2048_diag_p2g_base_2048_r1/events.out.tfevents.1794289141.HOST.3971.0",
+          "event_sha256": "4e82716e40719713e0a74706da56cfa912b70e14cc01d004e01c19d8840778c3",
+          "iteration": [
+            2300,
+            2999
+          ],
+          "event_elapsed_seconds_first_to_last": 3062.007372379303,
+          "run_summary": {
+            "training_wall_time_sec": 3068.09072971344,
+            "training_throughput_env_steps_per_sec": 11378.870388665027,
+            "total_env_steps": 147505152,
+            "run_env_steps": 34406400
+          },
+          "mean_last_100_goals": 17.797945537567138
+        }
+      ]
+    },
+    "p3_asym_v3": {
+      "rows": 1000,
+      "total_samples": 98304000,
+      "segments": [
+        {
+          "source_run": "github_repo/runs/research/p3g_v3_asym305_s1",
+          "event_file": "github_repo/runs/research/p3g_v3_asym305_s1/events.out.tfevents.1794406372.HOST.557169.0",
+          "event_sha256": "5229e4c0a6a398d5a78c1ec87f5c47050a8b4a14a835e4c360b486c47e071f76",
+          "iteration": [
+            0,
+            999
+          ],
+          "event_elapsed_seconds_first_to_last": 4978.504333019257,
+          "run_summary": {
+            "training_wall_time_sec": 4983.912602901459,
+            "training_throughput_env_steps_per_sec": 19936.926683643145,
+            "total_env_steps": 98304000,
+            "run_env_steps": 98304000
+          },
+          "mean_last_100_goals": 19.498589210510254
+        }
+      ]
+    }
+  }
+}

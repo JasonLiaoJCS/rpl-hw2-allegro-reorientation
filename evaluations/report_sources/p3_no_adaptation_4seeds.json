@@ -1,0 +1,633 @@
+{
+  "evaluation": "official CPU evaluator, adapt/yaw_absolute/ball standard cell plus the 8 public challenges, 64 episodes per scenario and evaluation seed",
+  "note": "current = no-adaptation actor (history_length 1, configs/research/p3_noadapt_asym.yaml); history = submitted recipe (configs/research/p3_v3_asymmetric.yaml). No-adaptation seed 1 resumed from its own model_500.pt; history seed 3 resumed from its own model_200.pt after a NaN reward crash; both used one extra rollout batch (98.4M vs 98.3M samples). Paired differences are history minus current on the 8-scenario mean, each run first averaged over evaluation seeds 0, 100, 200; ci95 is a paired t interval with 3 degrees of freedom.",
+  "training_seeds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "evaluation_seeds": [
+    0,
+    100,
+    200
+  ],
+  "public_scenarios": [
+    "in_range",
+    "light",
+    "heavy",
+    "slippery",
+    "sticky",
+    "off_center",
+    "strong_motor",
+    "weak_motor"
+  ],
+  "runs": {
+    "current": {
+      "1": {
+        "checkpoint": "runs/research/p3g_noadapt_s1_p3g_noadapt_s1_r1/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_noadapt_s1_public_seed0.json",
+            "sha256": "c4913154d7ff250458570cc6a8d9c5d19bb5fc502385ef7ed8476363f82970b1"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_noadapt_s1_public_seed100.json",
+            "sha256": "6decac10af99e0f2544f6ff4e402e625ae82455bed01643f4c9e3660457d3856"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_noadapt_s1_public_seed200.json",
+            "sha256": "95cb23d3f0195c0c05b5d0d60d3d65962375369fb3e60c4b29cfc7d05567db43"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 17.854166666666668,
+            "drop_rate": 0.4479166666666667
+          },
+          "in_range": {
+            "goals": 24.557291666666668,
+            "drop_rate": 0.203125
+          },
+          "light": {
+            "goals": 26.666666666666668,
+            "drop_rate": 0.140625
+          },
+          "heavy": {
+            "goals": 14.895833333333334,
+            "drop_rate": 0.5885416666666666
+          },
+          "slippery": {
+            "goals": 16.494791666666668,
+            "drop_rate": 0.5416666666666666
+          },
+          "sticky": {
+            "goals": 25.729166666666668,
+            "drop_rate": 0.15104166666666666
+          },
+          "off_center": {
+            "goals": 19.96875,
+            "drop_rate": 0.359375
+          },
+          "strong_motor": {
+            "goals": 24.057291666666668,
+            "drop_rate": 0.4166666666666667
+          },
+          "weak_motor": {
+            "goals": 17.260416666666668,
+            "drop_rate": 0.3229166666666667
+          }
+        },
+        "public_macro": {
+          "goals": 21.203776041666668,
+          "drop_rate": 0.3404947916666667
+        }
+      },
+      "2": {
+        "checkpoint": "runs/research/p3g_noadapt_s2/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_noadapt_s2_public_seed0.json",
+            "sha256": "3a7528c7e3723501ab07550342377c8e18e467e475685a1f5e38401d3724179c"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_noadapt_s2_public_seed100.json",
+            "sha256": "695e280720f858cbe2f91d1904842192af549bdf4dcd132fb1be9c2b4ef32229"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_noadapt_s2_public_seed200.json",
+            "sha256": "2a9bf48893c4f7591dc947c5eca9c6bf530332468ce6cb6ec5b56ea848daa598"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 16.875,
+            "drop_rate": 0.5364583333333334
+          },
+          "in_range": {
+            "goals": 23.432291666666668,
+            "drop_rate": 0.2708333333333333
+          },
+          "light": {
+            "goals": 25.598958333333332,
+            "drop_rate": 0.2552083333333333
+          },
+          "heavy": {
+            "goals": 13.28125,
+            "drop_rate": 0.6927083333333334
+          },
+          "slippery": {
+            "goals": 15.229166666666666,
+            "drop_rate": 0.7239583333333334
+          },
+          "sticky": {
+            "goals": 26.286458333333332,
+            "drop_rate": 0.15625
+          },
+          "off_center": {
+            "goals": 18.052083333333332,
+            "drop_rate": 0.4635416666666667
+          },
+          "strong_motor": {
+            "goals": 22.958333333333332,
+            "drop_rate": 0.4739583333333333
+          },
+          "weak_motor": {
+            "goals": 17.276041666666668,
+            "drop_rate": 0.3489583333333333
+          }
+        },
+        "public_macro": {
+          "goals": 20.264322916666668,
+          "drop_rate": 0.4231770833333333
+        }
+      },
+      "3": {
+        "checkpoint": "runs/research/p3g_noadapt_s3/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_noadapt_s3_public_seed0.json",
+            "sha256": "50f6af84c5b7a54fa4173e09525a4ce90bd6ca823d310e8248c69c7c1b3ac551"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_noadapt_s3_public_seed100.json",
+            "sha256": "8ae2948b9a0fd3e21af1b66c1bc1247a0801da5c582fa60960b1c969fd69b3e3"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_noadapt_s3_public_seed200.json",
+            "sha256": "37841849102fa5e5e4aaed7c4069b0bc754b811b59dfa3afa7a4fd45881e8b52"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 15.96875,
+            "drop_rate": 0.5364583333333334
+          },
+          "in_range": {
+            "goals": 20.479166666666668,
+            "drop_rate": 0.4010416666666667
+          },
+          "light": {
+            "goals": 25.223958333333332,
+            "drop_rate": 0.171875
+          },
+          "heavy": {
+            "goals": 10.151041666666666,
+            "drop_rate": 0.796875
+          },
+          "slippery": {
+            "goals": 18.182291666666668,
+            "drop_rate": 0.4635416666666667
+          },
+          "sticky": {
+            "goals": 23.53125,
+            "drop_rate": 0.23958333333333334
+          },
+          "off_center": {
+            "goals": 18.380208333333332,
+            "drop_rate": 0.4322916666666667
+          },
+          "strong_motor": {
+            "goals": 22.505208333333332,
+            "drop_rate": 0.4270833333333333
+          },
+          "weak_motor": {
+            "goals": 15.75,
+            "drop_rate": 0.390625
+          }
+        },
+        "public_macro": {
+          "goals": 19.275390625,
+          "drop_rate": 0.4153645833333333
+        }
+      },
+      "4": {
+        "checkpoint": "runs/research/p3g_noadapt_s4/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_noadapt_s4_public_seed0.json",
+            "sha256": "1f1fb0d31d1f065fe575b615b1c7d7b8766c473939a0717d5da68c6d6cb180c1"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_noadapt_s4_public_seed100.json",
+            "sha256": "df6ab1ac0c239ead4f385227e1498155118afae69acb4ee280528ba2ed884dd4"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_noadapt_s4_public_seed200.json",
+            "sha256": "2f882e11a27703ed0cf9023a5735cd4793bba5b0315dd4f8339d4ebf5a96e785"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 13.708333333333334,
+            "drop_rate": 0.5416666666666666
+          },
+          "in_range": {
+            "goals": 18.885416666666668,
+            "drop_rate": 0.3645833333333333
+          },
+          "light": {
+            "goals": 23.182291666666668,
+            "drop_rate": 0.2604166666666667
+          },
+          "heavy": {
+            "goals": 10.567708333333334,
+            "drop_rate": 0.6145833333333334
+          },
+          "slippery": {
+            "goals": 12.140625,
+            "drop_rate": 0.5989583333333334
+          },
+          "sticky": {
+            "goals": 23.822916666666668,
+            "drop_rate": 0.15104166666666666
+          },
+          "off_center": {
+            "goals": 16.557291666666668,
+            "drop_rate": 0.421875
+          },
+          "strong_motor": {
+            "goals": 18.604166666666668,
+            "drop_rate": 0.5364583333333334
+          },
+          "weak_motor": {
+            "goals": 14.005208333333334,
+            "drop_rate": 0.4375
+          }
+        },
+        "public_macro": {
+          "goals": 17.220703125,
+          "drop_rate": 0.42317708333333337
+        }
+      }
+    },
+    "history": {
+      "1": {
+        "checkpoint": "runs/research/p3g_v3_asym305_s1/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_v3_asym305_s1_public_seed0.json",
+            "sha256": "f44a831a4be8688277047bc75bed81e3b81be45c1dfa27b3bcd28afff5750653"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_v3_asym305_s1_public_seed100.json",
+            "sha256": "5fffd67f09226d2711beca909c8e965a05a9ff820723c43a68e1d553961f9b66"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_v3_asym305_s1_public_seed200.json",
+            "sha256": "95ecdc039774e34731f6bc7e910587c94cdc0d17e89f045ab66ca63b57ed4c45"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 17.182291666666668,
+            "drop_rate": 0.421875
+          },
+          "in_range": {
+            "goals": 23.390625,
+            "drop_rate": 0.25
+          },
+          "light": {
+            "goals": 24.96875,
+            "drop_rate": 0.19270833333333334
+          },
+          "heavy": {
+            "goals": 14.833333333333334,
+            "drop_rate": 0.5885416666666666
+          },
+          "slippery": {
+            "goals": 16.739583333333332,
+            "drop_rate": 0.5520833333333334
+          },
+          "sticky": {
+            "goals": 25.395833333333332,
+            "drop_rate": 0.14583333333333334
+          },
+          "off_center": {
+            "goals": 19.369791666666668,
+            "drop_rate": 0.34375
+          },
+          "strong_motor": {
+            "goals": 22.78125,
+            "drop_rate": 0.3645833333333333
+          },
+          "weak_motor": {
+            "goals": 17.166666666666668,
+            "drop_rate": 0.2864583333333333
+          }
+        },
+        "public_macro": {
+          "goals": 20.580729166666668,
+          "drop_rate": 0.3404947916666667
+        }
+      },
+      "2": {
+        "checkpoint": "runs/research/p3g_v3_asym305_s2/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_v3_asym305_s2_public_seed0.json",
+            "sha256": "cb4e40cc7c7bbbf94489431e3db10f26dbe084dcdd439c5653286c72a5001e67"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_v3_asym305_s2_public_seed100.json",
+            "sha256": "c21e9442eb60db6699a99bbeec14b9689b352bad2fedfa0ac8a38f65d56ac60d"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_v3_asym305_s2_public_seed200.json",
+            "sha256": "6501fad4c919291c9cd259bf59a7abb75ddf1487a7c5638c1f05f69441aa640b"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 17.953125,
+            "drop_rate": 0.421875
+          },
+          "in_range": {
+            "goals": 23.411458333333332,
+            "drop_rate": 0.234375
+          },
+          "light": {
+            "goals": 26.182291666666668,
+            "drop_rate": 0.15625
+          },
+          "heavy": {
+            "goals": 14.921875,
+            "drop_rate": 0.5729166666666666
+          },
+          "slippery": {
+            "goals": 17.427083333333332,
+            "drop_rate": 0.4583333333333333
+          },
+          "sticky": {
+            "goals": 25.260416666666668,
+            "drop_rate": 0.19791666666666666
+          },
+          "off_center": {
+            "goals": 19.255208333333332,
+            "drop_rate": 0.359375
+          },
+          "strong_motor": {
+            "goals": 22.46875,
+            "drop_rate": 0.3802083333333333
+          },
+          "weak_motor": {
+            "goals": 17.734375,
+            "drop_rate": 0.24479166666666666
+          }
+        },
+        "public_macro": {
+          "goals": 20.832682291666668,
+          "drop_rate": 0.3255208333333333
+        }
+      },
+      "3": {
+        "checkpoint": "runs/research/p3g_v3_asym305_s3_p3g_v3_asym305_s3_r1/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_v3_asym305_s3_public_seed0.json",
+            "sha256": "8e0eeb3feba94d536f6387ebb7a53356b8dde95cb6271103c58ae718af6a92f2"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_v3_asym305_s3_public_seed100.json",
+            "sha256": "2a08aa7918d144247f6da2fec72dcee812fabf7a9c3a3806f8b2fcc4c7478ddd"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_v3_asym305_s3_public_seed200.json",
+            "sha256": "c7599510401df07be0f3d36075534d4edc79f4d030ba6f4d450960d6a896a133"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 17.546875,
+            "drop_rate": 0.3489583333333333
+          },
+          "in_range": {
+            "goals": 23.8125,
+            "drop_rate": 0.15625
+          },
+          "light": {
+            "goals": 25.0625,
+            "drop_rate": 0.11979166666666667
+          },
+          "heavy": {
+            "goals": 18.546875,
+            "drop_rate": 0.3333333333333333
+          },
+          "slippery": {
+            "goals": 18.265625,
+            "drop_rate": 0.4270833333333333
+          },
+          "sticky": {
+            "goals": 25.328125,
+            "drop_rate": 0.10416666666666667
+          },
+          "off_center": {
+            "goals": 19.25,
+            "drop_rate": 0.28125
+          },
+          "strong_motor": {
+            "goals": 23.197916666666668,
+            "drop_rate": 0.3177083333333333
+          },
+          "weak_motor": {
+            "goals": 17.729166666666668,
+            "drop_rate": 0.15625
+          }
+        },
+        "public_macro": {
+          "goals": 21.399088541666668,
+          "drop_rate": 0.23697916666666666
+        }
+      },
+      "4": {
+        "checkpoint": "runs/research/p3g_v3_asym305_s4/model_999.pt",
+        "sources": [
+          {
+            "eval_seed": 0,
+            "file": "p3g_v3_asym305_s4_public_seed0.json",
+            "sha256": "eba3a0407ab8419ead6b9dcfb5880ee04d7b0796502c0af5a86cf20481fd4257"
+          },
+          {
+            "eval_seed": 100,
+            "file": "p3g_v3_asym305_s4_public_seed100.json",
+            "sha256": "754890f53ab4e17a74274acc28f0fbd595390558f0689af5adaf2b2c7671b953"
+          },
+          {
+            "eval_seed": 200,
+            "file": "p3g_v3_asym305_s4_public_seed200.json",
+            "sha256": "c57173315184a683d20fa6160ff283ed48b40b2daca35c5a3db0a072e52636a3"
+          }
+        ],
+        "scenarios": {
+          "standard": {
+            "goals": 18.010416666666668,
+            "drop_rate": 0.3958333333333333
+          },
+          "in_range": {
+            "goals": 22.770833333333332,
+            "drop_rate": 0.20833333333333334
+          },
+          "light": {
+            "goals": 23.5625,
+            "drop_rate": 0.17708333333333334
+          },
+          "heavy": {
+            "goals": 17.484375,
+            "drop_rate": 0.390625
+          },
+          "slippery": {
+            "goals": 16.307291666666668,
+            "drop_rate": 0.5104166666666666
+          },
+          "sticky": {
+            "goals": 24.609375,
+            "drop_rate": 0.140625
+          },
+          "off_center": {
+            "goals": 18.625,
+            "drop_rate": 0.3125
+          },
+          "strong_motor": {
+            "goals": 23.875,
+            "drop_rate": 0.2864583333333333
+          },
+          "weak_motor": {
+            "goals": 16.416666666666668,
+            "drop_rate": 0.28125
+          }
+        },
+        "public_macro": {
+          "goals": 20.456380208333332,
+          "drop_rate": 0.2884114583333333
+        }
+      }
+    }
+  },
+  "pooled": {
+    "current": {
+      "standard": {
+        "goals": 16.1015625,
+        "drop_rate": 0.515625
+      },
+      "in_range": {
+        "goals": 21.838541666666668,
+        "drop_rate": 0.3098958333333333
+      },
+      "light": {
+        "goals": 25.16796875,
+        "drop_rate": 0.20703125
+      },
+      "heavy": {
+        "goals": 12.223958333333334,
+        "drop_rate": 0.6731770833333334
+      },
+      "slippery": {
+        "goals": 15.51171875,
+        "drop_rate": 0.58203125
+      },
+      "sticky": {
+        "goals": 24.842447916666668,
+        "drop_rate": 0.17447916666666666
+      },
+      "off_center": {
+        "goals": 18.239583333333332,
+        "drop_rate": 0.41927083333333337
+      },
+      "strong_motor": {
+        "goals": 22.03125,
+        "drop_rate": 0.4635416666666667
+      },
+      "weak_motor": {
+        "goals": 16.072916666666668,
+        "drop_rate": 0.375
+      }
+    },
+    "history": {
+      "standard": {
+        "goals": 17.673177083333336,
+        "drop_rate": 0.39713541666666663
+      },
+      "in_range": {
+        "goals": 23.346354166666664,
+        "drop_rate": 0.21223958333333334
+      },
+      "light": {
+        "goals": 24.944010416666668,
+        "drop_rate": 0.16145833333333334
+      },
+      "heavy": {
+        "goals": 16.446614583333332,
+        "drop_rate": 0.47135416666666663
+      },
+      "slippery": {
+        "goals": 17.184895833333332,
+        "drop_rate": 0.48697916666666663
+      },
+      "sticky": {
+        "goals": 25.1484375,
+        "drop_rate": 0.14713541666666666
+      },
+      "off_center": {
+        "goals": 19.125,
+        "drop_rate": 0.32421875
+      },
+      "strong_motor": {
+        "goals": 23.080729166666668,
+        "drop_rate": 0.3372395833333333
+      },
+      "weak_motor": {
+        "goals": 17.26171875,
+        "drop_rate": 0.2421875
+      }
+    }
+  },
+  "paired_history_minus_current": {
+    "goals": {
+      "per_seed": [
+        -0.623046875,
+        0.568359375,
+        2.123697916666668,
+        3.235677083333332
+      ],
+      "mean": 1.326171875,
+      "ci95": [
+        -1.3767212351632736,
+        4.029064985163274
+      ]
+    },
+    "drop_rate": {
+      "per_seed": [
+        0.0,
+        -0.09765625,
+        -0.17838541666666666,
+        -0.13476562500000006
+      ],
+      "mean": -0.10270182291666669,
+      "ci95": [
+        -0.22363902571669514,
+        0.01823537988336177
+      ]
+    }
+  }
+}

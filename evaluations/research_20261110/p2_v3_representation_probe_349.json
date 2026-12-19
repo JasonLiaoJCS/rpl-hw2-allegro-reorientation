@@ -1,0 +1,2276 @@
+{
+  "model": "p2_v3",
+  "probe_regularization": 0.01,
+  "split": "Fixed 75/25 split by environment slot, no shared episodes; P2 stratified by object.",
+  "train_seed": 23011,
+  "raw_observation_inputs": true,
+  "controls": "Labels permuted by episode in training only; P3 also uses a train-set mean.",
+  "interpretation": "Linear decodability is an association, not a causal intervention or evidence the actor uses the label.",
+  "class_order": [
+    "ball",
+    "cube",
+    "cylinder"
+  ],
+  "source": {
+    "checkpoint": "models/p2_v3.pt",
+    "checkpoint_sha256": "865a63b6a08a6c25a3467a1da0f58b04429112b8c7ab4ee2db64e327b2ff7481",
+    "config": "configs/selected/p2_v3.yaml",
+    "config_sha256": "63302de4859a30dab9630ef88987e81da811f09f274fc19004eca56b74fb0124",
+    "seed": 23011,
+    "environments": 192,
+    "control_steps_per_environment": 640,
+    "completed_episodes": 260,
+    "observed_episodes": 451,
+    "rows": 122880,
+    "backend": "CPU MuJoCo",
+    "feature_widths": {
+      "input": 109,
+      "hidden1": 512,
+      "hidden2": 256,
+      "hidden3": 128
+    },
+    "scenario": "training_distribution"
+  },
+  "scores": [
+    {
+      "layer": "single_frame",
+      "test_age": "all",
+      "method": "logistic",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.6953125,
+      "episode_weighted_accuracy": 0.6759167878005812,
+      "balanced_accuracy": 0.6953125,
+      "recall_by_object": [
+        0.9041015625,
+        0.5203125,
+        0.6615234375
+      ],
+      "confusion_true_rows": [
+        [
+          9258,
+          624,
+          358
+        ],
+        [
+          2033,
+          5328,
+          2879
+        ],
+        [
+          1120,
+          2346,
+          6774
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "20+",
+      "method": "logistic",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.7137345679012346,
+      "episode_weighted_accuracy": 0.6984700459625799,
+      "balanced_accuracy": 0.7132819549568739,
+      "recall_by_object": [
+        0.9264150943396227,
+        0.5291758995462699,
+        0.6842548709847288
+      ],
+      "confusion_true_rows": [
+        [
+          8838,
+          429,
+          273
+        ],
+        [
+          1739,
+          5015,
+          2723
+        ],
+        [
+          894,
+          2104,
+          6497
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[0,5)",
+      "method": "logistic",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.37742504409171074,
+      "episode_weighted_accuracy": 0.3789473684210526,
+      "balanced_accuracy": 0.37732676476051585,
+      "recall_by_object": [
+        0.40217391304347827,
+        0.44559585492227977,
+        0.28421052631578947
+      ],
+      "confusion_true_rows": [
+        [
+          74,
+          105,
+          5
+        ],
+        [
+          91,
+          86,
+          16
+        ],
+        [
+          51,
+          85,
+          54
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[5,10)",
+      "method": "logistic",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.44101633393829404,
+      "episode_weighted_accuracy": 0.43783783783783764,
+      "balanced_accuracy": 0.44377451614293717,
+      "recall_by_object": [
+        0.5795454545454546,
+        0.38421052631578945,
+        0.3675675675675676
+      ],
+      "confusion_true_rows": [
+        [
+          102,
+          58,
+          16
+        ],
+        [
+          81,
+          73,
+          36
+        ],
+        [
+          69,
+          48,
+          68
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[10,20)",
+      "method": "logistic",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.5073394495412844,
+      "episode_weighted_accuracy": 0.5073394495412844,
+      "balanced_accuracy": 0.5139430452123951,
+      "recall_by_object": [
+        0.7176470588235294,
+        0.4052631578947368,
+        0.4189189189189189
+      ],
+      "confusion_true_rows": [
+        [
+          244,
+          32,
+          64
+        ],
+        [
+          122,
+          154,
+          104
+        ],
+        [
+          106,
+          109,
+          155
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[20,50)",
+      "method": "logistic",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.6356088560885609,
+      "episode_weighted_accuracy": 0.6325688073394496,
+      "balanced_accuracy": 0.6425133689839573,
+      "recall_by_object": [
+        0.8833333333333333,
+        0.5775401069518716,
+        0.4666666666666667
+      ],
+      "confusion_true_rows": [
+        [
+          901,
+          71,
+          48
+        ],
+        [
+          169,
+          648,
+          305
+        ],
+        [
+          189,
+          403,
+          518
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "50+",
+      "method": "logistic",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.7237925574030087,
+      "episode_weighted_accuracy": 0.7086679521050192,
+      "balanced_accuracy": 0.7224376110886922,
+      "recall_by_object": [
+        0.9315727699530516,
+        0.5226810293237583,
+        0.7130590339892665
+      ],
+      "confusion_true_rows": [
+        [
+          7937,
+          358,
+          225
+        ],
+        [
+          1570,
+          4367,
+          2418
+        ],
+        [
+          705,
+          1701,
+          5979
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "all",
+      "method": "shuffled_episode_labels",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.33447265625,
+      "episode_weighted_accuracy": 0.33833902814529565,
+      "balanced_accuracy": 0.33447265625,
+      "recall_by_object": [
+        0.384765625,
+        0.3798828125,
+        0.23876953125
+      ],
+      "confusion_true_rows": [
+        [
+          3940,
+          5063,
+          1237
+        ],
+        [
+          3269,
+          3890,
+          3081
+        ],
+        [
+          5276,
+          2519,
+          2445
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "20+",
+      "method": "shuffled_episode_labels",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.3306677890011223,
+      "episode_weighted_accuracy": 0.3292531207635365,
+      "balanced_accuracy": 0.3305976836672679,
+      "recall_by_object": [
+        0.39046121593291405,
+        0.3692096655059618,
+        0.23212216956292786
+      ],
+      "confusion_true_rows": [
+        [
+          3725,
+          4660,
+          1155
+        ],
+        [
+          3017,
+          3499,
+          2961
+        ],
+        [
+          5017,
+          2274,
+          2204
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[0,5)",
+      "method": "shuffled_episode_labels",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.36684303350970016,
+      "episode_weighted_accuracy": 0.37017543859649127,
+      "balanced_accuracy": 0.36422281768851056,
+      "recall_by_object": [
+        0.20652173913043478,
+        0.5440414507772021,
+        0.34210526315789475
+      ],
+      "confusion_true_rows": [
+        [
+          38,
+          134,
+          12
+        ],
+        [
+          45,
+          105,
+          43
+        ],
+        [
+          51,
+          74,
+          65
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[5,10)",
+      "method": "shuffled_episode_labels",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.4010889292196007,
+      "episode_weighted_accuracy": 0.3981981981981981,
+      "balanced_accuracy": 0.3978846070951334,
+      "recall_by_object": [
+        0.26136363636363635,
+        0.5052631578947369,
+        0.42702702702702705
+      ],
+      "confusion_true_rows": [
+        [
+          46,
+          104,
+          26
+        ],
+        [
+          62,
+          96,
+          32
+        ],
+        [
+          60,
+          46,
+          79
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[10,20)",
+      "method": "shuffled_episode_labels",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.3834862385321101,
+      "episode_weighted_accuracy": 0.38348623853211006,
+      "balanced_accuracy": 0.38248542660307366,
+      "recall_by_object": [
+        0.38529411764705884,
+        0.5,
+        0.26216216216216215
+      ],
+      "confusion_true_rows": [
+        [
+          131,
+          165,
+          44
+        ],
+        [
+          145,
+          190,
+          45
+        ],
+        [
+          148,
+          125,
+          97
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "[20,50)",
+      "method": "shuffled_episode_labels",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.3683886838868389,
+      "episode_weighted_accuracy": 0.3663608562691132,
+      "balanced_accuracy": 0.3672351495880908,
+      "recall_by_object": [
+        0.3352941176470588,
+        0.44028520499108736,
+        0.3261261261261261
+      ],
+      "confusion_true_rows": [
+        [
+          342,
+          498,
+          180
+        ],
+        [
+          329,
+          494,
+          299
+        ],
+        [
+          395,
+          353,
+          362
+        ]
+      ]
+    },
+    {
+      "layer": "single_frame",
+      "test_age": "50+",
+      "method": "shuffled_episode_labels",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.3258115597783056,
+      "episode_weighted_accuracy": 0.32473272301587264,
+      "balanced_accuracy": 0.3254695318187477,
+      "recall_by_object": [
+        0.3970657276995305,
+        0.35966487133453023,
+        0.21967799642218247
+      ],
+      "confusion_true_rows": [
+        [
+          3383,
+          4162,
+          975
+        ],
+        [
+          2688,
+          3005,
+          2662
+        ],
+        [
+          4622,
+          1921,
+          1842
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "all",
+      "method": "logistic",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.7152018229166667,
+      "episode_weighted_accuracy": 0.6895704065093073,
+      "balanced_accuracy": 0.7152018229166667,
+      "recall_by_object": [
+        0.90302734375,
+        0.56435546875,
+        0.67822265625
+      ],
+      "confusion_true_rows": [
+        [
+          9247,
+          618,
+          375
+        ],
+        [
+          1824,
+          5779,
+          2637
+        ],
+        [
+          1038,
+          2257,
+          6945
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "20+",
+      "method": "logistic",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.7338664421997755,
+      "episode_weighted_accuracy": 0.7204450174328034,
+      "balanced_accuracy": 0.7334624457443154,
+      "recall_by_object": [
+        0.9259958071278827,
+        0.5748654637543527,
+        0.6995260663507109
+      ],
+      "confusion_true_rows": [
+        [
+          8834,
+          421,
+          285
+        ],
+        [
+          1535,
+          5448,
+          2494
+        ],
+        [
+          839,
+          2014,
+          6642
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[0,5)",
+      "method": "logistic",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.3915343915343915,
+      "episode_weighted_accuracy": 0.3894736842105263,
+      "balanced_accuracy": 0.39228844808574714,
+      "recall_by_object": [
+        0.45652173913043476,
+        0.37823834196891193,
+        0.34210526315789475
+      ],
+      "confusion_true_rows": [
+        [
+          84,
+          91,
+          9
+        ],
+        [
+          100,
+          73,
+          20
+        ],
+        [
+          46,
+          79,
+          65
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[5,10)",
+      "method": "logistic",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.44646098003629764,
+      "episode_weighted_accuracy": 0.44594594594594583,
+      "balanced_accuracy": 0.4481136040346567,
+      "recall_by_object": [
+        0.5284090909090909,
+        0.4105263157894737,
+        0.40540540540540543
+      ],
+      "confusion_true_rows": [
+        [
+          93,
+          68,
+          15
+        ],
+        [
+          82,
+          78,
+          30
+        ],
+        [
+          65,
+          45,
+          75
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[10,20)",
+      "method": "logistic",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.5311926605504587,
+      "episode_weighted_accuracy": 0.5311926605504587,
+      "balanced_accuracy": 0.5361141327085599,
+      "recall_by_object": [
+        0.6941176470588235,
+        0.47368421052631576,
+        0.44054054054054054
+      ],
+      "confusion_true_rows": [
+        [
+          236,
+          38,
+          66
+        ],
+        [
+          107,
+          180,
+          93
+        ],
+        [
+          88,
+          119,
+          163
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[20,50)",
+      "method": "logistic",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.6660516605166051,
+      "episode_weighted_accuracy": 0.6646788990825688,
+      "balanced_accuracy": 0.6720455749867514,
+      "recall_by_object": [
+        0.8852941176470588,
+        0.6470588235294118,
+        0.4837837837837838
+      ],
+      "confusion_true_rows": [
+        [
+          903,
+          55,
+          62
+        ],
+        [
+          131,
+          726,
+          265
+        ],
+        [
+          161,
+          412,
+          537
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "50+",
+      "method": "logistic",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.742596991290578,
+      "episode_weighted_accuracy": 0.7310094520211011,
+      "balanced_accuracy": 0.7413749895915509,
+      "recall_by_object": [
+        0.9308685446009389,
+        0.5651705565529623,
+        0.7280858676207513
+      ],
+      "confusion_true_rows": [
+        [
+          7931,
+          366,
+          223
+        ],
+        [
+          1404,
+          4722,
+          2229
+        ],
+        [
+          678,
+          1602,
+          6105
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "all",
+      "method": "shuffled_episode_labels",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.3370768229166667,
+      "episode_weighted_accuracy": 0.3414767334031643,
+      "balanced_accuracy": 0.3370768229166667,
+      "recall_by_object": [
+        0.39775390625,
+        0.37509765625,
+        0.23837890625
+      ],
+      "confusion_true_rows": [
+        [
+          4073,
+          4860,
+          1307
+        ],
+        [
+          3255,
+          3841,
+          3144
+        ],
+        [
+          5221,
+          2578,
+          2441
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "20+",
+      "method": "shuffled_episode_labels",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.3335788439955107,
+      "episode_weighted_accuracy": 0.3310733082427469,
+      "balanced_accuracy": 0.33348731003852367,
+      "recall_by_object": [
+        0.4047169811320755,
+        0.36657169990503324,
+        0.22917324907846234
+      ],
+      "confusion_true_rows": [
+        [
+          3861,
+          4454,
+          1225
+        ],
+        [
+          2992,
+          3474,
+          3011
+        ],
+        [
+          4976,
+          2343,
+          2176
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[0,5)",
+      "method": "shuffled_episode_labels",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.36331569664902996,
+      "episode_weighted_accuracy": 0.36666666666666675,
+      "balanced_accuracy": 0.3614663489089925,
+      "recall_by_object": [
+        0.2391304347826087,
+        0.46632124352331605,
+        0.37894736842105264
+      ],
+      "confusion_true_rows": [
+        [
+          44,
+          125,
+          15
+        ],
+        [
+          53,
+          90,
+          50
+        ],
+        [
+          53,
+          65,
+          72
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[5,10)",
+      "method": "shuffled_episode_labels",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.3702359346642468,
+      "episode_weighted_accuracy": 0.3675675675675674,
+      "balanced_accuracy": 0.3665615974826501,
+      "recall_by_object": [
+        0.2215909090909091,
+        0.5105263157894737,
+        0.3675675675675676
+      ],
+      "confusion_true_rows": [
+        [
+          39,
+          118,
+          19
+        ],
+        [
+          60,
+          97,
+          33
+        ],
+        [
+          58,
+          59,
+          68
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[10,20)",
+      "method": "shuffled_episode_labels",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.3981651376146789,
+      "episode_weighted_accuracy": 0.39816513761467887,
+      "balanced_accuracy": 0.396977937690012,
+      "recall_by_object": [
+        0.37941176470588234,
+        0.47368421052631576,
+        0.33783783783783783
+      ],
+      "confusion_true_rows": [
+        [
+          129,
+          163,
+          48
+        ],
+        [
+          150,
+          180,
+          50
+        ],
+        [
+          134,
+          111,
+          125
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "[20,50)",
+      "method": "shuffled_episode_labels",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.3625461254612546,
+      "episode_weighted_accuracy": 0.3605504587155964,
+      "balanced_accuracy": 0.36199675611440324,
+      "recall_by_object": [
+        0.34901960784313724,
+        0.41354723707664887,
+        0.32342342342342345
+      ],
+      "confusion_true_rows": [
+        [
+          356,
+          478,
+          186
+        ],
+        [
+          374,
+          464,
+          284
+        ],
+        [
+          392,
+          359,
+          359
+        ]
+      ]
+    },
+    {
+      "layer": "input",
+      "test_age": "50+",
+      "method": "shuffled_episode_labels",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.32984956452889946,
+      "episode_weighted_accuracy": 0.32719598277101,
+      "balanced_accuracy": 0.3294482579061982,
+      "recall_by_object": [
+        0.4113849765258216,
+        0.360263315380012,
+        0.21669648181276088
+      ],
+      "confusion_true_rows": [
+        [
+          3505,
+          3976,
+          1039
+        ],
+        [
+          2618,
+          3010,
+          2727
+        ],
+        [
+          4584,
+          1984,
+          1817
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "all",
+      "method": "logistic",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.7984700520833333,
+      "episode_weighted_accuracy": 0.7651619416444129,
+      "balanced_accuracy": 0.7984700520833332,
+      "recall_by_object": [
+        0.94072265625,
+        0.70537109375,
+        0.74931640625
+      ],
+      "confusion_true_rows": [
+        [
+          9633,
+          246,
+          361
+        ],
+        [
+          781,
+          7223,
+          2236
+        ],
+        [
+          746,
+          1821,
+          7673
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "20+",
+      "method": "logistic",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.8152356902356902,
+      "episode_weighted_accuracy": 0.7986520761100673,
+      "balanced_accuracy": 0.814940644099155,
+      "recall_by_object": [
+        0.9625786163522012,
+        0.7166824944602722,
+        0.765560821484992
+      ],
+      "confusion_true_rows": [
+        [
+          9183,
+          133,
+          224
+        ],
+        [
+          630,
+          6792,
+          2055
+        ],
+        [
+          623,
+          1603,
+          7269
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[0,5)",
+      "method": "logistic",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.5485008818342152,
+      "episode_weighted_accuracy": 0.5464912280701756,
+      "balanced_accuracy": 0.5499182880607691,
+      "recall_by_object": [
+        0.657608695652174,
+        0.49740932642487046,
+        0.49473684210526314
+      ],
+      "confusion_true_rows": [
+        [
+          121,
+          44,
+          19
+        ],
+        [
+          60,
+          96,
+          37
+        ],
+        [
+          52,
+          44,
+          94
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[5,10)",
+      "method": "logistic",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.5553539019963702,
+      "episode_weighted_accuracy": 0.5513513513513513,
+      "balanced_accuracy": 0.5559183585499375,
+      "recall_by_object": [
+        0.5681818181818182,
+        0.5157894736842106,
+        0.5837837837837838
+      ],
+      "confusion_true_rows": [
+        [
+          100,
+          42,
+          34
+        ],
+        [
+          46,
+          98,
+          46
+        ],
+        [
+          39,
+          38,
+          108
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[10,20)",
+      "method": "logistic",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.6128440366972477,
+      "episode_weighted_accuracy": 0.6128440366972476,
+      "balanced_accuracy": 0.6143865227456559,
+      "recall_by_object": [
+        0.6735294117647059,
+        0.6236842105263158,
+        0.5459459459459459
+      ],
+      "confusion_true_rows": [
+        [
+          229,
+          27,
+          84
+        ],
+        [
+          45,
+          237,
+          98
+        ],
+        [
+          32,
+          136,
+          202
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[20,50)",
+      "method": "logistic",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.7592250922509225,
+      "episode_weighted_accuracy": 0.7550458715596331,
+      "balanced_accuracy": 0.7633175956705368,
+      "recall_by_object": [
+        0.9107843137254902,
+        0.7602495543672014,
+        0.6189189189189189
+      ],
+      "confusion_true_rows": [
+        [
+          929,
+          18,
+          73
+        ],
+        [
+          35,
+          853,
+          234
+        ],
+        [
+          123,
+          300,
+          687
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "50+",
+      "method": "logistic",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.8224465558194775,
+      "episode_weighted_accuracy": 0.807974893775089,
+      "balanced_accuracy": 0.8215281154382464,
+      "recall_by_object": [
+        0.9687793427230047,
+        0.7108318372232196,
+        0.7849731663685152
+      ],
+      "confusion_true_rows": [
+        [
+          8254,
+          115,
+          151
+        ],
+        [
+          595,
+          5939,
+          1821
+        ],
+        [
+          500,
+          1303,
+          6582
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "all",
+      "method": "shuffled_episode_labels",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.37099609375,
+      "episode_weighted_accuracy": 0.3680980602320455,
+      "balanced_accuracy": 0.37099609375000003,
+      "recall_by_object": [
+        0.39482421875,
+        0.3873046875,
+        0.330859375
+      ],
+      "confusion_true_rows": [
+        [
+          4043,
+          4013,
+          2184
+        ],
+        [
+          3053,
+          3966,
+          3221
+        ],
+        [
+          4418,
+          2434,
+          3388
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "20+",
+      "method": "shuffled_episode_labels",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.3721240179573513,
+      "episode_weighted_accuracy": 0.3668875539673019,
+      "balanced_accuracy": 0.3720892305101913,
+      "recall_by_object": [
+        0.39905660377358493,
+        0.38440434736731033,
+        0.3328067403896788
+      ],
+      "confusion_true_rows": [
+        [
+          3807,
+          3744,
+          1989
+        ],
+        [
+          2777,
+          3643,
+          3057
+        ],
+        [
+          4114,
+          2221,
+          3160
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[0,5)",
+      "method": "shuffled_episode_labels",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.3492063492063492,
+      "episode_weighted_accuracy": 0.35263157894736846,
+      "balanced_accuracy": 0.3486465657272264,
+      "recall_by_object": [
+        0.32608695652173914,
+        0.40932642487046633,
+        0.3105263157894737
+      ],
+      "confusion_true_rows": [
+        [
+          60,
+          69,
+          55
+        ],
+        [
+          57,
+          79,
+          57
+        ],
+        [
+          79,
+          52,
+          59
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[5,10)",
+      "method": "shuffled_episode_labels",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.35208711433756806,
+      "episode_weighted_accuracy": 0.3495495495495494,
+      "balanced_accuracy": 0.35162453122979437,
+      "recall_by_object": [
+        0.32386363636363635,
+        0.3526315789473684,
+        0.3783783783783784
+      ],
+      "confusion_true_rows": [
+        [
+          57,
+          42,
+          77
+        ],
+        [
+          77,
+          67,
+          46
+        ],
+        [
+          81,
+          34,
+          70
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[10,20)",
+      "method": "shuffled_episode_labels",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.3623853211009174,
+      "episode_weighted_accuracy": 0.3623853211009174,
+      "balanced_accuracy": 0.3611190137505927,
+      "recall_by_object": [
+        0.35,
+        0.46578947368421053,
+        0.26756756756756755
+      ],
+      "confusion_true_rows": [
+        [
+          119,
+          158,
+          63
+        ],
+        [
+          142,
+          177,
+          61
+        ],
+        [
+          144,
+          127,
+          99
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "[20,50)",
+      "method": "shuffled_episode_labels",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.3600861008610086,
+      "episode_weighted_accuracy": 0.3581039755351682,
+      "balanced_accuracy": 0.35951887716593595,
+      "recall_by_object": [
+        0.3431372549019608,
+        0.39037433155080214,
+        0.345045045045045
+      ],
+      "confusion_true_rows": [
+        [
+          350,
+          410,
+          260
+        ],
+        [
+          325,
+          438,
+          359
+        ],
+        [
+          289,
+          438,
+          383
+        ]
+      ]
+    },
+    {
+      "layer": "hidden1",
+      "test_age": "50+",
+      "method": "shuffled_episode_labels",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.373673792557403,
+      "episode_weighted_accuracy": 0.36999643988985315,
+      "balanced_accuracy": 0.3735134832257567,
+      "recall_by_object": [
+        0.40575117370892017,
+        0.3836026331538001,
+        0.3311866428145498
+      ],
+      "confusion_true_rows": [
+        [
+          3457,
+          3334,
+          1729
+        ],
+        [
+          2452,
+          3205,
+          2698
+        ],
+        [
+          3825,
+          1783,
+          2777
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "all",
+      "method": "logistic",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.7716145833333333,
+      "episode_weighted_accuracy": 0.7380339989877838,
+      "balanced_accuracy": 0.7716145833333333,
+      "recall_by_object": [
+        0.915234375,
+        0.69140625,
+        0.708203125
+      ],
+      "confusion_true_rows": [
+        [
+          9372,
+          346,
+          522
+        ],
+        [
+          1006,
+          7080,
+          2154
+        ],
+        [
+          851,
+          2137,
+          7252
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "20+",
+      "method": "logistic",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.7906846240179574,
+      "episode_weighted_accuracy": 0.772998431958891,
+      "balanced_accuracy": 0.7903893339061137,
+      "recall_by_object": [
+        0.9425576519916142,
+        0.7030705919594809,
+        0.7255397577672459
+      ],
+      "confusion_true_rows": [
+        [
+          8992,
+          185,
+          363
+        ],
+        [
+          826,
+          6663,
+          1988
+        ],
+        [
+          700,
+          1906,
+          6889
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[0,5)",
+      "method": "logistic",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.47971781305114636,
+      "episode_weighted_accuracy": 0.47807017543859653,
+      "balanced_accuracy": 0.48001248898321497,
+      "recall_by_object": [
+        0.5217391304347826,
+        0.5077720207253886,
+        0.4105263157894737
+      ],
+      "confusion_true_rows": [
+        [
+          96,
+          68,
+          20
+        ],
+        [
+          63,
+          98,
+          32
+        ],
+        [
+          66,
+          46,
+          78
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[5,10)",
+      "method": "logistic",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.4900181488203267,
+      "episode_weighted_accuracy": 0.4864864864864863,
+      "balanced_accuracy": 0.4888448855554119,
+      "recall_by_object": [
+        0.42613636363636365,
+        0.5052631578947369,
+        0.5351351351351351
+      ],
+      "confusion_true_rows": [
+        [
+          75,
+          64,
+          37
+        ],
+        [
+          57,
+          96,
+          37
+        ],
+        [
+          44,
+          42,
+          99
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[10,20)",
+      "method": "logistic",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.5669724770642202,
+      "episode_weighted_accuracy": 0.56697247706422,
+      "balanced_accuracy": 0.5680835634396006,
+      "recall_by_object": [
+        0.6147058823529412,
+        0.5868421052631579,
+        0.5027027027027027
+      ],
+      "confusion_true_rows": [
+        [
+          209,
+          29,
+          102
+        ],
+        [
+          60,
+          223,
+          97
+        ],
+        [
+          41,
+          143,
+          186
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[20,50)",
+      "method": "logistic",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.7198646986469864,
+      "episode_weighted_accuracy": 0.7181957186544343,
+      "balanced_accuracy": 0.7240553387612211,
+      "recall_by_object": [
+        0.8774509803921569,
+        0.7388591800356507,
+        0.5558558558558558
+      ],
+      "confusion_true_rows": [
+        [
+          895,
+          37,
+          88
+        ],
+        [
+          50,
+          829,
+          243
+        ],
+        [
+          138,
+          355,
+          617
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "50+",
+      "method": "logistic",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.7998020585906571,
+      "episode_weighted_accuracy": 0.7826597668272224,
+      "balanced_accuracy": 0.7988730033852822,
+      "recall_by_object": [
+        0.9503521126760563,
+        0.6982645122681029,
+        0.7480023852116875
+      ],
+      "confusion_true_rows": [
+        [
+          8097,
+          148,
+          275
+        ],
+        [
+          776,
+          5834,
+          1745
+        ],
+        [
+          562,
+          1551,
+          6272
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "all",
+      "method": "shuffled_episode_labels",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.35638020833333334,
+      "episode_weighted_accuracy": 0.34784487034094125,
+      "balanced_accuracy": 0.35638020833333334,
+      "recall_by_object": [
+        0.36396484375,
+        0.378515625,
+        0.32666015625
+      ],
+      "confusion_true_rows": [
+        [
+          3727,
+          4101,
+          2412
+        ],
+        [
+          3067,
+          3876,
+          3297
+        ],
+        [
+          4416,
+          2479,
+          3345
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "20+",
+      "method": "shuffled_episode_labels",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.3570426487093154,
+      "episode_weighted_accuracy": 0.3565563045085065,
+      "balanced_accuracy": 0.35704842942515197,
+      "recall_by_object": [
+        0.36289308176100626,
+        0.3808167141500475,
+        0.32743549236440234
+      ],
+      "confusion_true_rows": [
+        [
+          3462,
+          3864,
+          2214
+        ],
+        [
+          2784,
+          3609,
+          3084
+        ],
+        [
+          4088,
+          2298,
+          3109
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[0,5)",
+      "method": "shuffled_episode_labels",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.36155202821869487,
+      "episode_weighted_accuracy": 0.36140350877192984,
+      "balanced_accuracy": 0.36178598388288813,
+      "recall_by_object": [
+        0.3532608695652174,
+        0.3005181347150259,
+        0.43157894736842106
+      ],
+      "confusion_true_rows": [
+        [
+          65,
+          59,
+          60
+        ],
+        [
+          78,
+          58,
+          57
+        ],
+        [
+          61,
+          47,
+          82
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[5,10)",
+      "method": "shuffled_episode_labels",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.3466424682395644,
+      "episode_weighted_accuracy": 0.344144144144144,
+      "balanced_accuracy": 0.34808073623863095,
+      "recall_by_object": [
+        0.3977272727272727,
+        0.2789473684210526,
+        0.3675675675675676
+      ],
+      "confusion_true_rows": [
+        [
+          70,
+          56,
+          50
+        ],
+        [
+          78,
+          53,
+          59
+        ],
+        [
+          93,
+          24,
+          68
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[10,20)",
+      "method": "shuffled_episode_labels",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.3412844036697248,
+      "episode_weighted_accuracy": 0.34128440366972473,
+      "balanced_accuracy": 0.34177056313279225,
+      "recall_by_object": [
+        0.38235294117647056,
+        0.4105263157894737,
+        0.23243243243243245
+      ],
+      "confusion_true_rows": [
+        [
+          130,
+          122,
+          88
+        ],
+        [
+          127,
+          156,
+          97
+        ],
+        [
+          174,
+          110,
+          86
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "[20,50)",
+      "method": "shuffled_episode_labels",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.36746617466174664,
+      "episode_weighted_accuracy": 0.36681957186544345,
+      "balanced_accuracy": 0.3670199611376082,
+      "recall_by_object": [
+        0.3607843137254902,
+        0.4411764705882353,
+        0.2990990990990991
+      ],
+      "confusion_true_rows": [
+        [
+          368,
+          402,
+          250
+        ],
+        [
+          363,
+          495,
+          264
+        ],
+        [
+          306,
+          472,
+          332
+        ]
+      ]
+    },
+    {
+      "layer": "hidden2",
+      "test_age": "50+",
+      "method": "shuffled_episode_labels",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.35570071258907365,
+      "episode_weighted_accuracy": 0.3618636580352824,
+      "balanced_accuracy": 0.3556810447488951,
+      "recall_by_object": [
+        0.36314553990610327,
+        0.37271095152603234,
+        0.3311866428145498
+      ],
+      "confusion_true_rows": [
+        [
+          3094,
+          3462,
+          1964
+        ],
+        [
+          2421,
+          3114,
+          2820
+        ],
+        [
+          3782,
+          1826,
+          2777
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "all",
+      "method": "logistic",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.6643880208333334,
+      "episode_weighted_accuracy": 0.6323325517425682,
+      "balanced_accuracy": 0.6643880208333333,
+      "recall_by_object": [
+        0.83037109375,
+        0.56630859375,
+        0.596484375
+      ],
+      "confusion_true_rows": [
+        [
+          8503,
+          780,
+          957
+        ],
+        [
+          1427,
+          5799,
+          3014
+        ],
+        [
+          1434,
+          2698,
+          6108
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "20+",
+      "method": "logistic",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.6793630751964085,
+      "episode_weighted_accuracy": 0.6663281191530719,
+      "balanced_accuracy": 0.6790282280419978,
+      "recall_by_object": [
+        0.8488469601677149,
+        0.5731771657697584,
+        0.6150605581885202
+      ],
+      "confusion_true_rows": [
+        [
+          8098,
+          622,
+          820
+        ],
+        [
+          1201,
+          5432,
+          2844
+        ],
+        [
+          1216,
+          2439,
+          5840
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[0,5)",
+      "method": "logistic",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.4038800705467372,
+      "episode_weighted_accuracy": 0.40263157894736845,
+      "balanced_accuracy": 0.4070729736031902,
+      "recall_by_object": [
+        0.6684782608695652,
+        0.32642487046632124,
+        0.22631578947368422
+      ],
+      "confusion_true_rows": [
+        [
+          123,
+          46,
+          15
+        ],
+        [
+          100,
+          63,
+          30
+        ],
+        [
+          104,
+          43,
+          43
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[5,10)",
+      "method": "logistic",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.47368421052631576,
+      "episode_weighted_accuracy": 0.47027027027027013,
+      "balanced_accuracy": 0.474619056855899,
+      "recall_by_object": [
+        0.5284090909090909,
+        0.46842105263157896,
+        0.42702702702702705
+      ],
+      "confusion_true_rows": [
+        [
+          93,
+          56,
+          27
+        ],
+        [
+          59,
+          89,
+          42
+        ],
+        [
+          48,
+          58,
+          79
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[10,20)",
+      "method": "logistic",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.5045871559633027,
+      "episode_weighted_accuracy": 0.5045871559633027,
+      "balanced_accuracy": 0.5054221404066604,
+      "recall_by_object": [
+        0.5558823529411765,
+        0.5657894736842105,
+        0.3945945945945946
+      ],
+      "confusion_true_rows": [
+        [
+          189,
+          56,
+          95
+        ],
+        [
+          67,
+          215,
+          98
+        ],
+        [
+          66,
+          158,
+          146
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[20,50)",
+      "method": "logistic",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.6411439114391144,
+      "episode_weighted_accuracy": 0.6403669724770642,
+      "balanced_accuracy": 0.6445640827993769,
+      "recall_by_object": [
+        0.7715686274509804,
+        0.6702317290552585,
+        0.4918918918918919
+      ],
+      "confusion_true_rows": [
+        [
+          787,
+          104,
+          129
+        ],
+        [
+          68,
+          752,
+          302
+        ],
+        [
+          187,
+          377,
+          546
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "50+",
+      "method": "logistic",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.684283452098179,
+      "episode_weighted_accuracy": 0.6693953839519294,
+      "balanced_accuracy": 0.6832025839371089,
+      "recall_by_object": [
+        0.8580985915492958,
+        0.5601436265709157,
+        0.631365533691115
+      ],
+      "confusion_true_rows": [
+        [
+          7311,
+          518,
+          691
+        ],
+        [
+          1133,
+          4680,
+          2542
+        ],
+        [
+          1029,
+          2062,
+          5294
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "all",
+      "method": "shuffled_episode_labels",
+      "rows": 30720,
+      "episodes": 114,
+      "accuracy": 0.33502604166666666,
+      "episode_weighted_accuracy": 0.3400649622668187,
+      "balanced_accuracy": 0.33502604166666666,
+      "recall_by_object": [
+        0.36748046875,
+        0.35927734375,
+        0.2783203125
+      ],
+      "confusion_true_rows": [
+        [
+          3763,
+          4313,
+          2164
+        ],
+        [
+          3657,
+          3679,
+          2904
+        ],
+        [
+          4315,
+          3075,
+          2850
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "20+",
+      "method": "shuffled_episode_labels",
+      "rows": 28512,
+      "episodes": 109,
+      "accuracy": 0.3325617283950617,
+      "episode_weighted_accuracy": 0.3371610031414689,
+      "balanced_accuracy": 0.33251907074806253,
+      "recall_by_object": [
+        0.36645702306079664,
+        0.3497942386831276,
+        0.2813059505002633
+      ],
+      "confusion_true_rows": [
+        [
+          3496,
+          4063,
+          1981
+        ],
+        [
+          3389,
+          3315,
+          2773
+        ],
+        [
+          4026,
+          2798,
+          2671
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[0,5)",
+      "method": "shuffled_episode_labels",
+      "rows": 567,
+      "episodes": 114,
+      "accuracy": 0.3439153439153439,
+      "episode_weighted_accuracy": 0.3461988304093568,
+      "balanced_accuracy": 0.34393681602067794,
+      "recall_by_object": [
+        0.3423913043478261,
+        0.33678756476683935,
+        0.3526315789473684
+      ],
+      "confusion_true_rows": [
+        [
+          63,
+          59,
+          62
+        ],
+        [
+          74,
+          65,
+          54
+        ],
+        [
+          63,
+          60,
+          67
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[5,10)",
+      "method": "shuffled_episode_labels",
+      "rows": 551,
+      "episodes": 111,
+      "accuracy": 0.35208711433756806,
+      "episode_weighted_accuracy": 0.3495495495495494,
+      "balanced_accuracy": 0.3527641277641278,
+      "recall_by_object": [
+        0.42045454545454547,
+        0.4,
+        0.23783783783783785
+      ],
+      "confusion_true_rows": [
+        [
+          74,
+          56,
+          46
+        ],
+        [
+          74,
+          76,
+          40
+        ],
+        [
+          78,
+          63,
+          44
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[10,20)",
+      "method": "shuffled_episode_labels",
+      "rows": 1090,
+      "episodes": 109,
+      "accuracy": 0.38623853211009174,
+      "episode_weighted_accuracy": 0.3862385321100917,
+      "balanced_accuracy": 0.38432627674113745,
+      "recall_by_object": [
+        0.38235294117647056,
+        0.5868421052631579,
+        0.1837837837837838
+      ],
+      "confusion_true_rows": [
+        [
+          130,
+          135,
+          75
+        ],
+        [
+          120,
+          223,
+          37
+        ],
+        [
+          148,
+          154,
+          68
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "[20,50)",
+      "method": "shuffled_episode_labels",
+      "rows": 3252,
+      "episodes": 109,
+      "accuracy": 0.34686346863468637,
+      "episode_weighted_accuracy": 0.34587155963302757,
+      "balanced_accuracy": 0.34741854153618856,
+      "recall_by_object": [
+        0.3784313725490196,
+        0.4295900178253119,
+        0.23423423423423423
+      ],
+      "confusion_true_rows": [
+        [
+          386,
+          418,
+          216
+        ],
+        [
+          362,
+          482,
+          278
+        ],
+        [
+          405,
+          445,
+          260
+        ]
+      ]
+    },
+    {
+      "layer": "hidden3",
+      "test_age": "50+",
+      "method": "shuffled_episode_labels",
+      "rows": 25260,
+      "episodes": 108,
+      "accuracy": 0.3307205067300079,
+      "episode_weighted_accuracy": 0.32867424536356515,
+      "balanced_accuracy": 0.3305463797603266,
+      "recall_by_object": [
+        0.36502347417840375,
+        0.3390783961699581,
+        0.2875372689326178
+      ],
+      "confusion_true_rows": [
+        [
+          3110,
+          3645,
+          1765
+        ],
+        [
+          3027,
+          2833,
+          2495
+        ],
+        [
+          3621,
+          2353,
+          2411
+        ]
+      ]
+    }
+  ]
+}

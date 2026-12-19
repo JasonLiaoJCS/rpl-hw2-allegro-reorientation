@@ -1,0 +1,116 @@
+{
+  "runs": [
+    {
+      "job": "p2g_probe",
+      "job_state": "finished",
+      "job_exit_code": 0,
+      "job_args": [
+        "train-gpu",
+        "multi/yaw_absolute",
+        "env.sim_dt=0.0025",
+        "algo.num_envs=4096",
+        "algo.max_iterations=30",
+        "training.log_dir=runs/research/p2g_probe"
+      ],
+      "snapshot": "57b6933c084775e6",
+      "obs_groups": {
+        "actor": [
+          "policy"
+        ],
+        "critic": [
+          "policy"
+        ]
+      },
+      "critic_observation_group": null,
+      "no_play": false,
+      "num_envs": 4096,
+      "max_iterations": 30,
+      "run_config_sha256": "ae1da15f964486964864831519908307a616b62844601d1c90515281539bd81e",
+      "run_summary_status": "completed"
+    },
+    {
+      "job": "p3g_probe",
+      "job_state": "failed",
+      "job_exit_code": 1,
+      "job_args": [
+        "train-gpu",
+        "adapt/yaw_absolute/ball",
+        "env.sim_dt=0.0025",
+        "algo.num_envs=4096",
+        "algo.max_iterations=30",
+        "training.log_dir=runs/research/p3g_probe"
+      ],
+      "snapshot": "57b6933c084775e6",
+      "obs_groups": {
+        "actor": [
+          "actor"
+        ],
+        "critic": [
+          "critic"
+        ]
+      },
+      "critic_observation_group": "critic",
+      "no_play": false,
+      "num_envs": 4096,
+      "max_iterations": 30,
+      "run_config_sha256": "18601a0c2e40c29307ea8a4540f6143e2eae413c0df918740fe05662c41255aa",
+      "run_summary_status": "completed"
+    },
+    {
+      "job": "p3_base_official",
+      "job_state": "failed",
+      "job_exit_code": 1,
+      "job_args": [
+        "train",
+        "adapt/yaw_absolute/ball",
+        "training.log_dir=runs/research/p3_base_official"
+      ],
+      "snapshot": "57b6933c084775e6",
+      "obs_groups": {
+        "actor": [
+          "actor"
+        ],
+        "critic": [
+          "critic"
+        ]
+      },
+      "critic_observation_group": "critic",
+      "no_play": false,
+      "num_envs": 1024,
+      "max_iterations": 400,
+      "run_config_sha256": "89d816c9326f1e9a4aa6fca8e8b7dde9e2db45c6c6b95bf5c24f7d156a8a143c",
+      "run_summary_status": "completed"
+    },
+    {
+      "job": "p3g_probe_fixed",
+      "job_state": "finished",
+      "job_exit_code": 0,
+      "job_args": [
+        "train-gpu",
+        "adapt/yaw_absolute/ball",
+        "--config",
+        "configs/p3_gpu_probe.yaml",
+        "env.sim_dt=0.0025",
+        "training.log_dir=runs/research/p3g_probe_fixed"
+      ],
+      "snapshot": "57b6933c084775e6",
+      "obs_groups": {
+        "actor": [
+          "actor"
+        ],
+        "critic": [
+          "critic"
+        ]
+      },
+      "critic_observation_group": "critic",
+      "no_play": true,
+      "num_envs": 1024,
+      "max_iterations": 30,
+      "run_config_sha256": "b9e56155906d2e9f4edb5ab00d8987ee930a06a7e336033f4511a1cfc5b043c2",
+      "run_summary_status": "completed"
+    }
+  ],
+  "diagnosis": "Original P3 failures occurred in optional post-training play_ppo, which resolved the wrong historical run; completed checkpoints survived. UniLab untouched; new probe disables playback and declares group mapping. Old failed job history retained.",
+  "queue_backup": "records/research_plan/queue_repair_20261110_0606",
+  "actor_privilege": "Probe and submitted baseline actors blind; teacher intentionally reads critic only during allowed training. Student pipeline retains the existing blindfold and in-range teacher gate."
+}

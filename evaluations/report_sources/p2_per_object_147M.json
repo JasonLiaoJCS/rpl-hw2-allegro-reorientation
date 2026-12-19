@@ -1,0 +1,277 @@
+{
+  "evaluation": "official CPU evaluator, 64 episodes per object and evaluation seed",
+  "evaluation_seeds": [
+    0,
+    100,
+    200,
+    300,
+    400
+  ],
+  "samples_per_run": 147505152,
+  "runs": {
+    "Packaged PPO, seed 1": {
+      "checkpoint": "runs/research/p2g_baseline_samebudget/model_6001.pt",
+      "sources": [
+        {
+          "file": "p2g_baseline_samebudget_seed0.json",
+          "sha256": "af28cf541f5e0b0d6a7513fc9cf89f21610c389aece99b82acb2c23ac5b4780b"
+        },
+        {
+          "file": "p2g_baseline_samebudget_seed100.json",
+          "sha256": "44394fcbd5b564ec35fe020302badc2158477481a3c69f2bc68e0f411ba48f5b"
+        },
+        {
+          "file": "p2g_baseline_samebudget_seed200.json",
+          "sha256": "e26753445d6b11245f77cbede3bdd677b950f483d6e70f6a063231cf14c2e1b0"
+        },
+        {
+          "file": "p2g_baseline_samebudget_seed300.json",
+          "sha256": "d760eced7c4a905b9cb3d5e2b207f7b28967ff32a4ce3830154c3aee00f64e37"
+        },
+        {
+          "file": "p2g_baseline_samebudget_seed400.json",
+          "sha256": "7ddcae67508401d0fdcb966f755ba4c7072877dd1819eba5da7160f1860816cb"
+        }
+      ],
+      "goals_mean": {
+        "ball": 24.344,
+        "cube": 11.491,
+        "cylinder": 11.269
+      },
+      "drop_rate_mean": {
+        "ball": 0.237,
+        "cube": 0.263,
+        "cylinder": 0.531
+      },
+      "worst_object_per_seed": [
+        11.953125,
+        8.109375,
+        10.828125,
+        11.0625,
+        11.0
+      ],
+      "worst_object_mean": 10.591,
+      "worst_object_minimum": 8.109375
+    },
+    "Packaged PPO, seed 2": {
+      "checkpoint": "runs/research/p2g_baseline_samebudget_s2/model_6001.pt",
+      "sources": [
+        {
+          "file": "p2g_baseline_samebudget_s2_seed0.json",
+          "sha256": "afb28523f2ccfbac8f9a541310a47f559cabb28c35b8887010143b3754d2d1ad"
+        },
+        {
+          "file": "p2g_baseline_samebudget_s2_seed100.json",
+          "sha256": "cfca8739a5101b1c3ca63d9f3470bf08745dd705d0685363c50475671dae3aba"
+        },
+        {
+          "file": "p2g_baseline_samebudget_s2_seed200.json",
+          "sha256": "fba494a2fd60224e36e8a12983551e349b60918303259ae8745cfe1daf77eafc"
+        },
+        {
+          "file": "p2g_baseline_samebudget_s2_seed300.json",
+          "sha256": "9540fcd33f4c58fae0023b452ec7690a56c1c3fbe402511f83fdf7895bdcb448"
+        },
+        {
+          "file": "p2g_baseline_samebudget_s2_seed400.json",
+          "sha256": "f0c9a4b8c5e4c64c178c2898c4d1eb1d9467f648af64f4ee911418407862fd49"
+        }
+      ],
+      "goals_mean": {
+        "ball": 24.303,
+        "cube": 11.3,
+        "cylinder": 14.331
+      },
+      "drop_rate_mean": {
+        "ball": 0.147,
+        "cube": 0.225,
+        "cylinder": 0.131
+      },
+      "worst_object_per_seed": [
+        11.609375,
+        11.34375,
+        10.25,
+        12.21875,
+        11.078125
+      ],
+      "worst_object_mean": 11.3,
+      "worst_object_minimum": 10.25
+    },
+    "v4, seed 1": {
+      "checkpoint": "runs/research/p2g_v4_balanced_s1/model_3000.pt",
+      "sources": [
+        {
+          "file": "p2g_v4_balanced_s1_seed0.json",
+          "sha256": "e5d0816d34ad5cd1e093131a3f28d0bed38a4ff7cb7cbe4ab4b4de5dd5ed4955"
+        },
+        {
+          "file": "p2g_v4_balanced_s1_seed100.json",
+          "sha256": "edb901dfff00fc92bcca9881b10d79b86f0fcf8092901b72bfe7a496767382a1"
+        },
+        {
+          "file": "p2g_v4_balanced_s1_seed200.json",
+          "sha256": "b6727e1b337b7f0c4f12c1f0dffeeaaf17c9dd99ac8086501c7cac15729d6f75"
+        },
+        {
+          "file": "p2g_v4_balanced_s1_seed300.json",
+          "sha256": "8d94456b2fcc8a6b847170e4f0725d7f6040c5de2640569d299a7e9d9cede10d"
+        },
+        {
+          "file": "p2g_v4_balanced_s1_seed400.json",
+          "sha256": "1f476296cd483f72533cd31cfc2cb2d57066b743083078c7214db5f5a3ffb40b"
+        }
+      ],
+      "goals_mean": {
+        "ball": 21.347,
+        "cube": 12.384,
+        "cylinder": 13.672
+      },
+      "drop_rate_mean": {
+        "ball": 0.222,
+        "cube": 0.172,
+        "cylinder": 0.237
+      },
+      "worst_object_per_seed": [
+        12.953125,
+        11.34375,
+        12.9375,
+        12.09375,
+        12.59375
+      ],
+      "worst_object_mean": 12.384,
+      "worst_object_minimum": 11.34375
+    },
+    "v4, seed 2": {
+      "checkpoint": "runs/research/p2g_v4_balanced_s2/model_3000.pt",
+      "sources": [
+        {
+          "file": "p2g_v4_balanced_s2_seed0.json",
+          "sha256": "8cca7699e245b4e56446834c9894aa4f733e658245ae5a087331e04393f8331d"
+        },
+        {
+          "file": "p2g_v4_balanced_s2_seed100.json",
+          "sha256": "550e7c83dedc398f40951cf5df02bd11133de454f6b960a70b3549eef9bb541c"
+        },
+        {
+          "file": "p2g_v4_balanced_s2_seed200.json",
+          "sha256": "8eda03b68c6a1aae99560f4a34c4b3b41a469a65dbd5dbddaf05c79d7607a85a"
+        },
+        {
+          "file": "p2g_v4_balanced_s2_seed300.json",
+          "sha256": "ad4bdcb4925d7982c9de11bce43d45af4d867e67845a9617e24a6ea463d85f73"
+        },
+        {
+          "file": "p2g_v4_balanced_s2_seed400.json",
+          "sha256": "64a10c20775f35a809eddea6374d028befbf4d61dcc5d35890cb603a6b8e594a"
+        }
+      ],
+      "goals_mean": {
+        "ball": 21.312,
+        "cube": 14.381,
+        "cylinder": 13.416
+      },
+      "drop_rate_mean": {
+        "ball": 0.216,
+        "cube": 0.113,
+        "cylinder": 0.291
+      },
+      "worst_object_per_seed": [
+        13.671875,
+        13.375,
+        13.328125,
+        12.6875,
+        13.3125
+      ],
+      "worst_object_mean": 13.275,
+      "worst_object_minimum": 12.6875
+    },
+    "v5 (submitted), seed 1": {
+      "checkpoint": "runs/research/p2g_v4_balanced_gamma995_s1/model_3000.pt",
+      "sources": [
+        {
+          "file": "p2g_v4_balanced_gamma995_s1_seed0.json",
+          "sha256": "e4d6939f4f77cb66ce235ae7c45eaec014b5a80cdae53313ed662934805d7b9d"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s1_seed100.json",
+          "sha256": "b204439c8d9d4240c3d9a3a5df02e4f0adbf5b54110564b08f80ac7170e0dab7"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s1_seed200.json",
+          "sha256": "838728e5bd9f099b7a1e69401d9ee2f9d4173b5ad35c4090e15db630c93b2b07"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s1_seed300.json",
+          "sha256": "d9607cf7608e68b8741030b8043a9e9a503e6665d1815ca47feb2c46c9cccbb5"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s1_seed400.json",
+          "sha256": "2097de92b06f8de882da3f58dc64044bbc71d47e28d2ff46f206c8970bf41fe4"
+        }
+      ],
+      "goals_mean": {
+        "ball": 23.447,
+        "cube": 14.547,
+        "cylinder": 15.659
+      },
+      "drop_rate_mean": {
+        "ball": 0.159,
+        "cube": 0.119,
+        "cylinder": 0.134
+      },
+      "worst_object_per_seed": [
+        14.484375,
+        13.359375,
+        14.734375,
+        14.78125,
+        15.296875
+      ],
+      "worst_object_mean": 14.531,
+      "worst_object_minimum": 13.359375
+    },
+    "v5, seed 2": {
+      "checkpoint": "runs/research/p2g_v4_balanced_gamma995_s2/model_3000.pt",
+      "sources": [
+        {
+          "file": "p2g_v4_balanced_gamma995_s2_seed0.json",
+          "sha256": "65e42f6f8240bd3763c296d944c5ea4c6e6065967d1b53dd3acf54448bf4a3d4"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s2_seed100.json",
+          "sha256": "338f39e51792d4950464986f866ccfdac87e1a3be981de74fca53e57ce1db72d"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s2_seed200.json",
+          "sha256": "9270281a51e72954df29423a21ac3724b442071e36bebd38850cdf04fa8f17b0"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s2_seed300.json",
+          "sha256": "6fb4daae9b2cfd41e1148977012ad5dfbd84ecefb6866cddeb2ffe9b8681f46d"
+        },
+        {
+          "file": "p2g_v4_balanced_gamma995_s2_seed400.json",
+          "sha256": "3a0a93ea6414aafbfb766bf0e2caaca3204298e2766b35eaf656ffb77164f818"
+        }
+      ],
+      "goals_mean": {
+        "ball": 22.681,
+        "cube": 15.372,
+        "cylinder": 16.094
+      },
+      "drop_rate_mean": {
+        "ball": 0.169,
+        "cube": 0.084,
+        "cylinder": 0.103
+      },
+      "worst_object_per_seed": [
+        15.625,
+        15.703125,
+        15.765625,
+        13.328125,
+        15.34375
+      ],
+      "worst_object_mean": 15.153,
+      "worst_object_minimum": 13.328125
+    }
+  }
+}

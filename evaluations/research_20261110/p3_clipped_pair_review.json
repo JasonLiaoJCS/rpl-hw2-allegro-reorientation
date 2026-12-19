@@ -1,0 +1,125 @@
+{
+  "peer_message": 204,
+  "protocol": "evaluations/research_20261110/p3_clipped_pair_protocol.json",
+  "checks": {
+    "both_development_complete": false,
+    "paired_mean_above_raw_mean_plus_sd": false,
+    "seed1_passes_full_individual_gate": false,
+    "seed2_passes_full_individual_gate": false
+  },
+  "protocol_sha256": "29e67c0d5283ea5f631cad4c742b8ede351e851b4c00e90422d6e5ba9f6f5bb6",
+  "source_table_sha256": "13a7c61673137378e6c02366a1c3598a3db0d93e983527be156be76dca75471d",
+  "source_table_generated_utc": "2026-11-10T11:15:16.226196+00:00",
+  "paired_development_mean": null,
+  "threshold": 18.25493720207093,
+  "passes_numeric_pair_gate": false,
+  "preview_only": true,
+  "data_state": "PARTIAL",
+  "experiment_status": "stopped_by_coordinator_206",
+  "method_decision": "stop_P3_DAgger_direction_after_206",
+  "individual_summaries": {
+    "dagger_clipped_s1": {
+      "official": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.284375,
+        "drop_rate": 0.91875,
+        "minimum_base_seed_mean": 0.15625,
+        "base_seed_means": {
+          "0": 0.34375,
+          "100": 0.4375,
+          "200": 0.25,
+          "300": 0.234375,
+          "400": 0.15625
+        },
+        "round_cluster_95ci": [
+          0.225,
+          0.35
+        ],
+        "state": "complete"
+      },
+      "public": {
+        "in_range": 0.40625,
+        "light": 0.375,
+        "heavy": 0.296875,
+        "slippery": 0.390625,
+        "sticky": 0.34375,
+        "off_center": 0.34375,
+        "weak_motor": 0.421875,
+        "strong_motor": 0.359375
+      },
+      "stress_count": 16,
+      "stress_mean": 0.2568359375,
+      "validation_1000_1400": {
+        "base_seeds_available": 5,
+        "mean_goals": 0.3125,
+        "drop_rate": 0.8875,
+        "minimum_base_seed_mean": 0.265625,
+        "base_seed_means": {
+          "1000": 0.28125,
+          "1100": 0.328125,
+          "1200": 0.390625,
+          "1300": 0.296875,
+          "1400": 0.265625
+        },
+        "round_cluster_95ci": [
+          0.25625,
+          0.36875
+        ],
+        "state": "complete"
+      }
+    },
+    "dagger_clipped_s2": {
+      "official": {
+        "base_seeds_available": 2,
+        "mean_goals": 0.28125,
+        "drop_rate": 0.75,
+        "minimum_base_seed_mean": 0.234375,
+        "base_seed_means": {
+          "0": 0.234375,
+          "100": 0.328125
+        },
+        "round_cluster_95ci": [
+          0.1875,
+          0.3984375
+        ],
+        "state": "PARTIAL"
+      },
+      "public": {
+        "in_range": 0.296875,
+        "light": 0.359375,
+        "heavy": 0.21875,
+        "slippery": 0.234375,
+        "sticky": 0.21875,
+        "off_center": 0.28125,
+        "weak_motor": 0.28125,
+        "strong_motor": 0.328125
+      },
+      "stress_count": 0,
+      "stress_mean": null,
+      "validation_1000_1400": {
+        "base_seeds_available": 0,
+        "state": "PARTIAL"
+      }
+    }
+  },
+  "individual_checks": {
+    "dagger_clipped_s1": {
+      "complete_development_matrix": true,
+      "same_scenario_names": true,
+      "development_mean": false,
+      "development_minimum": false,
+      "public_no_regression_over_1_5": false,
+      "mass_high_gain_at_least_1_5": false,
+      "stress_mean": false,
+      "light_friction_gain_no_regression_over_2": false,
+      "complete_supplementary_validation": true,
+      "validation_mean": false,
+      "validation_minimum": false
+    },
+    "dagger_clipped_s2": {
+      "complete_development_matrix": false
+    }
+  },
+  "limits": "Operational two-seed decision rule, not a significance test. No manifest change. Training provenance, videos and clean official grading remain required. Remaining S2 evaluation was cancelled for futility; the paired threshold is not evaluable and data remains PARTIAL.",
+  "stop_record": "evaluations/research_20261110/p3_clipped_pair_stop_206.json"
+}

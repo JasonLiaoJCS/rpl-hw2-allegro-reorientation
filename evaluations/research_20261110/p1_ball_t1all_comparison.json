@@ -1,0 +1,96 @@
+{
+  "policies": {
+    "p1_ball_v1": {
+      "mean": 9.89375,
+      "minimum_seed": 9.53125,
+      "base_seed_means": [
+        9.875,
+        10.203125,
+        9.53125,
+        10.203125,
+        9.65625
+      ],
+      "drop_rate": 0.0875,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1_ball_v1_seed0.json",
+          "sha256": "102cbb63436f1aa4e2fd805fd5f3fa421ea563f92577084bb6c136524f0cf8ec"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1_ball_v1_seed100.json",
+          "sha256": "a102eb92d9c6037cfbe51dd33cc59b3e6e9f80e3305204312a3aba8cee694c5b"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1_ball_v1_seed200.json",
+          "sha256": "5a06b18865e61402febca8c4e96b2818e27534123b7cbd257ae109429156a936"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1_ball_v1_seed300.json",
+          "sha256": "c70ede3f655703465f63ab347c528310f4c1703e7187bd42fd1be41e28549166"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1_ball_v1_seed400.json",
+          "sha256": "8582a42435e3e766fffe150a00a336995822b58a0e098b9f7f1cab1e599f259a"
+        }
+      ],
+      "checkpoint": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/models/p1_ball_v1.pt",
+      "checkpoint_sha256": "9fae8b36136388a6d6b18f2c784d0c80d418eecd8eda06c57c9c92817e299674",
+      "training_samples": 36864000
+    },
+    "p1_ball_t1all": {
+      "mean": 14.578125,
+      "minimum_seed": 14.40625,
+      "base_seed_means": [
+        14.515625,
+        14.65625,
+        14.40625,
+        14.890625,
+        14.421875
+      ],
+      "drop_rate": 0.065625,
+      "sources": [
+        {
+          "seed": 0,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed0.json",
+          "sha256": "8279dd80ee5d5ae958d00ce74405047ea8a5e4ca921a19bdaad6c4ea7c285184"
+        },
+        {
+          "seed": 100,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed100.json",
+          "sha256": "402e75e499e14e6784b8a3da809ad736a3452d01bd8060e455299c08a6f22af4"
+        },
+        {
+          "seed": 200,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed200.json",
+          "sha256": "4ad21bc85a5855fc085a08315354947b91d759922a991a413d5a9f2e7eefc505"
+        },
+        {
+          "seed": 300,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed300.json",
+          "sha256": "9483f65f31fa2e540c78b3fb1f57a26b4c294a143d2672964bc448d39179bcd4"
+        },
+        {
+          "seed": 400,
+          "path": "evaluations/research_20261110/p1_ball_t1all_seed400.json",
+          "sha256": "867bb70ee32aa190988f54dfb354b6abb8e25542892e8a744ce168953fff7a72"
+        }
+      ],
+      "checkpoint": "/mnt/c/Users/User/Desktop/\u5927\u4e94\u5176\u4ed6/RPL/HW2/github_repo/runs/research/p1g_ball_all_long/model_1499.pt",
+      "checkpoint_sha256": "11e20910213f53245afa41623bae22d07164c92fc882f9f92e3b23859ff0b533",
+      "training_samples": 147456000
+    }
+  },
+  "all_five_seed_means_improved": true,
+  "paired_base_seed_mean_difference": 4.684375,
+  "paired_five_seed_block_exploratory_95ci": [
+    4.553125,
+    4.8
+  ],
+  "upgrade_eligible_by_mean_and_minimum": true,
+  "limits": "One training seed per recipe; same 4096x24 rollout batch, but different physics backend, reward recipe, network, sim_dt and fourfold sample budget. No isolated attribution. Submission unchanged; Claude decides after video review."
+}

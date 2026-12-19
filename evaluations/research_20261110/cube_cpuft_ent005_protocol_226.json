@@ -1,0 +1,52 @@
+{
+  "decision": "Claude226",
+  "new_job": "p1c_cube_v2_cpuft_ent005",
+  "reference_job": "p1c_cube_long_cpuft",
+  "reference_snapshot": "1607a09e5e79b626",
+  "reference_config_sha256": "662c69b95524d6506ab913e250bb6ffdd927acc08a282585be6e7f236d222699",
+  "reference_args": [
+    "train",
+    "so3_absolute/cube",
+    "--config",
+    "configs/research/t1_all.yaml",
+    "algo.resume=true",
+    "algo.load_run=runs/research/p1g_cube_all_long/model_1499.pt",
+    "algo.num_envs=256",
+    "algo.max_iterations=1200",
+    "algo.save_interval=100",
+    "algo.algorithm.learning_rate=0.0001",
+    "algo.algorithm.entropy_coef=0.0",
+    "training.device=cpu",
+    "training.log_dir=runs/research/p1c_cube_long_cpuft"
+  ],
+  "new_args": [
+    "train",
+    "so3_absolute/cube",
+    "--config",
+    "configs/research/t1_all.yaml",
+    "algo.resume=true",
+    "algo.load_run=runs/research/p1g_cube_all_long/model_1499.pt",
+    "algo.num_envs=256",
+    "algo.max_iterations=1200",
+    "algo.save_interval=100",
+    "algo.algorithm.learning_rate=0.0001",
+    "algo.algorithm.entropy_coef=0.005",
+    "training.device=cpu",
+    "training.log_dir=runs/research/p1c_cube_v2_cpuft_ent005"
+  ],
+  "only_model_hyperparameter_change": [
+    [
+      "algo.algorithm.entropy_coef=0.0",
+      "algo.algorithm.entropy_coef=0.005"
+    ]
+  ],
+  "same_parent": "runs/research/p1g_cube_all_long/model_1499.pt",
+  "parent_sha256": "2e5b9c9d755b17610afd6ad737ee8fb720f6cbf8231caa8ad588162631964e49",
+  "parent_saved_iteration": 1499,
+  "expected_final_iteration": 2698,
+  "expected_new_interactions": 7372800,
+  "causal_comparator": "p1c_cube_long_cpuft, entropy0, final five-base mean5.521875/min5.1875",
+  "promotion_comparator": "Current cube_v2, five-base mean6.409375/min5.609375; video/clean/grade/tests still required",
+  "physics": "Official CPU training path; no GPU asset-copy or noslip removal",
+  "limits": "Planned one-seed continuation comparison from identical parent. Do not report planned counts as completed or claim an object-general entropy effect."
+}

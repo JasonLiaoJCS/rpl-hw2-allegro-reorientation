@@ -1,0 +1,25 @@
+# Stage 1, arm A: packaged reward (control). Same PPO settings in every stage 1 arm.
+# Budget: 4096 envs x 24 steps x 300 iterations = 29.5M samples.
+algo:
+  num_envs: 4096
+  num_steps_per_env: 24
+  max_iterations: 300
+  save_interval: 50
+  actor:
+    hidden_dims: [512, 256, 128]
+    activation: elu
+    obs_normalization: true
+  critic:
+    hidden_dims: [512, 256, 128]
+    activation: elu
+    obs_normalization: true
+  algorithm:
+    learning_rate: 0.0005
+    entropy_coef: 0.005
+    gamma: 0.99
+    lam: 0.95
+    desired_kl: 0.02
+    num_learning_epochs: 5
+    num_mini_batches: 4
+training:
+  no_play: true
